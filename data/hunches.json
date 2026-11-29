@@ -3249,7 +3249,8 @@
     "rejected": [],
     "model": "gemini-3.8-flash",
     "schema_version": "1",
-    "generator_ver": "v1"
+    "generator_ver": "v1",
+    "judge_attempts": 1
   },
   {
     "id": "2026-11-10-h01",
@@ -3509,6 +3510,46 @@
     "evidence": null,
     "rejected": [],
     "model": "gemini-3.5-flash-lite",
+    "schema_version": "1",
+    "generator_ver": "v1"
+  },
+  {
+    "id": "2026-11-29-h01",
+    "created_at": "2026-11-29T11:31:58.204554+09:00",
+    "based_on": [
+      "2026-11-29-r01"
+    ],
+    "prose": "xAIが募集を開始したX Chatのリードエンジニア職は、E2EE暗号化やチャンネル・スレッド基盤をゼロから設計・実装する役割として定義されている。アーキテクト級の人材募集が開始されたばかりの段階で、21日という短期間に商用レベルのコラボレーション機能が一般公開に至る頻度は極めて低い。予告的な先行デモの可能性を排除しきれないものの、短期的な公式一般提供の発表は見送られる公算が大きい。",
+    "claim": "X社は今後21日以内に、公式ブログにおいてE2EE暗号化チャンネル機能を備えたX Chatの一般提供（GA）を発表しない。",
+    "subject": "X",
+    "resolution": {
+      "source": "https://blog.x.com/en_us",
+      "check_query": "X Chat",
+      "decider": "期日までに上記公式ブログにおいて、チャンネルまたはスレッド機能を備えた新しい「X Chat」の一般提供開始を伝える公式記事が公開されなければ的中。公開された場合は外れ。"
+    },
+    "deadline": "2026-12-20",
+    "confidence": 0.89,
+    "base_rate": 0.05,
+    "base_rate_class": "大手プラットフォーム企業が基盤設計リードの求人を出した大型機能を21日以内に一般提供発表する頻度",
+    "confidence_why": "機能非発生（起きない方）を予測。求人公開から21日以内の一般提供は開発サイクル上極めて稀であり、非発生の基準率0.95を起点としつつ、マスク氏特有の未完成段階での先行アナウンスリスクを織り込んで0.89に設定した。",
+    "counter": "求人は運用拡大のための追加採用に過ぎず、主要機能の開発は既に水面下で完了しており、突発的に新機能ローンチが発表される展開。",
+    "indicators": [
+      {
+        "sign": "xAIの該当求人（Lead Software Engineer, X Chat）が充足されずに継続掲載される",
+        "dir": "confirm"
+      },
+      {
+        "sign": "イーロン・マスク氏または公式アカウントがX Chatの新暗号化チャンネル機能の限定テスト開始を投稿する",
+        "dir": "kill"
+      }
+    ],
+    "signals": [],
+    "status": "pending",
+    "resolved_at": null,
+    "result": null,
+    "evidence": null,
+    "rejected": [],
+    "model": "gemini-3.8-flash",
     "schema_version": "1",
     "generator_ver": "v1"
   }

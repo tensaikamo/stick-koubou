@@ -10595,5 +10595,32 @@
     "body_fetched": true,
     "model": "gemini-3.8-flash",
     "related_ids": []
+  },
+  {
+    "id": "2026-11-29-r01",
+    "created_at": "2026-11-29T11:31:58.204554+09:00",
+    "headline": "xAIがエンドツーエンド暗号化コラボレーション基盤X Chatのリードエンジニア採用を開始",
+    "what_happened": "xAI（SpaceXSI）は、メッセージング基盤「X Chat」の開発を担うLead Software EngineerおよびPrincipal Software Engineerの募集を開始した。公募情報によると、チャンネル、スレッド、DM、プレゼンス、検索機能を含むコラボレーションプラットフォームの構築を目指している。マルチデバイス対応のエンドツーエンド暗号化（E2EE）とプライバシー保護型AI機能の統合が主要要件として記載されている。",
+    "background": "xAIとX（旧Twitter）はインフラやAIモデル開発で連携を深めており、Xのコミュニケーション機能をSlackやTeamsのような暗号化コラボレーションツールへ拡張する構想が進められている。",
+    "changed": "Xのメッセージング機能を単なるDMからE2EE暗号化およびグループコラボレーション機能を備えた独立プラットフォームへと拡張するエンジニアリング体制が公に立ち上がった。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/xai/jobs/5308947007",
+      "title": "[新規求人] xai: Lead Software Engineer, X Chat (Palo Alto, CA)",
+      "hn_score": 0,
+      "name": "求人:xai",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": [
+      "2026-11-25-r05",
+      "2026-11-25-r04",
+      "2026-11-22-r04",
+      "2026-11-22-r03",
+      "2026-11-18-r03",
+      "2026-11-13-r07"
+    ]
   }
 ]
