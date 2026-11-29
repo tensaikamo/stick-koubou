@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-28 12:32",
+  "updated_at": "2026-11-29 11:45",
   "score": {
     "hit": 23,
     "miss": 27,
     "total": 50,
     "rate": 0.46,
-    "pending": 5,
+    "pending": 6,
     "brier": 0.3096967200000001,
     "brier_n": 50,
     "brier_initial": 0.32268000000000013,
@@ -16,7 +16,7 @@
   },
   "next_due": {
     "date": "2026-11-29",
-    "days": 1
+    "days": 0
   },
   "decided": [
     {
@@ -299,6 +299,20 @@
       "counter": "既に韓国の大手通信キャリアやクラウド事業者との資本・業務提携が水面下で合意に達しており、求人公開に合わせて一気に公式発表を打つ可能性がある。",
       "evidence": "",
       "signals": []
+    },
+    {
+      "id": "2026-11-29-h01",
+      "claim": "X社は今後21日以内に、公式ブログにおいてE2EE暗号化チャンネル機能を備えたX Chatの一般提供（GA）を発表しない。",
+      "subject": "X",
+      "deadline": "2026-12-20",
+      "confidence": 0.89,
+      "initial_confidence": null,
+      "result": null,
+      "status": "pending",
+      "alert": false,
+      "counter": "求人は運用拡大のための追加採用に過ぎず、主要機能の開発は既に水面下で完了しており、突発的に新機能ローンチが発表される展開。",
+      "evidence": "",
+      "signals": []
     }
   ],
   "threads": [
@@ -332,11 +346,6 @@
       "events": [
         {
           "date": "2026-11-22",
-          "headline": "xAIがオンライン安全規制準拠を担当するSafety Compliance TPMを募集",
-          "url": "https://job-boards.greenhouse.io/xai/jobs/5300875007"
-        },
-        {
-          "date": "2026-11-22",
           "headline": "xAIがメンフィスデータセンターの建設・拠点効率リードエンジニアを募集",
           "url": "https://job-boards.greenhouse.io/xai/jobs/5303782007"
         },
@@ -349,6 +358,11 @@
           "date": "2026-11-25",
           "headline": "xaiがLead Automation & Controls Engineer, Data Center Facilitiesの求人を公開",
           "url": "https://job-boards.greenhouse.io/xai/jobs/5308892007"
+        },
+        {
+          "date": "2026-11-29",
+          "headline": "xAIがエンドツーエンド暗号化コラボレーション基盤X Chatのリードエンジニア採用を開始",
+          "url": "https://job-boards.greenhouse.io/xai/jobs/5308947007"
         }
       ]
     },
@@ -404,6 +418,13 @@
     }
   ],
   "records": [
+    {
+      "id": "2026-11-29-r01",
+      "date": "2026-11-29",
+      "headline": "xAIがエンドツーエンド暗号化コラボレーション基盤X Chatのリードエンジニア採用を開始",
+      "certainty": "confirmed",
+      "url": "https://job-boards.greenhouse.io/xai/jobs/5308947007"
+    },
     {
       "id": "2026-11-28-r02",
       "date": "2026-11-28",
@@ -480,14 +501,7 @@
       "headline": "anthropic: Applied AI Architect, Technology Partnershipsの求人公開",
       "certainty": "confirmed",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491480008"
-    },
-    {
-      "id": "2026-11-24-r06",
-      "date": "2026-11-24",
-      "headline": "ComplexIF: A Challenging Multi-Turn, Multi-Constraint Instruction-Following Benchmark",
-      "certainty": "confirmed",
-      "url": "https://arxiv.org/abs/2611.29775v1"
     }
   ],
-  "record_count": 394
+  "record_count": 395
 }
