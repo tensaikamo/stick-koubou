@@ -1,24 +1,44 @@
 {
-  "updated_at": "2026-11-29 11:45",
+  "updated_at": "2026-11-30 11:59",
   "score": {
-    "hit": 23,
+    "hit": 25,
     "miss": 27,
-    "total": 50,
-    "rate": 0.46,
-    "pending": 6,
-    "brier": 0.3096967200000001,
-    "brier_n": 50,
-    "brier_initial": 0.32268000000000013,
+    "total": 52,
+    "rate": 0.4807692307692308,
+    "pending": 5,
+    "brier": 0.2980435576923078,
+    "brier_n": 52,
+    "brier_initial": 0.3106576923076924,
     "baseline": {
       "always50": 0.25,
       "always50_note": "常に50%と答えた場合の値。問題セットに依らず一定なので直接比較できる"
     }
   },
   "next_due": {
-    "date": "2026-11-29",
-    "days": 0
+    "date": "2026-12-08",
+    "days": 8
   },
   "decided": [
+    {
+      "id": "2026-11-16-h01",
+      "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいて「Claude Code」専用の独立した料金体系または新有料プランの開始を公表しない",
+      "subject": "Anthropic",
+      "deadline": "2026-11-30",
+      "confidence": 0.927,
+      "initial_confidence": 0.89,
+      "result": "hit",
+      "status": "resolved",
+      "alert": false,
+      "counter": "Claude Codeが個別課金基盤を待たず、既存のClaude APIトークン従量課金の枠組みをそのまま流用して先行発表される場合は予測が外れる",
+      "evidence": "指定された公式ニュースルームの期間内の記事一覧に、Claude Codeの個別料金プラン導入に関する公式発表は掲載されておらず、予測が的中した。",
+      "signals": [
+        {
+          "date": "2026-11-16",
+          "dir": "confirm",
+          "why": "AnthropicにおいてBilling Platform担当エンジニアリングマネージャー（Engineering Manager, Billing Platform）の求人掲載が確認されたため。"
+        }
+      ]
+    },
     {
       "id": "2026-11-13-h01",
       "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいて新しいパートナープログラムの名称や提供地域に関する告知を掲載しない。",
@@ -45,6 +65,20 @@
       "alert": false,
       "counter": "すでに水面下で進んでいた現地での提携案件や法人登記が急遽プレスリリースとして発表される可能性",
       "evidence": "Anthropic公式ニュースルームを確認したところ、2026-11-10から2026-11-24の期限内にオーストラリア市場向けの現地法人設立や提携に関するプレスリリースは掲載されていない。",
+      "signals": []
+    },
+    {
+      "id": "2026-11-08-h01",
+      "claim": "Anthropicは今後21日以内に、公式ニュースルームにおいて、法執行機関からの要請に関する年次または四半期の透明性レポート（Transparency Report）を公開しない。",
+      "subject": "Anthropic",
+      "deadline": "2026-11-29",
+      "confidence": 0.91,
+      "initial_confidence": null,
+      "result": "hit",
+      "status": "resolved",
+      "alert": false,
+      "counter": "既に社内で法執行要請データの集計と公表準備が完了しており、採用活動の対外公表と歩調を合わせて先行してレポートをリリースする場合。",
+      "evidence": "2026年11月8日から29日までの期日内に、公式ニュースルームにおいて透明性レポートの公開は確認されなかったため、予測は的中した。",
       "signals": []
     },
     {
@@ -182,82 +216,9 @@
       "counter": "予告から急遽フィードバックを受けて想定以上に早い段階でメジャーバージョンが切られる可能性",
       "evidence": "GitHubのreleasesページにおいて、2026年10月8日から22日までの最新リリースはv2.32.0であり、v3.0.0等の新しいメジャーバージョンタグは公開されなかった。",
       "signals": []
-    },
-    {
-      "id": "2026-09-26-h01",
-      "claim": "Googleは今後14日以内に、PyPIにおいて「google-genai」のバージョン3.0.0以上をリリースしない",
-      "subject": "Google",
-      "deadline": "2026-10-10",
-      "confidence": 0.95,
-      "initial_confidence": 0.73,
-      "result": "hit",
-      "status": "resolved",
-      "alert": false,
-      "counter": "Googleがエージェントプラットフォーム統合を最優先し、移行猶予を置かずにv3.0.0を先行投入して旧インターフェースを即時切り捨てる展開",
-      "evidence": "判定期限日である2026年10月10日時点で、PyPIにおけるgoogle-genaiの最新バージョンは2.29.0であり、バージョン3.0.0以上はリリースされていないことが確認できるため。",
-      "signals": [
-        {
-          "date": "2026-10-08",
-          "dir": "confirm",
-          "why": "google-genai Python SDKの2.x系マイナーバージョンであるv2.29.0がリリースされたため。"
-        },
-        {
-          "date": "2026-10-09",
-          "dir": "confirm",
-          "why": "google-genai Python SDKの2.x系マイナーバージョンであるv2.29.0がリリースされたため。"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-25-h01",
-      "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいて東南アジア地域を主眼とした新規の事業提携や顧客導入事例を発表しない。",
-      "subject": "Anthropic",
-      "deadline": "2026-10-09",
-      "confidence": 0.65,
-      "initial_confidence": null,
-      "result": "hit",
-      "status": "resolved",
-      "alert": false,
-      "counter": "すでに水面下で進んでいた大型の地域提携が、現地オフィスの本格稼働に合わせて今まさに矢継ぎ早に発表される可能性。",
-      "evidence": "指定期間内(2026-09-25〜2026-10-09)のAnthropicニュースルームにおいて、東南アジア地域を主眼とした新規の事業提携や顧客導入事例に関する発表は確認されないため。",
-      "signals": []
     }
   ],
   "pending": [
-    {
-      "id": "2026-11-08-h01",
-      "claim": "Anthropicは今後21日以内に、公式ニュースルームにおいて、法執行機関からの要請に関する年次または四半期の透明性レポート（Transparency Report）を公開しない。",
-      "subject": "Anthropic",
-      "deadline": "2026-11-29",
-      "confidence": 0.91,
-      "initial_confidence": null,
-      "result": null,
-      "status": "pending",
-      "alert": false,
-      "counter": "既に社内で法執行要請データの集計と公表準備が完了しており、採用活動の対外公表と歩調を合わせて先行してレポートをリリースする場合。",
-      "evidence": "",
-      "signals": []
-    },
-    {
-      "id": "2026-11-16-h01",
-      "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいて「Claude Code」専用の独立した料金体系または新有料プランの開始を公表しない",
-      "subject": "Anthropic",
-      "deadline": "2026-11-30",
-      "confidence": 0.927,
-      "initial_confidence": 0.89,
-      "result": null,
-      "status": "pending",
-      "alert": false,
-      "counter": "Claude Codeが個別課金基盤を待たず、既存のClaude APIトークン従量課金の枠組みをそのまま流用して先行発表される場合は予測が外れる",
-      "evidence": "",
-      "signals": [
-        {
-          "date": "2026-11-16",
-          "dir": "confirm",
-          "why": "AnthropicにおいてBilling Platform担当エンジニアリングマネージャー（Engineering Manager, Billing Platform）の求人掲載が確認されたため。"
-        }
-      ]
-    },
     {
       "id": "2026-11-24-h01",
       "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいて新しいパートナープログラムや統合プラットフォームの大規模な一般提供開始を発表しない。",
@@ -297,6 +258,20 @@
       "status": "pending",
       "alert": false,
       "counter": "既に韓国の大手通信キャリアやクラウド事業者との資本・業務提携が水面下で合意に達しており、求人公開に合わせて一気に公式発表を打つ可能性がある。",
+      "evidence": "",
+      "signals": []
+    },
+    {
+      "id": "2026-11-30-h01",
+      "claim": "xAIは今後14日以内に、公式ニュースルームまたは公式ブログにおいて「X Chat」の一般提供開始やE2EE機能の実装完了を発表しない。",
+      "subject": "xAI",
+      "deadline": "2026-12-14",
+      "confidence": 0.78,
+      "initial_confidence": null,
+      "result": null,
+      "status": "pending",
+      "alert": false,
+      "counter": "イーロン・マスクの強力な主導のもとで外部パートナーや既存コードベースを急遽流用し、想定外のスピードで数日以内にベータ版や機能公開が行われるケース。",
       "evidence": "",
       "signals": []
     },
@@ -345,16 +320,6 @@
       "subject": "xAI",
       "events": [
         {
-          "date": "2026-11-22",
-          "headline": "xAIがメンフィスデータセンターの建設・拠点効率リードエンジニアを募集",
-          "url": "https://job-boards.greenhouse.io/xai/jobs/5303782007"
-        },
-        {
-          "date": "2026-11-25",
-          "headline": "xaiがGlobal Supervisor, Law Enforcement Response Teamの求人を公開",
-          "url": "https://job-boards.greenhouse.io/xai/jobs/5308378007"
-        },
-        {
           "date": "2026-11-25",
           "headline": "xaiがLead Automation & Controls Engineer, Data Center Facilitiesの求人を公開",
           "url": "https://job-boards.greenhouse.io/xai/jobs/5308892007"
@@ -363,6 +328,16 @@
           "date": "2026-11-29",
           "headline": "xAIがエンドツーエンド暗号化コラボレーション基盤X Chatのリードエンジニア採用を開始",
           "url": "https://job-boards.greenhouse.io/xai/jobs/5308947007"
+        },
+        {
+          "date": "2026-11-30",
+          "headline": "xAIがEMEA/MENAセールス担当エグゼクティブアシスタントの求人を公開",
+          "url": "https://job-boards.greenhouse.io/xai/jobs/5308347007"
+        },
+        {
+          "date": "2026-11-30",
+          "headline": "xAIがX Chat向けプリンシパルソフトウェアエンジニアの求人を公開",
+          "url": "https://job-boards.greenhouse.io/xai/jobs/5308958007"
         }
       ]
     },
@@ -419,6 +394,34 @@
   ],
   "records": [
     {
+      "id": "2026-11-30-r04",
+      "date": "2026-11-30",
+      "headline": "選択的能力忘却のための因果幾何学的フレームワークに関する論文が公開",
+      "certainty": "reported",
+      "url": "https://arxiv.org/abs/2611.35555v1"
+    },
+    {
+      "id": "2026-11-30-r03",
+      "date": "2026-11-30",
+      "headline": "フロンティアLLMエージェントの自発的コミュニケーションに関する論文が公開",
+      "certainty": "reported",
+      "url": "https://arxiv.org/abs/2611.35556v1"
+    },
+    {
+      "id": "2026-11-30-r02",
+      "date": "2026-11-30",
+      "headline": "xAIがEMEA/MENAセールス担当エグゼクティブアシスタントの求人を公開",
+      "certainty": "reported",
+      "url": "https://job-boards.greenhouse.io/xai/jobs/5308347007"
+    },
+    {
+      "id": "2026-11-30-r01",
+      "date": "2026-11-30",
+      "headline": "xAIがX Chat向けプリンシパルソフトウェアエンジニアの求人を公開",
+      "certainty": "reported",
+      "url": "https://job-boards.greenhouse.io/xai/jobs/5308958007"
+    },
+    {
       "id": "2026-11-29-r01",
       "date": "2026-11-29",
       "headline": "xAIがエンドツーエンド暗号化コラボレーション基盤X Chatのリードエンジニア採用を開始",
@@ -473,35 +476,7 @@
       "headline": "xaiがLead Automation & Controls Engineer, Data Center Facilitiesの求人を公開",
       "certainty": "confirmed",
       "url": "https://job-boards.greenhouse.io/xai/jobs/5308892007"
-    },
-    {
-      "id": "2026-11-25-r03",
-      "date": "2026-11-25",
-      "headline": "anthropicがEngineering Manager, Cybersecurity Productsの求人を公開",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5494120008"
-    },
-    {
-      "id": "2026-11-25-r02",
-      "date": "2026-11-25",
-      "headline": "anthropicがManager, Compliance & Regulatory Operationsの求人を公開",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5489900008"
-    },
-    {
-      "id": "2026-11-25-r01",
-      "date": "2026-11-25",
-      "headline": "anthropicがSafeguards Enforcement Analystの求人を公開",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5494145008"
-    },
-    {
-      "id": "2026-11-24-r07",
-      "date": "2026-11-24",
-      "headline": "anthropic: Applied AI Architect, Technology Partnershipsの求人公開",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491480008"
     }
   ],
-  "record_count": 395
+  "record_count": 399
 }
