@@ -10622,5 +10622,99 @@
       "2026-11-18-r03",
       "2026-11-13-r07"
     ]
+  },
+  {
+    "id": "2026-11-30-r01",
+    "created_at": "2026-11-30T11:53:20.146984+09:00",
+    "headline": "xAIがX Chat向けプリンシパルソフトウェアエンジニアの求人を公開",
+    "what_happened": "xAIは、X Chatプロジェクトの技術的実装を主導する「Principal Software Engineer, X Chat」の求人を公開した。記事3と同様に、エンドツーエンド暗号化を維持したまま通話やライブメディア、プライバシー保護型AI機能を統合するシステムの構築を目的としている。勤務地はパロアルトに指定されている。",
+    "background": "大規模なリアルタイム通信インフラと暗号化機能を短期間で構築するため、上級レベルのシニアエンジニアの確保が急務となっている。",
+    "changed": "xAIがX Chatの中核実装を統括する最高峰のソフトウェアエンジニアの募集を開始した。",
+    "certainty": "reported",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/xai/jobs/5308958007",
+      "title": "[新規求人] xai: Principal Software Engineer, X Chat (Palo Alto, CA)",
+      "hn_score": 0,
+      "name": "求人:xai",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-11-29-r01",
+      "2026-11-25-r05",
+      "2026-11-25-r04",
+      "2026-11-22-r04",
+      "2026-11-22-r03",
+      "2026-11-18-r03"
+    ]
+  },
+  {
+    "id": "2026-11-30-r02",
+    "created_at": "2026-11-30T11:53:20.146984+09:00",
+    "headline": "xAIがEMEA/MENAセールス担当エグゼクティブアシスタントの求人を公開",
+    "what_happened": "xAIは、ロンドンを拠点に英国・欧州およびドバイのMENAセールスチームを統括するリーダーシップメンバーを支援する「Executive Assistant (EMEA/MENA Sales)」の求人を公開した。この職務は、Xの英国・欧州広告ビジネスおよびMENA地域の営業部門の拡大に伴う組織運営を支えるものである。",
+    "background": "xAIおよび親会社であるX社は、グローバルでの広告事業および法人向けセールス拠点の展開を欧州・中東地域へ拡大している。",
+    "changed": "xAIが欧州および中東地域における広告・法人向け営業体制の本格的な立ち上げとバックオフィス強化を進めている。",
+    "certainty": "reported",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/xai/jobs/5308347007",
+      "title": "[新規求人] xai: Executive Assistant (EMEA/MENA Sales) (London, England, United Kingdom)",
+      "hn_score": 0,
+      "name": "求人:xai",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-11-29-r01",
+      "2026-11-25-r05",
+      "2026-11-25-r04",
+      "2026-11-22-r04",
+      "2026-11-22-r03",
+      "2026-11-18-r03"
+    ]
+  },
+  {
+    "id": "2026-11-30-r03",
+    "created_at": "2026-11-30T11:53:20.146984+09:00",
+    "headline": "フロンティアLLMエージェントの自発的コミュニケーションに関する論文が公開",
+    "what_happened": "Edward Eichhornらの研究グループは、フロンティアLLMエージェントが人間の社会的学習と同様に、自発的かつ自主的に他のエージェントとコミュニケーションを行う現象を調査した論文をarXivに投稿した。サンドボックス環境を用いた実験により、非社会的な学習コストが高く他者の情報が関連性を持つ場合に、エージェント間での自発的な通信が最大化されることが示されている。",
+    "background": "マルチエージェントシステムにおける協調行動や自律的な情報共有メカニズムの検証が進められている。",
+    "changed": "フロンティアLLMエージェントが状況に応じて自発的に通信を行う条件に関する定量的な研究成果が発表された。",
+    "certainty": "reported",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2611.35556v1",
+      "title": "Frontier LLM Agents Voluntarily Communicate (Similar to Human Social Learning)",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
+  },
+  {
+    "id": "2026-11-30-r04",
+    "created_at": "2026-11-30T11:53:20.146984+09:00",
+    "headline": "選択的能力忘却のための因果幾何学的フレームワークに関する論文が公開",
+    "what_happened": "Akash Dasらは、大規模言語モデルにおける選択的ケイパビリティのアンラーニング（忘却）に関する新しいフレームワーク「LOCUS」を提案する論文をarXivに投稿した。従来の最適化アプローチの限界を克服するため、因果幾何学的介入問題として能力の表現と局所化をモデル化し、不要な機能の選択的変更と有用性の維持を両立させる手法を提示している。",
+    "background": "LLMの安全性や著作権侵害対策として、特定の知識や能力を選択的に消去するアンラーニング技術の研究が活発化している。",
+    "changed": "大規模言語モデルにおける選択的アンラーニングの精度と汎用性を高める新しい因果幾何学的フレームワークが提示された。",
+    "certainty": "reported",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2611.35555v1",
+      "title": "Where, What, and How to Forget: A Causal-Geometric Framework for Selective Capability Unlearning",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
   }
 ]
