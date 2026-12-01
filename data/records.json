@@ -10716,5 +10716,119 @@
     "body_fetched": true,
     "model": "gemini-3.5-flash-lite",
     "related_ids": []
+  },
+  {
+    "id": "2026-12-01-r01",
+    "created_at": "2026-12-01T19:07:17.619517+09:00",
+    "headline": "openai Python SDK v3.61.0 リリース",
+    "what_happened": "OpenAIは公式Python SDKのバージョン3.61.0をPyPIにリリースした。本文はPyPI上のパッケージ配布ページであり、同期および非同期のHTTPXベースのクライアント提供が含まれている。body_fetched=trueにより詳細な説明テキストを確認済みである。",
+    "background": "OpenAI APIをPythonから利用するための公式ラッパーライブラリであり、定期的なマイナーバージョン更新が行われている。",
+    "changed": "openai Python SDKがv3.61.0へ更新された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/openai/3.61.0/",
+      "title": "openai Python SDK v3.61.0 リリース",
+      "hn_score": 0,
+      "name": "PyPI:openai",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-11-28-r01",
+      "2026-11-25-r06",
+      "2026-11-24-r01",
+      "2026-11-17-r02",
+      "2026-11-16-r02",
+      "2026-11-13-r01"
+    ]
+  },
+  {
+    "id": "2026-12-01-r02",
+    "created_at": "2026-12-01T19:07:17.619517+09:00",
+    "headline": "anthropic Python SDK v2.15.0 リリース",
+    "what_happened": "Anthropicは公式Python SDKのバージョン2.15.0をPyPIにリリースした。Claude APIへアクセスするための機能を含み、公式ドキュメントへのリンクが案内されている。body_fetched=trueによりパッケージ情報を確認済みである。",
+    "background": "Anthropicの提供するClaude APIをPython環境から呼び出すための公式クライアントライブラリ。",
+    "changed": "anthropic Python SDKがv2.15.0へ更新された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/anthropic/2.15.0/",
+      "title": "anthropic Python SDK v2.15.0 リリース",
+      "hn_score": 0,
+      "name": "PyPI:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-11-26-r01",
+      "2026-11-25-r07",
+      "2026-11-25-r03",
+      "2026-11-25-r02",
+      "2026-11-25-r01",
+      "2026-11-24-r07"
+    ]
+  },
+  {
+    "id": "2026-12-01-r03",
+    "created_at": "2026-12-01T19:07:17.619517+09:00",
+    "headline": "vllm v0.34.1rc0 リリース候補の公開",
+    "what_happened": "vLLMプロジェクトは、SM100向けTP=2およびTP=8のスキニーGEMMプラン追加などのパフォーマンス改善を含むv0.34.1rc0を公開した。body_fetched=trueによりリリースノートを確認済みである。",
+    "background": "LLMの高スループットかつメモリ効率の高い推論およびサービングエンジンとしてのオープンソース実装。",
+    "changed": "vllmの次期バージョンに向けたリリース候補(v0.34.1rc0)が作成された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0",
+      "title": "v0.34.1rc0: [Perf][Qwen4Exp] Add SM100 TP=2 and TP=8 skinny GEMM plans (#69529)",
+      "hn_score": 0,
+      "name": "GH:vllm",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
+  },
+  {
+    "id": "2026-12-01-r04",
+    "created_at": "2026-12-01T19:07:17.619517+09:00",
+    "headline": "llama.cpp b12894 リリース",
+    "what_happened": "ggml-orgはllama.cppのビルドb12894を公開し、Vulkanバックエンドにおける大規模ROLLシフトの修正が行われた。body_fetched=trueにより変更履歴を確認済みである。",
+    "background": "ローカル環境でのLLM推論を高速に行うためのC/C++ベースの軽量フレームワーク。",
+    "changed": "llama.cppがビルドb12894へ更新された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12894",
+      "title": "b12894",
+      "hn_score": 0,
+      "name": "GH:llama.cpp",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
+  },
+  {
+    "id": "2026-12-01-r05",
+    "created_at": "2026-12-01T19:07:17.619517+09:00",
+    "headline": "ollama v0.40.20-rc0 リリース候補の公開",
+    "what_happened": "Ollamaは、llama-serverのバンプなどの変更を含むv0.40.20-rc0のリリース候補を公開した。body_fetched=trueによりGitHub上のプルリクエストおよびタグ情報を確認済みである。",
+    "background": "ローカルマシン上で多様なオープンウェイトモデルを簡単に実行するためのランタイム環境。",
+    "changed": "ollamaの次期バージョンに向けたv0.40.20-rc0が作成された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+      "title": "v0.40.20",
+      "hn_score": 0,
+      "name": "GH:ollama",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
   }
 ]
