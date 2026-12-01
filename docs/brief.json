@@ -1,72 +1,61 @@
 {
-  "date": "2026-11-28",
-  "updated_at": "2026-11-28 12:42",
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01 19:11",
   "build_id": "truthful-ui-v1",
-  "omote": "OpenRouterの提供価格改定で、DeepSeek V4.1 Flashが64%引き、Thinking MachinesのInkling 2 Smallが50%引きと、軽量帯モデルの集中値下げが観測された。NVIDIA NemotronやReflectionの大型モデルも追随し、複数ベンダーが同日に推論課金を引き下げている。",
-  "ura": "これは単なる囲い込み競争ではない。量子化実行基盤の普及で軽量モデルの限界費用がゼロに近づいた結果、アグリゲーターが『推論マージンで稼ぐ構造』を捨て、『トークンのルーティング量を集めて上位モデルへ誘導する導線争い』にシフトした動きだ。個人が取るべき手は単なるコスト削減ではなく、これまでAPIコスト上不可能だった『1リクエストあたり3〜5回の多段プロンプト直列呼び出し』を同一予算で組む構造への切り替えだ。",
-  "ura_taikou": "単に特定モデルの利用需要が冷え込んだことによる在庫調整値下げという見立ても検討したが、複数ベンダーの競合モデルが同一タイミングで一斉に引き下げられていることから、構造的な推論基盤の低価格化競争と判断した。",
-  "dousuru": "現在運用中のWebアプリのAPI呼び出し構成を見直せ。ユーザー入力の処理を単一の汎用モデルに任せるのをやめ、今回半額以下になったDeepSeek V4.1 FlashまたはInkling 2 Smallを『入力の前処理・整形』と『出力の検証』に挟む3段チェーンに再設計しろ。iPhoneのSafariでGitHubのリポジトリ画面を開き、API呼び出し関数に前処理・検証用の軽量モデルエンドポイントを追加するコードをWebエディタから直接編集してコミットしろ。",
-  "kan": "OpenRouter等の主要推論ハブにおいて、今回と同等規模（主要5モデル以上で30%超）の集中値下げが今後30日以内に再発生する確率は35%程度と見る。主要プロバイダの価格改定サイクル（四半期に1回程度という基準率）に照らし、各ホスティング業者の短期的な利幅削減余力は今回の改定で一旦枯渇したはずだ。",
-  "kan_konkyo": "年3〜4回程度の主要プロバイダ価格改定頻度に対し、今回は1日で6モデルに及ぶ異例の集中値下げが既に消化された点。",
-  "kan_hantai": "競合する推論プロバイダ（Together AIやGroq等）が即座に対抗ダンピングを仕掛け、アグリゲーター間でのシェア争奪戦が泥沼化するシナリオ。",
-  "kan_conf": 0.2,
-  "ippan": "AIツールの基盤コストが急落しています。既存のAI組み込みサービスを利用している場合、同等の処理を最新の低価格APIで内製・代替できないか確認してください。高価なオールインワンツールを契約し続ける必要性が薄れています。",
+  "omote": "OpenRouter上のDeepSeek V4.1 Flash 1017が93%の価格引き下げを実施した。また、Anthropicが東京で事業開発の新規求人を公開し、国内展開を急加速させている。",
+  "ura": "APIの極端な価格破壊は、資本力のない個人が低コストなモデルを組み合わせて独自のマイクロSaaSを構築するための最大の追い風となる。大手がエンタープライズ市場を争う一方で、個人はそこに追いつかない中小企業の隙を突くべきだ。",
+  "ura_taikou": "価格競争ではなく、プラットフォーム側が閉鎖的な囲い込みを強化してAPIの直接利用を制限するという仮説は、オープンソースとアグリゲーター間の競争激化により棄却される。",
+  "dousuru": "OpenRouterのダッシュボードを開き、DeepSeek V4.1 Flashを組み込んだAPI呼び出しのコスト試算を今夜中に終わらせておけ。大手が無視する月商数十万円規模のローカル企業へAI導入を提案するメールを3通書き上げろ。",
+  "kan": "OpenRouter等のアグリゲーター経由におけるオープン・準オープンモデルの価格破壊により、今後30日以内に主要APIプロバイダーの間で追加の抜本的な基本料金引き下げが連鎖すると見る。",
+  "kan_konkyo": "OpenRouter上のDeepSeek V4.1 Flashが93%という極端な値下げを即座に反映させた一次データに基づいている。",
+  "kan_hantai": "他社が価格追随をあきらめ、むしろ独占的な高単価路線を維持してカルテルを形成すること。",
+  "kan_conf": 0.28,
+  "ippan": "AIサービスの価格競争が激化し、これまで高価だった高度な機能が驚くほど安く使えるようになっています。ただし、過剰な広告や「誰でも簡単に儲かる」をうたう詐欺的な高額商材には近づかず、公式の安価なAPIやブラウザ版の無料枠を賢く組み合わせて実利だけを抜いていきましょう。",
   "votes": [
-    0.18,
-    0.35,
-    0.2
+    0.28,
+    0.42,
+    0.25
   ],
   "mijoriku": [
     {
-      "title": "Thinking Machines Inkling 2シリーズの半額改定",
-      "desc": "軽量推論モデルInkling 2 Smallが50%、Miniが20%の大幅値下げを実施した動き。",
-      "why": "日本では大手モデルの話題が独占しているが、裏側のパイプラインで動かす前処理・自動検閲用パーツとして極めて実用的な単価に落ちたため。"
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "desc": "AllenAIによる小型ハイブリッドモデルスイートの公開",
+      "why": "スマホやブラウザからでも効率的に処理を回す軽量モデルの選択肢が増えるため、高額な商用API依存から逃れる個人開発の強力な武器になるから"
+    },
+    {
+      "title": "Otari Subscriptions: Making open-weight models the easy choice for coding",
+      "desc": "オープンウェイトモデルベースのコーディング環境のサブスク提供",
+      "why": "高額な閉鎖型エージェントに依存せず、個人が低コストで開発環境を自前化するための実用的な逃げ道になるから"
     }
   ],
   "diffs": [
-    "[差分] 価格が動いた: Thinking Machines: Inkling 2 Mini 値下げ 20%",
-    "[差分] 価格が動いた: Thinking Machines: Inkling 2 Small 値下げ 50%",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1017 値下げ 50%",
-    "[差分] 価格が動いた: Reflection: Beam 1.0 501B A23B 値下げ 17%",
-    "[差分] 価格が動いた: NVIDIA: Nemotron 3.5 Super VL 値下げ 4%",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 値下げ 64%"
+    "[差分] 退役予定日が設定された: Upstage: Solar Mini 4 → 2026-12-03",
+    "[差分] 退役予定日が設定された: MoonshotAI: Kimi K2 0905 → 2026-12-31",
+    "[差分] 退役予定日が設定された: Sao10K: Llama 3.1 Euryale 70B v2.2 → 2026-12-01",
+    "[差分] 退役予定日が設定された: Sao10K: Llama 3 8B Lunaris → 2026-12-01",
+    "[差分] 価格が動いた: Tencent: Hy4 flash 値上げ 100%",
+    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1017 値下げ 93%"
   ],
   "evidence": [
     {
-      "claim": "DeepSeek V4.1 Flashが64%引き、Inkling 2 Smallが50%引きなど同日に大幅なAPI値下げが集中した",
-      "confidence": 0.95,
-      "disconfirm": "OpenRouterの価格表記ミスであり、数日以内に改定前の料率へ差し戻される",
+      "claim": "DeepSeek V4.1 Flash 1017が93%の大幅値下げを実施した",
+      "confidence": 0.9,
+      "disconfirm": "価格改定が一部のテスト環境のみに限定され、即座に通常の高額価格へロールバックされること",
       "sources": [
         {
-          "title": "[差分] 価格が動いた: Thinking Machines: Inkling 2 Small 値下げ 50%",
-          "url": "https://openrouter.ai/models"
-        },
-        {
-          "title": "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 値下げ 64%",
+          "title": "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1017 値下げ 93%",
           "url": "https://openrouter.ai/models"
         }
       ]
     },
     {
-      "claim": "軽量モデルの限界コスト低下に伴い、複数ホスティング業者がマージンを圧縮して追随している",
-      "confidence": 0.8,
-      "disconfirm": "特定GPUクラスタの余剰在庫を捌くための一時的な限定キャンペーンに留まる",
+      "claim": "Anthropicが東京でのビジネス開発担当求人を通じて日本市場での営業を本格化させている",
+      "confidence": 0.85,
+      "disconfirm": "日本法人や専任担当の設置が見送られ、採用活動が無期限に凍結されること",
       "sources": [
         {
-          "title": "[差分] 価格が動いた: Thinking Machines: Inkling 2 Mini 値下げ 20%",
-          "url": "https://openrouter.ai/models"
-        },
-        {
-          "title": "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1017 値下げ 50%",
-          "url": "https://openrouter.ai/models"
-        },
-        {
-          "title": "[差分] 価格が動いた: Reflection: Beam 1.0 501B A23B 値下げ 17%",
-          "url": "https://openrouter.ai/models"
-        },
-        {
-          "title": "[差分] 価格が動いた: NVIDIA: Nemotron 3.5 Super VL 値下げ 4%",
-          "url": "https://openrouter.ai/models"
+          "title": "[新規求人] anthropic: Business Development Representative (Tokyo, Japan)",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496157008"
         }
       ]
     }

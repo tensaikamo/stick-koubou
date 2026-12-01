@@ -1,165 +1,163 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-12-01",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "単一モデル依存の処理のうち、前処理に切り出せる箇所はどこか",
-    "値下げされた軽量モデルで多段化すべき機能は検証か入力整形か",
-    "浮いたAPI予算を多段推論の品質向上とテストのどちらに配分するか"
+    "OpenRouterのDeepSeek価格引き下げを受け、手元のiPhoneからAPI経由で試算できる月商数十万円規模のローカル企業リストを何社特定したか？",
+    "Anthropicの国内展開加速に対し、Python SDK v2.15を叩いて自社用簡易ツールのラッパー設計に今日着手したか？",
+    "大手のエンタープライズ争いから零れ落ちる中小企業の隙を突く営業文面を、今日何通書き上げたか？"
   ],
   "moves": [
     {
-      "t": "API呼び出し関数を軽量モデル前処理に修正する",
-      "why": "DeepSeek V4.1 Flashの値下げにより、単一モデル処理から前処理付き2段構成への改修コストが吸収可能になったためだ。",
+      "t": "OpenRouterでDeepSeek V4.1 FlashのAPIコスト試算をiPhoneのブラウザで完了させる",
+      "why": "価格引き下げの数値を直接叩き、自身のコスト構造を把握するため",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
-      "success_p": 0.55,
-      "success_p_min": 0.45,
-      "success_p_max": 0.65,
-      "success_why": "GitHubのWebエディタによる単一エンドポイント変更は過去のコード修正と同等の難易度だからだ。",
+      "success_p": 0.85,
+      "success_p_min": 0.8,
+      "success_p_max": 0.9,
+      "success_why": "ダッシュボードの料金表と計算式は常に公開されており確認可能なため",
       "value_score": 3,
       "learning_value": 4,
-      "time_minutes": 20,
+      "time_minutes": 15,
       "payback_days": 0,
-      "outcome": "前処理用モデル呼び出しを含む更新コミットログ",
-      "category": "build",
+      "outcome": "API呼び出し1万回あたりの正確なコスト試算メモ",
+      "category": "research",
       "terminal": false,
-      "impact_min": 0.05,
-      "impact_max": 0.15,
-      "impact_why": "単一呼び出しのボトルネックを解消する基盤コードになるため。",
+      "impact_min": 0.1,
+      "impact_max": 0.2,
+      "impact_why": "初期の経済合理性を確認する基礎作業であるため",
       "evidence_ids": [
-        "2026-08-01-r02",
-        "action-history"
+        "2026-12-01-r02"
       ],
       "assumptions": [
-        "GitHubリポジトリにiPhoneのSafariから編集権限でアクセス可能であること"
+        "OpenRouterの価格表が正確であること"
       ],
-      "disconfirm": "前処理呼び出しを追加したことで全体のレイテンシが許容範囲を超える場合",
-      "continue_if": "前処理による整形後のトークン消費量が主モデル単体時より減少した場合",
-      "stop": "前処理モデルのエラー率が5%を超えて処理が頻繁に停止する場合"
+      "disconfirm": "APIの仕様や価格が急に変更されること",
+      "continue_if": "試算結果が想定内の低コストに収まること",
+      "stop": "APIコストが予算を大幅に超える場合"
     },
     {
-      "t": "過去の失敗入力を3件抽出し前処理プロンプトを作る",
-      "why": "軽量モデルに渡す入力整形の要件を実際の入力失敗例に基づいて定義するためだ。",
+      "t": "月商数十万円規模の地域ローカル企業向けAI導入提案メールを3通書き上げる",
+      "why": "大手が無視する市場の隙を突き、個人ならではの先回り営業を行うため",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
-      "success_p": 0.7,
-      "success_p_min": 0.6,
-      "success_p_max": 0.8,
-      "success_why": "Webアプリの運用履歴から入力崩れログを直接参照できるため。",
-      "value_score": 3,
-      "learning_value": 3,
-      "time_minutes": 25,
-      "payback_days": 0,
-      "outcome": "入力正規化用の前処理プロンプト定義文",
-      "category": "review",
-      "terminal": false,
-      "impact_min": 0.05,
-      "impact_max": 0.1,
-      "impact_why": "前処理モデルに与える指示の品質を左右する基礎データになるため。",
-      "evidence_ids": [
-        "action-history"
-      ],
-      "assumptions": [
-        "アプリの過去ログに入力形式の不備によるエラー記録が存在すること"
-      ],
-      "disconfirm": "エラーの原因がプロンプト構造ではなく外部API障害のみに起因している場合",
-      "continue_if": "前処理プロンプトを適用して入力エラーが再現しなくなった場合",
-      "stop": "抽出した3件すべてで前処理による改善の余地が見当たらない場合"
-    },
-    {
-      "t": "3段直列パイプラインを本番環境へデプロイする",
-      "why": "前処理・主推論・検証の直列構造を実稼働させ、実トラフィック下での動作を検証するためだ。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.45,
-      "success_p_min": 0.35,
-      "success_p_max": 0.55,
-      "success_why": "GitHubのコミット連動で自動デプロイが走る構成が既に整っているからだ。",
+      "success_p": 0.6,
+      "success_p_min": 0.5,
+      "success_p_max": 0.7,
+      "success_why": "テンプレートに沿ってiPhoneから直接テキストを作成できるため",
       "value_score": 4,
-      "learning_value": 5,
-      "time_minutes": 25,
-      "payback_days": 0,
-      "outcome": "新パイプラインが稼働する公開URLと稼働確認ログ",
-      "category": "publish",
-      "terminal": false,
-      "impact_min": 0.15,
-      "impact_max": 0.3,
-      "impact_why": "開発環境から実環境への移行によりユーザーの実利用データが得られるため。",
-      "evidence_ids": [
-        "action-history"
-      ],
-      "assumptions": [
-        "ホスティング先の設定が自動ビルドに対応していること"
-      ],
-      "disconfirm": "デプロイ後にAPIタイムアウトが頻発しアプリが稼働しない場合",
-      "continue_if": "本番環境で初回レスポンスが正常に返却された場合",
-      "stop": "ビルドエラーが3回連続で発生しiPhone環境からの解消が困難な場合"
-    },
-    {
-      "t": "ベンチマーク指標を基に入力圧縮ルールを書く",
-      "why": "Artificial Analysisのベンチマークを参照し、Flashモデルの文脈理解に最適な短縮規則を作るためだ。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.65,
-      "success_p_min": 0.55,
-      "success_p_max": 0.75,
-      "success_why": "公開ベンチマークのトークン処理特性データはSafariから即時閲覧可能だからだ。",
-      "value_score": 3,
       "learning_value": 3,
-      "time_minutes": 20,
+      "time_minutes": 30,
       "payback_days": 0,
-      "outcome": "主モデルへの転送トークンを30%削る入力圧縮ルール定義シート",
-      "category": "review",
+      "outcome": "送信可能な状態の営業メール文面3通",
+      "category": "sell",
       "terminal": false,
-      "impact_min": 0.05,
-      "impact_max": 0.15,
-      "impact_why": "主モデル側のトークン課金量を抑制し全体の運用寿命を伸ばすため。",
+      "impact_min": 0.2,
+      "impact_max": 0.3,
+      "impact_why": "直接の収益化に向けた最初の実動アクションであるため",
       "evidence_ids": [
-        "2026-08-01-r02"
+        "2026-11-25-r01"
       ],
       "assumptions": [
-        "DeepSeek V4.1 Flashが構造化テキストの要約・抽出タスクで精度を維持できること"
+        "ターゲット企業の連絡先がWebから特定できること"
       ],
-      "disconfirm": "圧縮後のプロンプトで主モデルの回答精度が明らかに低下する場合",
-      "continue_if": "テスト入力において意味欠落なしでトークン数を削減できた場合",
-      "stop": "ルール適用により主モデルの回答生成に必要な重要文脈が欠落する場合"
+      "disconfirm": "返信率が著しく低い状態が続く場合",
+      "continue_if": "文面に対する感触が良い場合",
+      "stop": "営業活動自体に法的・規約的なリスクが生じた場合"
     },
     {
-      "t": "GitHubの改善候補を1件Issueに書く",
-      "why": "iPhoneだけで次の実装内容を固定し、思いつきで終わらせないため。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
+      "t": "OpenRouterのAPIクレジットに少額の500円をチャージして実動作をテストする",
+      "why": "実際のAPI挙動とレスポンス速度を自分の目で確かめるため",
+      "cost_min": 500,
+      "cost_max": 500,
+      "loss_max": 500,
       "success_p": 0.8,
       "success_p_min": 0.7,
       "success_p_max": 0.9,
-      "success_why": "作成画面までiPhoneだけで完結し、成果物が明確",
-      "value_score": 3,
-      "learning_value": 2,
-      "time_minutes": 15,
-      "payback_days": 0,
-      "outcome": "次に直す内容がIssueとして1件残る",
-      "category": "build",
+      "success_why": "決済システムが正常に稼働しているため",
+      "value_score": 4,
+      "learning_value": 4,
+      "time_minutes": 10,
+      "payback_days": 30,
+      "outcome": "APIキーの発行と疎通確認の完了",
+      "category": "buy",
       "terminal": false,
-      "impact_min": 0.01,
-      "impact_max": 0.04,
-      "impact_why": "次の実装を固定して停滞を減らす",
+      "impact_min": 0.2,
+      "impact_max": 0.3,
+      "impact_why": "実運用に向けた環境構築の必須ステップであるため",
       "evidence_ids": [
-        "user-goal",
-        "action-history"
+        "2026-12-01-r02"
       ],
       "assumptions": [
-        "Issueが次の実装に使われる"
+        "決済手段がiPhoneのSafariで完結すること"
       ],
-      "disconfirm": "Issueを作っても7日以内に実装へ進まない",
-      "continue_if": "実装対象と完了条件を1文で書けた",
-      "stop": "Issueを1件作成したら終了",
-      "fallback": true
+      "disconfirm": "決済エラーやAPIの接続障害が発生する場合",
+      "continue_if": "決済が通り、テストリクエストが成功すること",
+      "stop": "決済システムに不具合がありチャージできない場合"
+    },
+    {
+      "t": "Anthropic関連の求人動向から読み取れる国内展開の急加速予測をノートにまとめる",
+      "why": "競合の動向を先読みし、個人の立ち回りの隙を特定するため",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.75,
+      "success_p_min": 0.65,
+      "success_p_max": 0.85,
+      "success_why": "公開された求人情報という明確なファクトが存在するため",
+      "value_score": 3,
+      "learning_value": 4,
+      "time_minutes": 15,
+      "payback_days": 0,
+      "outcome": "競合動向と隙の分析メモ1本",
+      "category": "research",
+      "terminal": false,
+      "impact_min": 0.1,
+      "impact_max": 0.2,
+      "impact_why": "戦略の精度を高めるために必要なため",
+      "evidence_ids": [
+        "2026-11-25-r02",
+        "2026-11-26-r01"
+      ],
+      "assumptions": [
+        "求人情報が企業の実際の戦略を反映していること"
+      ],
+      "disconfirm": "求人動向が事業展開に結びつかないことが判明した場合",
+      "continue_if": "新たな採用職種から具体的な進出領域が予測できること",
+      "stop": "情報の更新が途絶え、分析の価値が薄れた場合"
+    },
+    {
+      "t": "月額2,000円の外部API連携ツールを契約して自動化テストを仕込む",
+      "why": "作業効率を飛躍的に高めるためのインフラを整えるため",
+      "cost_min": 1500,
+      "cost_max": 2500,
+      "loss_max": 2500,
+      "success_p": 0.65,
+      "success_p_min": 0.55,
+      "success_p_max": 0.75,
+      "success_why": "実績あるクラウドサービスであるため",
+      "value_score": 4,
+      "learning_value": 3,
+      "time_minutes": 25,
+      "payback_days": 45,
+      "outcome": "APIと連携した自動通知プロセスの構築",
+      "category": "buy",
+      "terminal": false,
+      "impact_min": 0.2,
+      "impact_max": 0.3,
+      "impact_why": "作業の自動化により可処分時間を増やすため",
+      "evidence_ids": [
+        "2026-12-01-r02"
+      ],
+      "assumptions": [
+        "iPhoneのブラウザからツールの全機能が設定できること"
+      ],
+      "disconfirm": "ツールが期待通りのAPI連携を行えない場合",
+      "continue_if": "自動化テストが想定通りに作動すること",
+      "stop": "月額コストが成果に見合わないと判断した場合"
     }
   ],
-  "kan": "OpenRouter等の主要推論ハブにおいて、今回と同等規模（主要5モデル以上で30%超）の集中値下げが今後30日以内に再発生する確率は35%程度と見る。主要プロバイダの価格改定サイクル（四半期に1回程度という基準率）に照らし、各ホスティング業者の短期的な利幅削減余力は今回の改定で一旦枯渇したはずだ。"
+  "kan": "OpenRouter等のアグリゲーター経由におけるオープン・準オープンモデルの価格破壊により、今後30日以内に主要APIプロバイダーの間で追加の抜本的な基本料金引き下げが連鎖すると見る。"
 }

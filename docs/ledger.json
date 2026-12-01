@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 11:59",
+  "updated_at": "2026-12-01 19:09",
   "score": {
     "hit": 25,
     "miss": 27,
@@ -16,7 +16,7 @@
   },
   "next_due": {
     "date": "2026-12-08",
-    "days": 8
+    "days": 7
   },
   "decided": [
     {
@@ -296,11 +296,6 @@
       "events": [
         {
           "date": "2026-11-25",
-          "headline": "anthropicがEngineering Manager, Cybersecurity Productsの求人を公開",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5494120008"
-        },
-        {
-          "date": "2026-11-25",
           "headline": "anthropicがManager, Compliance & Regulatory Operationsの求人を公開",
           "url": "https://job-boards.greenhouse.io/anthropic/jobs/5489900008"
         },
@@ -313,6 +308,11 @@
           "date": "2026-11-26",
           "headline": "Anthropicが北米東部データセンターの物理セキュリティ運用リードを新規募集",
           "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491501008"
+        },
+        {
+          "date": "2026-12-01",
+          "headline": "anthropic Python SDK v2.15.0 リリース",
+          "url": "https://pypi.org/project/anthropic/2.15.0/"
         }
       ]
     },
@@ -345,11 +345,6 @@
       "subject": "OpenAI",
       "events": [
         {
-          "date": "2026-11-17",
-          "headline": "OpenAIが公式Python SDKバージョン3.52.0をPyPIに公開",
-          "url": "https://pypi.org/project/openai/3.52.0/"
-        },
-        {
           "date": "2026-11-24",
           "headline": "openai Python SDK v3.58.0 リリース",
           "url": "https://pypi.org/project/openai/3.58.0/"
@@ -363,6 +358,11 @@
           "date": "2026-11-28",
           "headline": "OpenAIが公式Python SDKバージョン3.60.0を公開",
           "url": "https://pypi.org/project/openai/3.60.0/"
+        },
+        {
+          "date": "2026-12-01",
+          "headline": "openai Python SDK v3.61.0 リリース",
+          "url": "https://pypi.org/project/openai/3.61.0/"
         }
       ]
     },
@@ -393,6 +393,41 @@
     }
   ],
   "records": [
+    {
+      "id": "2026-12-01-r05",
+      "date": "2026-12-01",
+      "headline": "ollama v0.40.20-rc0 リリース候補の公開",
+      "certainty": "confirmed",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0"
+    },
+    {
+      "id": "2026-12-01-r04",
+      "date": "2026-12-01",
+      "headline": "llama.cpp b12894 リリース",
+      "certainty": "confirmed",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12894"
+    },
+    {
+      "id": "2026-12-01-r03",
+      "date": "2026-12-01",
+      "headline": "vllm v0.34.1rc0 リリース候補の公開",
+      "certainty": "confirmed",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0"
+    },
+    {
+      "id": "2026-12-01-r02",
+      "date": "2026-12-01",
+      "headline": "anthropic Python SDK v2.15.0 リリース",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/anthropic/2.15.0/"
+    },
+    {
+      "id": "2026-12-01-r01",
+      "date": "2026-12-01",
+      "headline": "openai Python SDK v3.61.0 リリース",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/openai/3.61.0/"
+    },
     {
       "id": "2026-11-30-r04",
       "date": "2026-11-30",
@@ -441,42 +476,7 @@
       "headline": "OpenAIが公式Python SDKバージョン3.60.0を公開",
       "certainty": "confirmed",
       "url": "https://pypi.org/project/openai/3.60.0/"
-    },
-    {
-      "id": "2026-11-26-r01",
-      "date": "2026-11-26",
-      "headline": "Anthropicが北米東部データセンターの物理セキュリティ運用リードを新規募集",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491501008"
-    },
-    {
-      "id": "2026-11-25-r07",
-      "date": "2026-11-25",
-      "headline": "anthropic Python SDK v2.14.0がリリース",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/anthropic/2.14.0/"
-    },
-    {
-      "id": "2026-11-25-r06",
-      "date": "2026-11-25",
-      "headline": "openai Python SDK v3.59.0がリリース",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/openai/3.59.0/"
-    },
-    {
-      "id": "2026-11-25-r05",
-      "date": "2026-11-25",
-      "headline": "xaiがGlobal Supervisor, Law Enforcement Response Teamの求人を公開",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/xai/jobs/5308378007"
-    },
-    {
-      "id": "2026-11-25-r04",
-      "date": "2026-11-25",
-      "headline": "xaiがLead Automation & Controls Engineer, Data Center Facilitiesの求人を公開",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/xai/jobs/5308892007"
     }
   ],
-  "record_count": 399
+  "record_count": 404
 }
