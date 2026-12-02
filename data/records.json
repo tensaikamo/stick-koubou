@@ -10830,5 +10830,113 @@
     "body_fetched": true,
     "model": "gemini-3.5-flash-lite",
     "related_ids": []
+  },
+  {
+    "id": "2026-12-03-r01",
+    "created_at": "2026-12-03T01:57:59.121473+09:00",
+    "headline": "openai Python SDK v3.62.2 リリース",
+    "what_happened": "PyPIにおいて、openai Python SDKのバージョン3.62.2が公開された。本体はOpenAIのREST APIへアクセスするための公式ライブラリである。同期および非同期のクライアントや各種型定義が含まれている。本記事の取得データはPyPIの公開ページに基づく。",
+    "background": "AIプロバイダーのPython用公式SDKは、APIの仕様変更や新機能追加に伴い高頻度でマイナーバージョンアップが行われる。",
+    "changed": "openai Python SDKのバージョンが3.62.2へ更新された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/openai/3.62.2/",
+      "title": "openai Python SDK v3.62.2 リリース",
+      "hn_score": 0,
+      "name": "PyPI:openai",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-01-r01",
+      "2026-11-28-r01",
+      "2026-11-25-r06",
+      "2026-11-24-r01",
+      "2026-11-17-r02",
+      "2026-11-16-r02"
+    ]
+  },
+  {
+    "id": "2026-12-03-r02",
+    "created_at": "2026-12-03T01:57:59.121473+09:00",
+    "headline": "anthropic Python SDK v2.16.0 リリース",
+    "what_happened": "PyPIにおいて、anthropic Python SDKのバージョン2.16.0が公開された。AnthropicのClaude APIへアクセスするための公式ライブラリである。ドキュメントやインストール手順などの情報が含まれている。本記事の取得データはPyPIの公開ページに基づく。",
+    "background": "Anthropicの公式Python SDKは継続的にアップデートされており、APIの機能拡張に追随している。",
+    "changed": "anthropic Python SDKのバージョンが2.16.0へ更新された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/anthropic/2.16.0/",
+      "title": "anthropic Python SDK v2.16.0 リリース",
+      "hn_score": 0,
+      "name": "PyPI:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-01-r02",
+      "2026-11-26-r01",
+      "2026-11-25-r07",
+      "2026-11-25-r03",
+      "2026-11-25-r02",
+      "2026-11-25-r01"
+    ]
+  },
+  {
+    "id": "2026-12-03-r03",
+    "created_at": "2026-12-03T01:57:59.121473+09:00",
+    "headline": "[新規求人] anthropic: Manager, Customer Success",
+    "what_happened": "Anthropicが米国（ボストン、ニューヨーク、サンフランシスコ、シアトル、ワシントンDC）を勤務地とする「Manager, Customer Success」の求人情報を公開した。API、Claude.ai、Claude Codeなどのサーフェスを利用するエンタープライズ顧客を担当するカスタマーサクセスチームのマネジメントや、プロセス構築を担うポジションである。本記事の取得データは求人ボードの公開ページに基づく。",
+    "background": "AI企業はエンタープライズ顧客の拡大と定着化を図るため、カスタマーサクセス体制の強化を継続的に進めている。",
+    "changed": "Anthropicのカスタマーサクセス部門におけるマネジメント職の募集が開始された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497209008",
+      "title": "[新規求人] anthropic: Manager, Customer Success (Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC)",
+      "hn_score": 0,
+      "name": "求人:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-01-r02",
+      "2026-11-26-r01",
+      "2026-11-25-r07",
+      "2026-11-25-r03",
+      "2026-11-25-r02",
+      "2026-11-25-r01"
+    ]
+  },
+  {
+    "id": "2026-12-03-r04",
+    "created_at": "2026-12-03T01:57:59.121473+09:00",
+    "headline": "[新規求人] anthropic: Partner Sales Manager (Tokyo, Japan)",
+    "what_happened": "Anthropicが東京を勤務地とする「Partner Sales Manager」の求人情報を公開した。NEC、富士通、日立、NRI、NSSOLなどの地域システムインテグレーター（SI）パートナーのポートフォリオ管理や共同GTMプランの策定を担当するポジションである。本記事の取得データは求人ボードの公開ページに基づく。",
+    "background": "海外の主要AI企業は、日本市場でのエンタープライズ展開を加速させるため、国内SIとのパートナーシップ構築に注力している。",
+    "changed": "Anthropicの日本市場におけるパートナーセールス担当の募集が開始された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497417008",
+      "title": "[新規求人] anthropic: Partner Sales Manager (Tokyo, Japan)",
+      "hn_score": 0,
+      "name": "求人:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-01-r02",
+      "2026-11-26-r01",
+      "2026-11-25-r07",
+      "2026-11-25-r03",
+      "2026-11-25-r02",
+      "2026-11-25-r01"
+    ]
   }
 ]
