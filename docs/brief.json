@@ -1,61 +1,49 @@
 {
-  "date": "2026-12-01",
-  "updated_at": "2026-12-01 19:11",
+  "date": "2026-12-03",
+  "updated_at": "2026-12-03 02:03",
   "build_id": "truthful-ui-v1",
-  "omote": "OpenRouter上のDeepSeek V4.1 Flash 1017が93%の価格引き下げを実施した。また、Anthropicが東京で事業開発の新規求人を公開し、国内展開を急加速させている。",
-  "ura": "APIの極端な価格破壊は、資本力のない個人が低コストなモデルを組み合わせて独自のマイクロSaaSを構築するための最大の追い風となる。大手がエンタープライズ市場を争う一方で、個人はそこに追いつかない中小企業の隙を突くべきだ。",
-  "ura_taikou": "価格競争ではなく、プラットフォーム側が閉鎖的な囲い込みを強化してAPIの直接利用を制限するという仮説は、オープンソースとアグリゲーター間の競争激化により棄却される。",
-  "dousuru": "OpenRouterのダッシュボードを開き、DeepSeek V4.1 Flashを組み込んだAPI呼び出しのコスト試算を今夜中に終わらせておけ。大手が無視する月商数十万円規模のローカル企業へAI導入を提案するメールを3通書き上げろ。",
-  "kan": "OpenRouter等のアグリゲーター経由におけるオープン・準オープンモデルの価格破壊により、今後30日以内に主要APIプロバイダーの間で追加の抜本的な基本料金引き下げが連鎖すると見る。",
-  "kan_konkyo": "OpenRouter上のDeepSeek V4.1 Flashが93%という極端な値下げを即座に反映させた一次データに基づいている。",
-  "kan_hantai": "他社が価格追随をあきらめ、むしろ独占的な高単価路線を維持してカルテルを形成すること。",
-  "kan_conf": 0.28,
-  "ippan": "AIサービスの価格競争が激化し、これまで高価だった高度な機能が驚くほど安く使えるようになっています。ただし、過剰な広告や「誰でも簡単に儲かる」をうたう詐欺的な高額商材には近づかず、公式の安価なAPIやブラウザ版の無料枠を賢く組み合わせて実利だけを抜いていきましょう。",
+  "omote": "GoogleがOpenRouter上の「Gemini Carbon Latest」を100%値上げした一方、Anthropicが日本法人向けにパートナーセールスマネージャーの求人を公開した。",
+  "ura": "APIプロバイダ層がインフラコストの転嫁とマージン確保に動き出したと見る。Anthropicの日本採用は、APIの直販から国内大手SIerを介した大規模ライセンス販売への完全移行の布石のはずだ。",
+  "ura_taikou": "単なるグローバル共通の採用プロセスのローカライズであり、日本市場特有の戦略的動きではないという仮説は、求人タイトルに「Tokyo, Japan」が明記され日本でのエンタープライズ直販体制構築の文脈と一致するため退けた。",
+  "dousuru": "Anthropicの日本法人求人ページを今すぐ確認し、国内SIerがどのような案件を組もうとしているのか、募集要項から一次情報を抜き出せ。API単体の価格変動に振り回されるな。大手SIerが巻き込まれることで企業向けから締め出される個人開発者の隙がどこに生まれるか、その商流の変化を追え。",
+  "kan": "Anthropicは今後21日以内に、公式ニュースルームにおいて日本市場向けの新しいパートナープログラムの枠組みを発表する。",
+  "kan_konkyo": "Anthropicが日本法人向けのパートナーセールス責任者の採用を急ピッチで開始した一次情報の動きから導いた。",
+  "kan_hantai": "採用活動が形骸化しており、日本市場でのローカル展開が当面見送られること。",
+  "kan_conf": 0.12,
+  "ippan": "海外製AIモデルのAPI価格が値上げされたり、大手企業向けの販売網が強化されたりしても、日常で使う一般ユーザーの料金や利用法がすぐに変わるわけではない。ニュースの派手な見出しに惑わされず、自分が使っているアプリの公式アナウンスと実際の請求額だけを冷静に確認しておけ。",
   "votes": [
-    0.28,
-    0.42,
-    0.25
+    0.12,
+    0.12,
+    0.12
   ],
   "mijoriku": [
     {
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "desc": "AllenAIによる小型ハイブリッドモデルスイートの公開",
-      "why": "スマホやブラウザからでも効率的に処理を回す軽量モデルの選択肢が増えるため、高額な商用API依存から逃れる個人開発の強力な武器になるから"
-    },
-    {
-      "title": "Otari Subscriptions: Making open-weight models the easy choice for coding",
-      "desc": "オープンウェイトモデルベースのコーディング環境のサブスク提供",
-      "why": "高額な閉鎖型エージェントに依存せず、個人が低コストで開発環境を自前化するための実用的な逃げ道になるから"
+      "title": "Anthropic: Partner Sales Manager (Tokyo, Japan)",
+      "desc": "Anthropicによる日本市場のエンタープライズ直販・SIer網構築に向けた新規求人。",
+      "why": "海外AI企業の日本進出の裏側にある商流の変化をいち早く把握できるため。"
     }
   ],
   "diffs": [
-    "[差分] 退役予定日が設定された: Upstage: Solar Mini 4 → 2026-12-03",
-    "[差分] 退役予定日が設定された: MoonshotAI: Kimi K2 0905 → 2026-12-31",
-    "[差分] 退役予定日が設定された: Sao10K: Llama 3.1 Euryale 70B v2.2 → 2026-12-01",
-    "[差分] 退役予定日が設定された: Sao10K: Llama 3 8B Lunaris → 2026-12-01",
-    "[差分] 価格が動いた: Tencent: Hy4 flash 値上げ 100%",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1017 値下げ 93%"
+    "[差分] 退役予定日が設定された: Microsoft: Phi 4 → 2026-12-31",
+    "[差分] 価格が動いた: Google: Gemini Carbon Latest 値上げ 100%",
+    "[差分] 価格が動いた: Xiaomi: MiMo-V2.6-Flash-MOPD 値下げ 50%",
+    "[差分] 価格が動いた: Google: Gemini 4 Carbon 値上げ 100%",
+    "[差分] 価格が動いた: Google: Gemini 4 Carbon (batch) 値上げ 100%",
+    "[差分] 価格が動いた: MiniMax: MiniMax M3.1 Flash 値下げ 50%"
   ],
   "evidence": [
     {
-      "claim": "DeepSeek V4.1 Flash 1017が93%の大幅値下げを実施した",
-      "confidence": 0.9,
-      "disconfirm": "価格改定が一部のテスト環境のみに限定され、即座に通常の高額価格へロールバックされること",
-      "sources": [
-        {
-          "title": "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1017 値下げ 93%",
-          "url": "https://openrouter.ai/models"
-        }
-      ]
-    },
-    {
-      "claim": "Anthropicが東京でのビジネス開発担当求人を通じて日本市場での営業を本格化させている",
+      "claim": "GoogleのAPI価格引き上げとAnthropicの日本法人採用強化は、プラットフォーム側の商流とインフラコストの最適化を狙った動きである。",
       "confidence": 0.85,
-      "disconfirm": "日本法人や専任担当の設置が見送られ、採用活動が無期限に凍結されること",
+      "disconfirm": "価格が据え置きに戻り、Anthropicの日本採用が事実上の凍結状態になること。",
       "sources": [
         {
-          "title": "[新規求人] anthropic: Business Development Representative (Tokyo, Japan)",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496157008"
+          "title": "[差分] 価格が動いた: Google: Gemini Carbon Latest 値上げ 100%",
+          "url": "https://openrouter.ai/models"
+        },
+        {
+          "title": "[新規求人] anthropic: Partner Sales Manager (Tokyo, Japan)",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497417008"
         }
       ]
     }

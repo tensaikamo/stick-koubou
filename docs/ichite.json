@@ -1,163 +1,162 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "OpenRouterのDeepSeek価格引き下げを受け、手元のiPhoneからAPI経由で試算できる月商数十万円規模のローカル企業リストを何社特定したか？",
-    "Anthropicの国内展開加速に対し、Python SDK v2.15を叩いて自社用簡易ツールのラッパー設計に今日着手したか？",
-    "大手のエンタープライズ争いから零れ落ちる中小企業の隙を突く営業文面を、今日何通書き上げたか？"
+    "Anthropicの東京求人票から読み取れる国内SIer向け商流の具体的なボトルネックは何か？",
+    "SIerの介在によって締め出される個人開発者が突くべきエコシステムの隙間はどこか？",
+    "今日30分間でAnthropicの東京採用ページから抽出した募集要項の要点は何か？"
   ],
   "moves": [
     {
-      "t": "OpenRouterでDeepSeek V4.1 FlashのAPIコスト試算をiPhoneのブラウザで完了させる",
-      "why": "価格引き下げの数値を直接叩き、自身のコスト構造を把握するため",
+      "t": "Anthropicの東京求人ページで募集要項を精読し条件を書き出す",
+      "why": "国内SIerを介したライセンス販売への移行の実態を一次情報で確認するため",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
       "success_p": 0.85,
       "success_p_min": 0.8,
       "success_p_max": 0.9,
-      "success_why": "ダッシュボードの料金表と計算式は常に公開されており確認可能なため",
-      "value_score": 3,
+      "success_why": "公開されているGreenhouseの求人ページから直接要件を確認できるため",
+      "value_score": 4,
       "learning_value": 4,
-      "time_minutes": 15,
+      "time_minutes": 20,
       "payback_days": 0,
-      "outcome": "API呼び出し1万回あたりの正確なコスト試算メモ",
+      "outcome": "東京向けパートナーセールスマネージャーの必須要件リストの作成",
       "category": "research",
       "terminal": false,
       "impact_min": 0.1,
       "impact_max": 0.2,
-      "impact_why": "初期の経済合理性を確認する基礎作業であるため",
+      "impact_why": "商流の変化を裏付ける一次情報を取得できるため",
       "evidence_ids": [
-        "2026-12-01-r02"
+        "2026-12-03-r04"
       ],
       "assumptions": [
-        "OpenRouterの価格表が正確であること"
+        "Anthropicの求人ページにアクセス可能であること"
       ],
-      "disconfirm": "APIの仕様や価格が急に変更されること",
-      "continue_if": "試算結果が想定内の低コストに収まること",
-      "stop": "APIコストが予算を大幅に超える場合"
+      "disconfirm": "求人ページが非公開または削除されていること",
+      "continue_if": "募集要項に具体的な国内販売網の構築フェーズが記載されていること",
+      "stop": "募集要項が一般的な営業職の定型文のみである場合"
     },
     {
-      "t": "月商数十万円規模の地域ローカル企業向けAI導入提案メールを3通書き上げる",
-      "why": "大手が無視する市場の隙を突き、個人ならではの先回り営業を行うため",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
+      "t": "国内SIerのAI導入支援サービスの価格帯と契約条件をスマホで調査する",
+      "why": "大手SIerの参入により個人が締め出される価格帯の境界線を特定するため",
+      "cost_min": 1000,
+      "cost_max": 5000,
+      "loss_max": 5000,
       "success_p": 0.6,
       "success_p_min": 0.5,
       "success_p_max": 0.7,
-      "success_why": "テンプレートに沿ってiPhoneから直接テキストを作成できるため",
-      "value_score": 4,
-      "learning_value": 3,
-      "time_minutes": 30,
-      "payback_days": 0,
-      "outcome": "送信可能な状態の営業メール文面3通",
-      "category": "sell",
-      "terminal": false,
-      "impact_min": 0.2,
-      "impact_max": 0.3,
-      "impact_why": "直接の収益化に向けた最初の実動アクションであるため",
-      "evidence_ids": [
-        "2026-11-25-r01"
-      ],
-      "assumptions": [
-        "ターゲット企業の連絡先がWebから特定できること"
-      ],
-      "disconfirm": "返信率が著しく低い状態が続く場合",
-      "continue_if": "文面に対する感触が良い場合",
-      "stop": "営業活動自体に法的・規約的なリスクが生じた場合"
-    },
-    {
-      "t": "OpenRouterのAPIクレジットに少額の500円をチャージして実動作をテストする",
-      "why": "実際のAPI挙動とレスポンス速度を自分の目で確かめるため",
-      "cost_min": 500,
-      "cost_max": 500,
-      "loss_max": 500,
-      "success_p": 0.8,
-      "success_p_min": 0.7,
-      "success_p_max": 0.9,
-      "success_why": "決済システムが正常に稼働しているため",
+      "success_why": "主要SIerの公開プレスリリースから導入支援の最低金額を割り出せるため",
       "value_score": 4,
       "learning_value": 4,
-      "time_minutes": 10,
+      "time_minutes": 30,
       "payback_days": 30,
-      "outcome": "APIキーの発行と疎通確認の完了",
-      "category": "buy",
+      "outcome": "国内SIerのAI導入最低ラインと個人開発者の価格差分析メモ",
+      "category": "research",
       "terminal": false,
-      "impact_min": 0.2,
-      "impact_max": 0.3,
-      "impact_why": "実運用に向けた環境構築の必須ステップであるため",
+      "impact_min": 0.15,
+      "impact_max": 0.25,
+      "impact_why": "既存プレイヤーが手を出さない価格帯の隙間が明確になるため",
       "evidence_ids": [
-        "2026-12-01-r02"
+        "2026-12-03-r04"
       ],
       "assumptions": [
-        "決済手段がiPhoneのSafariで完結すること"
+        "主要SIerが料金プランを公開していること"
       ],
-      "disconfirm": "決済エラーやAPIの接続障害が発生する場合",
-      "continue_if": "決済が通り、テストリクエストが成功すること",
-      "stop": "決済システムに不具合がありチャージできない場合"
+      "disconfirm": "個別見積もり案件ばかりで参考価格が一切不明な場合",
+      "continue_if": "具体的な最低契約金額や月額の目安が確認できること",
+      "stop": "全案件が非公開のスクラッチ開発である場合"
     },
     {
-      "t": "Anthropic関連の求人動向から読み取れる国内展開の急加速予測をノートにまとめる",
-      "why": "競合の動向を先読みし、個人の立ち回りの隙を特定するため",
+      "t": "ClaudeのAPIコスト最適化に関する個人開発者向けツールを調査する",
+      "why": "API値上げ環境下でコストを抑えて運用するための代替手段を固めるため",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.7,
+      "success_p_min": 0.6,
+      "success_p_max": 0.8,
+      "success_why": "GitHubのWeb画面でコスト管理系リポジトリの直近の更新を確認できるため",
+      "value_score": 3,
+      "learning_value": 3,
+      "time_minutes": 20,
+      "payback_days": 0,
+      "outcome": "利用可能な無料のトークン節約プロキシ・ライブラリのリスト",
+      "category": "research",
+      "terminal": false,
+      "impact_min": 0.1,
+      "impact_max": 0.2,
+      "impact_why": "インフラコスト上昇に対する実用的な防衛策になるため",
+      "evidence_ids": [
+        "2026-12-03-r02"
+      ],
+      "assumptions": [
+        "GitHubの検索および閲覧がスマホのブラウザで可能であること"
+      ],
+      "disconfirm": "有効な軽量化ツールがメンテナンス停止している場合",
+      "continue_if": "直近1ヶ月以内に更新されている軽量化リポジトリが存在すること",
+      "stop": "すべての主要ツールが有料化されている場合"
+    },
+    {
+      "t": "Claude APIの従量課金コストを抑えるためのプロンプト圧縮テンプレートを作成する",
+      "why": "APIの値上げ動向に対応し、入力トークン量を物理的に削減するため",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
       "success_p": 0.75,
       "success_p_min": 0.65,
       "success_p_max": 0.85,
-      "success_why": "公開された求人情報という明確なファクトが存在するため",
+      "success_why": "自身の文章構成ルールを適用することで確実にトークン数を減らせるため",
+      "value_score": 4,
+      "learning_value": 3,
+      "time_minutes": 25,
+      "payback_days": 0,
+      "outcome": "トークン消費量を20%削減するプロンプト圧縮フォーマットの完成",
+      "category": "build",
+      "terminal": false,
+      "impact_min": 0.15,
+      "impact_max": 0.25,
+      "impact_why": "API利用コストの直接的な圧縮につながるため",
+      "evidence_ids": [
+        "2026-12-03-r02"
+      ],
+      "assumptions": [
+        "iPhone上のテキストエディタでテンプレートを保存できること"
+      ],
+      "disconfirm": "圧縮によって出力品質が著しく低下する場合",
+      "continue_if": "品質を保ったまま入力サイズを縮小できることが確認できた場合",
+      "stop": "圧縮効果が誤差範囲にとどまる場合"
+    },
+    {
+      "t": "エンタープライズ向けAI導入コンサルのクラウドソーシング案件を閲覧する",
+      "why": "SIerが取りこぼす中小企業の個別相談ニーズの傾向を把握するため",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.65,
+      "success_p_min": 0.55,
+      "success_p_max": 0.75,
+      "success_why": "プラットフォーム上の直近の依頼内容から企業の具体的な困りごとを抽出できるため",
       "value_score": 3,
       "learning_value": 4,
-      "time_minutes": 15,
+      "time_minutes": 20,
       "payback_days": 0,
-      "outcome": "競合動向と隙の分析メモ1本",
+      "outcome": "中小企業が求めるAI導入の具体的な課題リスト",
       "category": "research",
       "terminal": false,
       "impact_min": 0.1,
       "impact_max": 0.2,
-      "impact_why": "戦略の精度を高めるために必要なため",
+      "impact_why": "大手が参入しないニッチな商流の隙間を発見できるため",
       "evidence_ids": [
-        "2026-11-25-r02",
-        "2026-11-26-r01"
+        "2026-12-03-r04"
       ],
       "assumptions": [
-        "求人情報が企業の実際の戦略を反映していること"
+        "スマホからクラウドソーシングサイトの案件一覧を閲覧できること"
       ],
-      "disconfirm": "求人動向が事業展開に結びつかないことが判明した場合",
-      "continue_if": "新たな採用職種から具体的な進出領域が予測できること",
-      "stop": "情報の更新が途絶え、分析の価値が薄れた場合"
-    },
-    {
-      "t": "月額2,000円の外部API連携ツールを契約して自動化テストを仕込む",
-      "why": "作業効率を飛躍的に高めるためのインフラを整えるため",
-      "cost_min": 1500,
-      "cost_max": 2500,
-      "loss_max": 2500,
-      "success_p": 0.65,
-      "success_p_min": 0.55,
-      "success_p_max": 0.75,
-      "success_why": "実績あるクラウドサービスであるため",
-      "value_score": 4,
-      "learning_value": 3,
-      "time_minutes": 25,
-      "payback_days": 45,
-      "outcome": "APIと連携した自動通知プロセスの構築",
-      "category": "buy",
-      "terminal": false,
-      "impact_min": 0.2,
-      "impact_max": 0.3,
-      "impact_why": "作業の自動化により可処分時間を増やすため",
-      "evidence_ids": [
-        "2026-12-01-r02"
-      ],
-      "assumptions": [
-        "iPhoneのブラウザからツールの全機能が設定できること"
-      ],
-      "disconfirm": "ツールが期待通りのAPI連携を行えない場合",
-      "continue_if": "自動化テストが想定通りに作動すること",
-      "stop": "月額コストが成果に見合わないと判断した場合"
+      "disconfirm": "AI関連の相談案件が全く掲載されていない場合",
+      "continue_if": "SIerの見積もりに不満を持つ企業の案件が見つかる場合",
+      "stop": "単発の単純作業案件しか存在しない場合"
     }
   ],
-  "kan": "OpenRouter等のアグリゲーター経由におけるオープン・準オープンモデルの価格破壊により、今後30日以内に主要APIプロバイダーの間で追加の抜本的な基本料金引き下げが連鎖すると見る。"
+  "kan": "Anthropicは今後21日以内に、公式ニュースルームにおいて日本市場向けの新しいパートナープログラムの枠組みを発表する。"
 }

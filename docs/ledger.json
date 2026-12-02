@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 19:09",
+  "updated_at": "2026-12-03 01:59",
   "score": {
     "hit": 25,
     "miss": 27,
@@ -16,7 +16,7 @@
   },
   "next_due": {
     "date": "2026-12-08",
-    "days": 7
+    "days": 5
   },
   "decided": [
     {
@@ -295,24 +295,24 @@
       "subject": "Anthropic",
       "events": [
         {
-          "date": "2026-11-25",
-          "headline": "anthropicがManager, Compliance & Regulatory Operationsの求人を公開",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5489900008"
-        },
-        {
-          "date": "2026-11-25",
-          "headline": "anthropicがSafeguards Enforcement Analystの求人を公開",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5494145008"
-        },
-        {
-          "date": "2026-11-26",
-          "headline": "Anthropicが北米東部データセンターの物理セキュリティ運用リードを新規募集",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491501008"
-        },
-        {
           "date": "2026-12-01",
           "headline": "anthropic Python SDK v2.15.0 リリース",
           "url": "https://pypi.org/project/anthropic/2.15.0/"
+        },
+        {
+          "date": "2026-12-03",
+          "headline": "[新規求人] anthropic: Manager, Customer Success",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497209008"
+        },
+        {
+          "date": "2026-12-03",
+          "headline": "[新規求人] anthropic: Partner Sales Manager (Tokyo, Japan)",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497417008"
+        },
+        {
+          "date": "2026-12-03",
+          "headline": "anthropic Python SDK v2.16.0 リリース",
+          "url": "https://pypi.org/project/anthropic/2.16.0/"
         }
       ]
     },
@@ -345,11 +345,6 @@
       "subject": "OpenAI",
       "events": [
         {
-          "date": "2026-11-24",
-          "headline": "openai Python SDK v3.58.0 リリース",
-          "url": "https://pypi.org/project/openai/3.58.0/"
-        },
-        {
           "date": "2026-11-25",
           "headline": "openai Python SDK v3.59.0がリリース",
           "url": "https://pypi.org/project/openai/3.59.0/"
@@ -363,6 +358,11 @@
           "date": "2026-12-01",
           "headline": "openai Python SDK v3.61.0 リリース",
           "url": "https://pypi.org/project/openai/3.61.0/"
+        },
+        {
+          "date": "2026-12-03",
+          "headline": "openai Python SDK v3.62.2 リリース",
+          "url": "https://pypi.org/project/openai/3.62.2/"
         }
       ]
     },
@@ -393,6 +393,34 @@
     }
   ],
   "records": [
+    {
+      "id": "2026-12-03-r04",
+      "date": "2026-12-03",
+      "headline": "[新規求人] anthropic: Partner Sales Manager (Tokyo, Japan)",
+      "certainty": "confirmed",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497417008"
+    },
+    {
+      "id": "2026-12-03-r03",
+      "date": "2026-12-03",
+      "headline": "[新規求人] anthropic: Manager, Customer Success",
+      "certainty": "confirmed",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497209008"
+    },
+    {
+      "id": "2026-12-03-r02",
+      "date": "2026-12-03",
+      "headline": "anthropic Python SDK v2.16.0 リリース",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/anthropic/2.16.0/"
+    },
+    {
+      "id": "2026-12-03-r01",
+      "date": "2026-12-03",
+      "headline": "openai Python SDK v3.62.2 リリース",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/openai/3.62.2/"
+    },
     {
       "id": "2026-12-01-r05",
       "date": "2026-12-01",
@@ -448,35 +476,7 @@
       "headline": "xAIがEMEA/MENAセールス担当エグゼクティブアシスタントの求人を公開",
       "certainty": "reported",
       "url": "https://job-boards.greenhouse.io/xai/jobs/5308347007"
-    },
-    {
-      "id": "2026-11-30-r01",
-      "date": "2026-11-30",
-      "headline": "xAIがX Chat向けプリンシパルソフトウェアエンジニアの求人を公開",
-      "certainty": "reported",
-      "url": "https://job-boards.greenhouse.io/xai/jobs/5308958007"
-    },
-    {
-      "id": "2026-11-29-r01",
-      "date": "2026-11-29",
-      "headline": "xAIがエンドツーエンド暗号化コラボレーション基盤X Chatのリードエンジニア採用を開始",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/xai/jobs/5308947007"
-    },
-    {
-      "id": "2026-11-28-r02",
-      "date": "2026-11-28",
-      "headline": "画像生成による視覚推論支援の効果を検証した研究論文が公開",
-      "certainty": "reported",
-      "url": "https://arxiv.org/abs/2611.34935v1"
-    },
-    {
-      "id": "2026-11-28-r01",
-      "date": "2026-11-28",
-      "headline": "OpenAIが公式Python SDKバージョン3.60.0を公開",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/openai/3.60.0/"
     }
   ],
-  "record_count": 404
+  "record_count": 408
 }
