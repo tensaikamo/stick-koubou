@@ -10938,5 +10938,200 @@
       "2026-11-25-r02",
       "2026-11-25-r01"
     ]
+  },
+  {
+    "id": "2026-12-04-r01",
+    "created_at": "2026-12-04T06:07:14.819987+09:00",
+    "headline": "Grounded Policy Learning for Computer Use Agents論文の公開",
+    "what_happened": "Hyunseo Yangら4名の研究者が、コンピュータ操作エージェント（CUA）における方策学習の手法として「Grounded Policy Learning (GPL)」を提案する論文をarXivに投稿した。マルチモーダル大規模言語モデルに基づくCUAが、現在の画面を読まずに過去の行動や指示から次の行動を予測しがちであるという問題点を指摘している。GPLは、タスクとして妥当な行動ではなく、実際の画面に合致した行動をとるエージェントに報酬を与えるシンプルな強化学習フレームワークである。",
+    "background": "コンピュータ操作エージェントはデスクトップアプリの操作などで広く研究されているが、模倣学習に依存すると画面の確認を怠る傾向がある。",
+    "changed": "CUAのグラウンディング（画面との一致）を改善する強化学習手法の理論とアプローチが公開された。",
+    "certainty": "reported",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.04357v1",
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
+  },
+  {
+    "id": "2026-12-04-r02",
+    "created_at": "2026-12-04T06:07:14.819987+09:00",
+    "headline": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks論文の公開",
+    "what_happened": "Hongbo ChenとZihao Renが、大規模順伝播型ニューラルネットワーク向けのリプシッツ定数推定手法「FLIP」に関する論文をarXivに投稿した。既存の半正定値計画（SDP）フレームワークを明示的な再帰形式に再定式化し、バックプロパゲーションに沿って上下限を伝播させる理論的結果を導入している。これにより、大規模ネットワークにおける高速かつ正確な大域的リプシッツ推定を可能にする小規模サブ問題への分解を実現している。",
+    "background": "ニューラルネットワークのリプシッツ定数はロバスト性や学習の安定性に用いられるが、従来の手法は計算コストが高いか精度が粗いという課題があった。",
+    "changed": "大規模NNにおけるリプシッツ定数の高速・高精度な推定手法に関する新たな計算アプローチが提示された。",
+    "certainty": "reported",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.04353v1",
+      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
+  },
+  {
+    "id": "2026-12-04-r03",
+    "created_at": "2026-12-04T06:07:14.819987+09:00",
+    "headline": "Double Conditioning Architecture論文の公開",
+    "what_happened": "Adolfo GonzalezとVictor Paradaが、複数ホライズンの需要予測を洗練させるためのハイブリッド型ニューラルアーキテクチャ「Double Conditioning Architecture (DCA)」に関する論文をarXivに投稿した。二重条件付け、容積調整、外部予測信号に対する偏差制御を通じて既存の予測を調整する仕組みを提案し、複数データセットでの評価を行っている。",
+    "background": "マルチホライズンの需要予測では時間的精度や累積需要ボリュームの推定に難しさがあり、従来も様々なハイブリッド手法が模索されてきた。",
+    "changed": "需要予測を外部信号や二重条件付けで精緻化する新たなモジュール型ニューラルアーキテクチャの評価結果が報告された。",
+    "certainty": "reported",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.04348v1",
+      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
+  },
+  {
+    "id": "2026-12-04-r04",
+    "created_at": "2026-12-04T06:07:14.819987+09:00",
+    "headline": "openai Python SDK v3.63.0のリリース",
+    "what_happened": "OpenAI公式のPython用APIライブラリのバージョン3.63.0がPyPIに登録された。公式のREST APIにアクセスするための型定義や同期・非同期クライアントを含んでいる。詳細なコード変更内容はPyPIのリリース履歴やリポジトリに準拠する。",
+    "background": "OpenAIのPythonクライアントライブラリはAPIの仕様変更や機能追加に伴い頻繁にバージョンが更新されている。",
+    "changed": "openai Python SDKのバージョンが3.63.0に更新された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/openai/3.63.0/",
+      "title": "openai Python SDK v3.63.0 リリース",
+      "hn_score": 0,
+      "name": "PyPI:openai",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-03-r01",
+      "2026-12-01-r01",
+      "2026-11-28-r01",
+      "2026-11-25-r06",
+      "2026-11-24-r01",
+      "2026-11-17-r02"
+    ]
+  },
+  {
+    "id": "2026-12-04-r05",
+    "created_at": "2026-12-04T06:07:14.819987+09:00",
+    "headline": "anthropic Python SDK v2.17.0のリリース",
+    "what_happened": "Anthropic公式のPython用Claude APIクライアントライブラリのバージョン2.17.0がPyPIに登録された。PythonアプリケーションからClaude APIへアクセスするための機能を提供する。",
+    "background": "AnthropicはClaude APIの利便性向上や機能拡張に合わせてPython SDKを継続的にアップデートしている。",
+    "changed": "anthropic Python SDKのバージョンが2.17.0に更新された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/anthropic/2.17.0/",
+      "title": "anthropic Python SDK v2.17.0 リリース",
+      "hn_score": 0,
+      "name": "PyPI:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-03-r04",
+      "2026-12-03-r03",
+      "2026-12-03-r02",
+      "2026-12-01-r02",
+      "2026-11-26-r01",
+      "2026-11-25-r07"
+    ]
+  },
+  {
+    "id": "2026-12-04-r06",
+    "created_at": "2026-12-04T06:07:14.819987+09:00",
+    "headline": "google-genai Python SDK v3.7.0のリリース",
+    "what_happened": "Googleの生成AIモデルを統合するためのPython SDK「google-genai」のバージョン3.7.0がPyPIに登録された。Gemini Developer APIおよびGeminiプラットフォームAPIに対応している。",
+    "background": "GoogleはGeminiモデル群の利用を促進するため、GenAI SDKの開発とバージョン改定を継続的に行っている。",
+    "changed": "google-genai Python SDKのバージョンが3.7.0に更新された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/google-genai/3.7.0/",
+      "title": "google-genai Python SDK v3.7.0 リリース",
+      "hn_score": 0,
+      "name": "PyPI:google-genai",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-11-24-r03",
+      "2026-11-17-r04",
+      "2026-11-13-r02",
+      "2026-11-11-r03",
+      "2026-11-08-r02",
+      "2026-11-03-r06"
+    ]
+  },
+  {
+    "id": "2026-12-04-r07",
+    "created_at": "2026-12-04T06:07:14.819987+09:00",
+    "headline": "anthropicの半導体・ハイテク向けStrategic Account Executive求人の公開",
+    "what_happened": "Anthropicがサンフランシスコおよびニューヨークを勤務地とする「Strategic Account Executive, Semiconductors & High Tech」の求人情報をGreenhouse上で公開した。半導体およびハイテク業界のトップ企業に対するエンタープライズ向け販売やAI導入推進を担う営業人材を募集している。",
+    "background": "Anthropicは垂直市場ごとのエンタープライズ向け営業体制を強化するための採用活動を継続的に行っている。",
+    "changed": "半導体・ハイテク業界に特化した法人営業ポジションの募集が開始された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499955008",
+      "title": "[新規求人] anthropic: Strategic Account Executive, Semiconductors & High Tech (San Francisco, CA | New York City, NY)",
+      "hn_score": 0,
+      "name": "求人:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-03-r04",
+      "2026-12-03-r03",
+      "2026-12-03-r02",
+      "2026-12-01-r02",
+      "2026-11-26-r01",
+      "2026-11-25-r07"
+    ]
+  },
+  {
+    "id": "2026-12-04-r08",
+    "created_at": "2026-12-04T06:07:14.819987+09:00",
+    "headline": "anthropicの製造業向けStrategic Account Executive求人の公開",
+    "what_happened": "Anthropicがサンフランシスコおよびニューヨークを勤務地とする「Strategic Account Executive, Manufacturing」の求人情報をGreenhouse上で公開した。製造業におけるディスクリート、プロセス、産業用機器セグメントでのAI導入や戦略的ディールの獲得を推進する営業人材を募集している。",
+    "background": "Anthropicは製造業などの特定産業セグメントに向けたGTM（Go-To-Market）戦略の展開を進めている。",
+    "changed": "製造業セグメントに特化した法人営業ポジションの募集が開始された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499956008",
+      "title": "[新規求人] anthropic: Strategic Account Executive, Manufacturing (San Francisco, CA | New York City, NY)",
+      "hn_score": 0,
+      "name": "求人:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-03-r04",
+      "2026-12-03-r03",
+      "2026-12-03-r02",
+      "2026-12-01-r02",
+      "2026-11-26-r01",
+      "2026-11-25-r07"
+    ]
   }
 ]
