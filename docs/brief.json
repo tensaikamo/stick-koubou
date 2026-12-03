@@ -1,49 +1,57 @@
 {
-  "date": "2026-12-03",
-  "updated_at": "2026-12-03 02:03",
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04 06:11",
   "build_id": "truthful-ui-v1",
-  "omote": "GoogleがOpenRouter上の「Gemini Carbon Latest」を100%値上げした一方、Anthropicが日本法人向けにパートナーセールスマネージャーの求人を公開した。",
-  "ura": "APIプロバイダ層がインフラコストの転嫁とマージン確保に動き出したと見る。Anthropicの日本採用は、APIの直販から国内大手SIerを介した大規模ライセンス販売への完全移行の布石のはずだ。",
-  "ura_taikou": "単なるグローバル共通の採用プロセスのローカライズであり、日本市場特有の戦略的動きではないという仮説は、求人タイトルに「Tokyo, Japan」が明記され日本でのエンタープライズ直販体制構築の文脈と一致するため退けた。",
-  "dousuru": "Anthropicの日本法人求人ページを今すぐ確認し、国内SIerがどのような案件を組もうとしているのか、募集要項から一次情報を抜き出せ。API単体の価格変動に振り回されるな。大手SIerが巻き込まれることで企業向けから締め出される個人開発者の隙がどこに生まれるか、その商流の変化を追え。",
-  "kan": "Anthropicは今後21日以内に、公式ニュースルームにおいて日本市場向けの新しいパートナープログラムの枠組みを発表する。",
-  "kan_konkyo": "Anthropicが日本法人向けのパートナーセールス責任者の採用を急ピッチで開始した一次情報の動きから導いた。",
-  "kan_hantai": "採用活動が形骸化しており、日本市場でのローカル展開が当面見送られること。",
-  "kan_conf": 0.12,
-  "ippan": "海外製AIモデルのAPI価格が値上げされたり、大手企業向けの販売網が強化されたりしても、日常で使う一般ユーザーの料金や利用法がすぐに変わるわけではない。ニュースの派手な見出しに惑わされず、自分が使っているアプリの公式アナウンスと実際の請求額だけを冷静に確認しておけ。",
+  "omote": "OpenRouterにおいてReflection BeamやDeepSeek、NVIDIAのNemotronに加え、日本のSakana Namazuが100%値上げとなるAPI価格の引き上げが一斉に観測された。初期のシェア獲得を終えたプロバイダやモデル提供者が、インフラ維持コストの転嫁とマージン確保へ舵を切っている。",
+  "ura": "価格競争のフェーズが完全に終わり、実需を握ったモデルから順に収益化フェーズへ移行している。プラットフォーム側の利ざやが確実に拡大する一方で、価格優位性だけで動いていたユーザー層の淘汰が始まっており、個人の隙は値上げから逃れる代替ルートの確保にある。",
+  "ura_taikou": "単なるインフラコストの高騰ではなく、特定の高負荷な利用者を排除するためのスポット的な調整に過ぎないという仮説を検討したが、複数モデルで同時に値上げが起きているため却下した。",
+  "dousuru": "OpenRouter上のAPI価格改定履歴を今すぐ確認し、主要モデルの値上げ率とコスト増加分を自身のアプリの許容範囲に収めるか検証しろ。月内に無料枠やオープンソースの代替モデルへ接続先を切り替える準備を終わらせておけ。",
+  "kan": "API価格が一斉に引き上げられた今月から来月頭にかけて、主要な中継プラットフォームは中小の開発者を切り捨てるための利用規約の改定か新たな定額プランの導入を急ぐはずだ。基準率としてプラットフォームの価格改定後に規約変更が伴う確率は約3割と見るが、今回は一斉値上げの規模が大きいため、2週間以内に新たな課金体系が発表されると見る。",
+  "kan_konkyo": "OpenRouter上でReflection BeamやDeepSeek、Sakana Namazuなど複数の主要モデルが同時に値上げを実施したというデータから判断した。",
+  "kan_hantai": "主要プロバイダが価格競争を継続し、値上げ分を自社吸収して価格を据え置く可能性もあるため、一斉値上げが直ちに規約変更や新プランの導入へ繋がらないケースもある。",
+  "kan_conf": 0.22,
+  "ippan": "AIサービスの料金やAPI価格が上がると、気づかないうちに普段使っているチャットツールの利用料や従量課金の負担が跳ね上がることがあります。今のうちに自分が何にいくら払っているか明細を確認し、不要な有料プランは解約しておきましょう。無料の代替ツールやオープンソースの選択肢を調べておくことで、予期せぬ値上げから身を守ることができます。",
   "votes": [
-    0.12,
-    0.12,
-    0.12
+    0.2,
+    0.42,
+    0.22
   ],
   "mijoriku": [
     {
-      "title": "Anthropic: Partner Sales Manager (Tokyo, Japan)",
-      "desc": "Anthropicによる日本市場のエンタープライズ直販・SIer網構築に向けた新規求人。",
-      "why": "海外AI企業の日本進出の裏側にある商流の変化をいち早く把握できるため。"
+      "title": "Sakana Namazu 値上げ 100%",
+      "desc": "国内発モデルのAPI価格が倍増した",
+      "why": "日本語圏の主要メディアでまだ報じられておらず、国内独自モデルのコスト構造の変化をいち早く捉える先回りの隙になるから"
     }
   ],
   "diffs": [
-    "[差分] 退役予定日が設定された: Microsoft: Phi 4 → 2026-12-31",
-    "[差分] 価格が動いた: Google: Gemini Carbon Latest 値上げ 100%",
-    "[差分] 価格が動いた: Xiaomi: MiMo-V2.6-Flash-MOPD 値下げ 50%",
-    "[差分] 価格が動いた: Google: Gemini 4 Carbon 値上げ 100%",
-    "[差分] 価格が動いた: Google: Gemini 4 Carbon (batch) 値上げ 100%",
-    "[差分] 価格が動いた: MiniMax: MiniMax M3.1 Flash 値下げ 50%"
+    "[差分] 退役予定日が設定された: Mistral: Mistral Medium 3.5 (batch) → 2027-01-31",
+    "[差分] 価格が動いた: Reflection: Beam 1.0 501B A23B 値上げ 20%",
+    "[差分] 価格が動いた: DeepSeek: DeepSeek Pro Latest 値上げ 19%",
+    "[差分] 価格が動いた: DeepSeek: DeepSeek V4 Pro 0813 値上げ 7%",
+    "[差分] 価格が動いた: NVIDIA: Nemotron 3.5 Lightning 値上げ 20%",
+    "[差分] 価格が動いた: Sakana: Sakana Namazu 値上げ 100%"
   ],
   "evidence": [
     {
-      "claim": "GoogleのAPI価格引き上げとAnthropicの日本法人採用強化は、プラットフォーム側の商流とインフラコストの最適化を狙った動きである。",
-      "confidence": 0.85,
-      "disconfirm": "価格が据え置きに戻り、Anthropicの日本採用が事実上の凍結状態になること。",
+      "claim": "OpenRouter上の複数モデルでAPI価格の大幅な値上げが起きており、プラットフォームが収益化フェーズへ移行している",
+      "confidence": 0.75,
+      "disconfirm": "競合プラットフォームが大規模な値下げや無料化キャンペーンを発表し、価格競争に逆戻りする観測事実",
       "sources": [
         {
-          "title": "[差分] 価格が動いた: Google: Gemini Carbon Latest 値上げ 100%",
+          "title": "[差分] 価格が動いた: Reflection: Beam 1.0 501B A23B 値上げ 20%",
           "url": "https://openrouter.ai/models"
         },
         {
-          "title": "[新規求人] anthropic: Partner Sales Manager (Tokyo, Japan)",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497417008"
+          "title": "[差分] 価格が動いた: DeepSeek: DeepSeek Pro Latest 値上げ 19%",
+          "url": "https://openrouter.ai/models"
+        },
+        {
+          "title": "[差分] 価格が動いた: DeepSeek: DeepSeek V4 Pro 0813 値上げ 7%",
+          "url": "https://openrouter.ai/models"
+        },
+        {
+          "title": "[差分] 価格が動いた: NVIDIA: Nemotron 3.5 Lightning 値上げ 20%",
+          "url": "https://openrouter.ai/models"
         }
       ]
     }

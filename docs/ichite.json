@@ -1,162 +1,168 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "Anthropicの東京求人票から読み取れる国内SIer向け商流の具体的なボトルネックは何か？",
-    "SIerの介在によって締め出される個人開発者が突くべきエコシステムの隙間はどこか？",
-    "今日30分間でAnthropicの東京採用ページから抽出した募集要項の要点は何か？"
+    "OpenRouterの主要モデル値上げを受け、どの代替ルーティング先へiPhoneから接続先を切り替えるか？",
+    "値上げ直後のAPIコスト増を相殺するために、自分のWebアプリでどの機能を今すぐ制限または削除するか？",
+    "プラットフォーム側による新プラン発表の前に、自身の接続先分散スクリプトをどこへデプロイするか？"
   ],
   "moves": [
     {
-      "t": "Anthropicの東京求人ページで募集要項を精読し条件を書き出す",
-      "why": "国内SIerを介したライセンス販売への移行の実態を一次情報で確認するため",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.85,
-      "success_p_min": 0.8,
-      "success_p_max": 0.9,
-      "success_why": "公開されているGreenhouseの求人ページから直接要件を確認できるため",
-      "value_score": 4,
-      "learning_value": 4,
-      "time_minutes": 20,
-      "payback_days": 0,
-      "outcome": "東京向けパートナーセールスマネージャーの必須要件リストの作成",
-      "category": "research",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.2,
-      "impact_why": "商流の変化を裏付ける一次情報を取得できるため",
-      "evidence_ids": [
-        "2026-12-03-r04"
-      ],
-      "assumptions": [
-        "Anthropicの求人ページにアクセス可能であること"
-      ],
-      "disconfirm": "求人ページが非公開または削除されていること",
-      "continue_if": "募集要項に具体的な国内販売網の構築フェーズが記載されていること",
-      "stop": "募集要項が一般的な営業職の定型文のみである場合"
-    },
-    {
-      "t": "国内SIerのAI導入支援サービスの価格帯と契約条件をスマホで調査する",
-      "why": "大手SIerの参入により個人が締め出される価格帯の境界線を特定するため",
-      "cost_min": 1000,
-      "cost_max": 5000,
-      "loss_max": 5000,
-      "success_p": 0.6,
-      "success_p_min": 0.5,
-      "success_p_max": 0.7,
-      "success_why": "主要SIerの公開プレスリリースから導入支援の最低金額を割り出せるため",
-      "value_score": 4,
-      "learning_value": 4,
-      "time_minutes": 30,
-      "payback_days": 30,
-      "outcome": "国内SIerのAI導入最低ラインと個人開発者の価格差分析メモ",
-      "category": "research",
-      "terminal": false,
-      "impact_min": 0.15,
-      "impact_max": 0.25,
-      "impact_why": "既存プレイヤーが手を出さない価格帯の隙間が明確になるため",
-      "evidence_ids": [
-        "2026-12-03-r04"
-      ],
-      "assumptions": [
-        "主要SIerが料金プランを公開していること"
-      ],
-      "disconfirm": "個別見積もり案件ばかりで参考価格が一切不明な場合",
-      "continue_if": "具体的な最低契約金額や月額の目安が確認できること",
-      "stop": "全案件が非公開のスクラッチ開発である場合"
-    },
-    {
-      "t": "ClaudeのAPIコスト最適化に関する個人開発者向けツールを調査する",
-      "why": "API値上げ環境下でコストを抑えて運用するための代替手段を固めるため",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.7,
-      "success_p_min": 0.6,
-      "success_p_max": 0.8,
-      "success_why": "GitHubのWeb画面でコスト管理系リポジトリの直近の更新を確認できるため",
-      "value_score": 3,
-      "learning_value": 3,
-      "time_minutes": 20,
-      "payback_days": 0,
-      "outcome": "利用可能な無料のトークン節約プロキシ・ライブラリのリスト",
-      "category": "research",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.2,
-      "impact_why": "インフラコスト上昇に対する実用的な防衛策になるため",
-      "evidence_ids": [
-        "2026-12-03-r02"
-      ],
-      "assumptions": [
-        "GitHubの検索および閲覧がスマホのブラウザで可能であること"
-      ],
-      "disconfirm": "有効な軽量化ツールがメンテナンス停止している場合",
-      "continue_if": "直近1ヶ月以内に更新されている軽量化リポジトリが存在すること",
-      "stop": "すべての主要ツールが有料化されている場合"
-    },
-    {
-      "t": "Claude APIの従量課金コストを抑えるためのプロンプト圧縮テンプレートを作成する",
-      "why": "APIの値上げ動向に対応し、入力トークン量を物理的に削減するため",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.75,
-      "success_p_min": 0.65,
-      "success_p_max": 0.85,
-      "success_why": "自身の文章構成ルールを適用することで確実にトークン数を減らせるため",
-      "value_score": 4,
-      "learning_value": 3,
-      "time_minutes": 25,
-      "payback_days": 0,
-      "outcome": "トークン消費量を20%削減するプロンプト圧縮フォーマットの完成",
-      "category": "build",
-      "terminal": false,
-      "impact_min": 0.15,
-      "impact_max": 0.25,
-      "impact_why": "API利用コストの直接的な圧縮につながるため",
-      "evidence_ids": [
-        "2026-12-03-r02"
-      ],
-      "assumptions": [
-        "iPhone上のテキストエディタでテンプレートを保存できること"
-      ],
-      "disconfirm": "圧縮によって出力品質が著しく低下する場合",
-      "continue_if": "品質を保ったまま入力サイズを縮小できることが確認できた場合",
-      "stop": "圧縮効果が誤差範囲にとどまる場合"
-    },
-    {
-      "t": "エンタープライズ向けAI導入コンサルのクラウドソーシング案件を閲覧する",
-      "why": "SIerが取りこぼす中小企業の個別相談ニーズの傾向を把握するため",
+      "t": "GitHubのWeb画面でOpenAI互換APIのエンドポイント切り替え用設定ファイルを編集し、安価なプロバイダへのルーティング設定をコミットする",
+      "why": "価格競争の終息に伴い、高価格帯のプロバイダから直接提供される安価なオープンウェイト系エンドポイントへ逃げるルートを確保するため。",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
       "success_p": 0.65,
+      "success_p_min": 0.5,
+      "success_p_max": 0.8,
+      "success_why": "GitHubのWebエディタ機能を使用すれば、PCやCLIを使わなくてもリポジトリ内のコードを直接書き換えられるため。",
+      "value_score": 4,
+      "learning_value": 4,
+      "time_minutes": 25,
+      "payback_days": 0,
+      "outcome": "代替APIプロバイダのエンドポイントURLが反映された設定ファイル",
+      "category": "build",
+      "terminal": false,
+      "impact_min": 0.2,
+      "impact_max": 0.3,
+      "impact_why": "APIコスト直撃のリスクを分散し、個人の生存確率を高める実利があるため。",
+      "evidence_ids": [
+        "2026-07-25-r07"
+      ],
+      "assumptions": [
+        "リポジトリがGitHub上で管理されておりWebエディタで編集可能であること",
+        "代替プロバイダのAPIキーが取得済みであること"
+      ],
+      "disconfirm": "代替先のエンドポイントが正常に応答しない場合",
+      "continue_if": "テストリクエストが正常に200 OKを返す場合",
+      "stop": "API連携自体を廃止する場合"
+    },
+    {
+      "t": "ChatGPTのカスタムGPTsまたは自身のWebアプリのプロンプト設定を開き、値上げしたモデルへの依存を断つための条件分岐ロジックを書き換える",
+      "why": "API価格の引き上げに伴い、重いモデルを不必要に呼び出さないコスト最適化の防衛策を即座にアプリに組み込むため。",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.7,
       "success_p_min": 0.55,
-      "success_p_max": 0.75,
-      "success_why": "プラットフォーム上の直近の依頼内容から企業の具体的な困りごとを抽出できるため",
+      "success_p_max": 0.85,
+      "success_why": "Web上の設定画面やChatGPTのUIから直接プロンプトの挙動を調整できるため。",
+      "value_score": 4,
+      "learning_value": 3,
+      "time_minutes": 20,
+      "payback_days": 0,
+      "outcome": "低コストモデルへ自動フォールバックするプロンプト・設定の更新",
+      "category": "build",
+      "terminal": false,
+      "impact_min": 0.2,
+      "impact_max": 0.3,
+      "impact_why": "無駄なAPI消費をその場で止め、個人のランニングコストを抑えられるため。",
+      "evidence_ids": [
+        "user-goal"
+      ],
+      "assumptions": [
+        "設定画面へブラウザからアクセスし保存できること"
+      ],
+      "disconfirm": "プロンプトの条件分岐がモデル側で無視される場合",
+      "continue_if": "テスト入力に対して軽量モデルが正しく応答する場合",
+      "stop": "システム全体のアーキテクチャを根本から作り直す場合"
+    },
+    {
+      "t": "GitHubの改善候補を1件Issueに書く",
+      "why": "iPhoneだけで次の実装内容を固定し、思いつきで終わらせないため。",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.8,
+      "success_p_min": 0.7,
+      "success_p_max": 0.9,
+      "success_why": "作成画面までiPhoneだけで完結し、成果物が明確",
       "value_score": 3,
+      "learning_value": 2,
+      "time_minutes": 15,
+      "payback_days": 0,
+      "outcome": "次に直す内容がIssueとして1件残る",
+      "category": "build",
+      "terminal": false,
+      "impact_min": 0.01,
+      "impact_max": 0.04,
+      "impact_why": "次の実装を固定して停滞を減らす",
+      "evidence_ids": [
+        "user-goal",
+        "action-history"
+      ],
+      "assumptions": [
+        "Issueが次の実装に使われる"
+      ],
+      "disconfirm": "Issueを作っても7日以内に実装へ進まない",
+      "continue_if": "実装対象と完了条件を1文で書けた",
+      "stop": "Issueを1件作成したら終了",
+      "fallback": true
+    },
+    {
+      "t": "今日の一次情報を1本選び要点を3行残す",
+      "why": "読むだけで終えず、次の判断に再利用できる材料へ変えるため。",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.75,
+      "success_p_min": 0.6,
+      "success_p_max": 0.85,
+      "success_why": "読む対象を1本に固定すれば30分内に収まる",
+      "value_score": 2,
+      "learning_value": 3,
+      "time_minutes": 20,
+      "payback_days": 0,
+      "outcome": "一次情報の要点メモが3行残る",
+      "category": "research",
+      "terminal": false,
+      "impact_min": 0.0,
+      "impact_max": 0.02,
+      "impact_why": "意思決定へ使えた時だけ価値になる",
+      "evidence_ids": [
+        "user-goal",
+        "action-history"
+      ],
+      "assumptions": [
+        "読む情報が現在の目標に関係する"
+      ],
+      "disconfirm": "要点が次の行動を一つも変えない",
+      "continue_if": "次の判断に使える差分が1つ見つかった",
+      "stop": "3行書いたら終了",
+      "fallback": true
+    },
+    {
+      "t": "予測を1件確認し確度メモを1行更新する",
+      "why": "新しい予測を増やす前に、過去の読みを現実で更新するため。",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.7,
+      "success_p_min": 0.55,
+      "success_p_max": 0.8,
+      "success_why": "既存予測の更新なので新規企画より着地しやすい",
+      "value_score": 2,
       "learning_value": 4,
       "time_minutes": 20,
       "payback_days": 0,
-      "outcome": "中小企業が求めるAI導入の具体的な課題リスト",
-      "category": "research",
+      "outcome": "追跡中予測の確度メモが更新される",
+      "category": "review",
       "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.2,
-      "impact_why": "大手が参入しないニッチな商流の隙間を発見できるため",
+      "impact_min": 0.0,
+      "impact_max": 0.02,
+      "impact_why": "誤った前提で投資する損失を減らす",
       "evidence_ids": [
-        "2026-12-03-r04"
+        "action-history"
       ],
       "assumptions": [
-        "スマホからクラウドソーシングサイトの案件一覧を閲覧できること"
+        "予測が現在の投資判断に関係する"
       ],
-      "disconfirm": "AI関連の相談案件が全く掲載されていない場合",
-      "continue_if": "SIerの見積もりに不満を持つ企業の案件が見つかる場合",
-      "stop": "単発の単純作業案件しか存在しない場合"
+      "disconfirm": "確度更新が次の行動や支出を変えない",
+      "continue_if": "確度を動かす一次根拠が見つかった",
+      "stop": "根拠URLを1本確認したら終了",
+      "fallback": true
     }
   ],
-  "kan": "Anthropicは今後21日以内に、公式ニュースルームにおいて日本市場向けの新しいパートナープログラムの枠組みを発表する。"
+  "kan": "API価格が一斉に引き上げられた今月から来月頭にかけて、主要な中継プラットフォームは中小の開発者を切り捨てるための利用規約の改定か新たな定額プランの導入を急ぐはずだ。基準率としてプラットフォームの価格改定後に規約変更が伴う確率は約3割と見るが、今回は一斉値上げの規模が大きいため、2週間以内に新たな課金体系が発表されると見る。"
 }

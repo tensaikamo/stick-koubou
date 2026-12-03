@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 01:59",
+  "updated_at": "2026-12-04 06:08",
   "score": {
     "hit": 25,
     "miss": 27,
@@ -16,7 +16,7 @@
   },
   "next_due": {
     "date": "2026-12-08",
-    "days": 5
+    "days": 4
   },
   "decided": [
     {
@@ -295,24 +295,24 @@
       "subject": "Anthropic",
       "events": [
         {
-          "date": "2026-12-01",
-          "headline": "anthropic Python SDK v2.15.0 リリース",
-          "url": "https://pypi.org/project/anthropic/2.15.0/"
-        },
-        {
-          "date": "2026-12-03",
-          "headline": "[新規求人] anthropic: Manager, Customer Success",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497209008"
-        },
-        {
-          "date": "2026-12-03",
-          "headline": "[新規求人] anthropic: Partner Sales Manager (Tokyo, Japan)",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497417008"
-        },
-        {
           "date": "2026-12-03",
           "headline": "anthropic Python SDK v2.16.0 リリース",
           "url": "https://pypi.org/project/anthropic/2.16.0/"
+        },
+        {
+          "date": "2026-12-04",
+          "headline": "anthropic Python SDK v2.17.0のリリース",
+          "url": "https://pypi.org/project/anthropic/2.17.0/"
+        },
+        {
+          "date": "2026-12-04",
+          "headline": "anthropicの半導体・ハイテク向けStrategic Account Executive求人の公開",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499955008"
+        },
+        {
+          "date": "2026-12-04",
+          "headline": "anthropicの製造業向けStrategic Account Executive求人の公開",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499956008"
         }
       ]
     },
@@ -345,11 +345,6 @@
       "subject": "OpenAI",
       "events": [
         {
-          "date": "2026-11-25",
-          "headline": "openai Python SDK v3.59.0がリリース",
-          "url": "https://pypi.org/project/openai/3.59.0/"
-        },
-        {
           "date": "2026-11-28",
           "headline": "OpenAIが公式Python SDKバージョン3.60.0を公開",
           "url": "https://pypi.org/project/openai/3.60.0/"
@@ -363,17 +358,17 @@
           "date": "2026-12-03",
           "headline": "openai Python SDK v3.62.2 リリース",
           "url": "https://pypi.org/project/openai/3.62.2/"
+        },
+        {
+          "date": "2026-12-04",
+          "headline": "openai Python SDK v3.63.0のリリース",
+          "url": "https://pypi.org/project/openai/3.63.0/"
         }
       ]
     },
     {
       "subject": "Google",
       "events": [
-        {
-          "date": "2026-11-11",
-          "headline": "GoogleがGemini向けgoogle-genai Python SDK v3.1.0を公開",
-          "url": "https://pypi.org/project/google-genai/3.1.0/"
-        },
         {
           "date": "2026-11-13",
           "headline": "google-genai Python SDK v3.3.0 リリース",
@@ -388,11 +383,72 @@
           "date": "2026-11-24",
           "headline": "google-genai Python SDK v3.6.1 リリース",
           "url": "https://pypi.org/project/google-genai/3.6.1/"
+        },
+        {
+          "date": "2026-12-04",
+          "headline": "google-genai Python SDK v3.7.0のリリース",
+          "url": "https://pypi.org/project/google-genai/3.7.0/"
         }
       ]
     }
   ],
   "records": [
+    {
+      "id": "2026-12-04-r08",
+      "date": "2026-12-04",
+      "headline": "anthropicの製造業向けStrategic Account Executive求人の公開",
+      "certainty": "confirmed",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499956008"
+    },
+    {
+      "id": "2026-12-04-r07",
+      "date": "2026-12-04",
+      "headline": "anthropicの半導体・ハイテク向けStrategic Account Executive求人の公開",
+      "certainty": "confirmed",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499955008"
+    },
+    {
+      "id": "2026-12-04-r06",
+      "date": "2026-12-04",
+      "headline": "google-genai Python SDK v3.7.0のリリース",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/google-genai/3.7.0/"
+    },
+    {
+      "id": "2026-12-04-r05",
+      "date": "2026-12-04",
+      "headline": "anthropic Python SDK v2.17.0のリリース",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/anthropic/2.17.0/"
+    },
+    {
+      "id": "2026-12-04-r04",
+      "date": "2026-12-04",
+      "headline": "openai Python SDK v3.63.0のリリース",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/openai/3.63.0/"
+    },
+    {
+      "id": "2026-12-04-r03",
+      "date": "2026-12-04",
+      "headline": "Double Conditioning Architecture論文の公開",
+      "certainty": "reported",
+      "url": "https://arxiv.org/abs/2612.04348v1"
+    },
+    {
+      "id": "2026-12-04-r02",
+      "date": "2026-12-04",
+      "headline": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks論文の公開",
+      "certainty": "reported",
+      "url": "https://arxiv.org/abs/2612.04353v1"
+    },
+    {
+      "id": "2026-12-04-r01",
+      "date": "2026-12-04",
+      "headline": "Grounded Policy Learning for Computer Use Agents論文の公開",
+      "certainty": "reported",
+      "url": "https://arxiv.org/abs/2612.04357v1"
+    },
     {
       "id": "2026-12-03-r04",
       "date": "2026-12-03",
@@ -420,63 +476,7 @@
       "headline": "openai Python SDK v3.62.2 リリース",
       "certainty": "confirmed",
       "url": "https://pypi.org/project/openai/3.62.2/"
-    },
-    {
-      "id": "2026-12-01-r05",
-      "date": "2026-12-01",
-      "headline": "ollama v0.40.20-rc0 リリース候補の公開",
-      "certainty": "confirmed",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0"
-    },
-    {
-      "id": "2026-12-01-r04",
-      "date": "2026-12-01",
-      "headline": "llama.cpp b12894 リリース",
-      "certainty": "confirmed",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12894"
-    },
-    {
-      "id": "2026-12-01-r03",
-      "date": "2026-12-01",
-      "headline": "vllm v0.34.1rc0 リリース候補の公開",
-      "certainty": "confirmed",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0"
-    },
-    {
-      "id": "2026-12-01-r02",
-      "date": "2026-12-01",
-      "headline": "anthropic Python SDK v2.15.0 リリース",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/anthropic/2.15.0/"
-    },
-    {
-      "id": "2026-12-01-r01",
-      "date": "2026-12-01",
-      "headline": "openai Python SDK v3.61.0 リリース",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/openai/3.61.0/"
-    },
-    {
-      "id": "2026-11-30-r04",
-      "date": "2026-11-30",
-      "headline": "選択的能力忘却のための因果幾何学的フレームワークに関する論文が公開",
-      "certainty": "reported",
-      "url": "https://arxiv.org/abs/2611.35555v1"
-    },
-    {
-      "id": "2026-11-30-r03",
-      "date": "2026-11-30",
-      "headline": "フロンティアLLMエージェントの自発的コミュニケーションに関する論文が公開",
-      "certainty": "reported",
-      "url": "https://arxiv.org/abs/2611.35556v1"
-    },
-    {
-      "id": "2026-11-30-r02",
-      "date": "2026-11-30",
-      "headline": "xAIがEMEA/MENAセールス担当エグゼクティブアシスタントの求人を公開",
-      "certainty": "reported",
-      "url": "https://job-boards.greenhouse.io/xai/jobs/5308347007"
     }
   ],
-  "record_count": 408
+  "record_count": 416
 }
