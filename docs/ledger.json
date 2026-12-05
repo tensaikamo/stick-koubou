@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 19:46",
+  "updated_at": "2026-12-05 12:01",
   "score": {
     "hit": 25,
     "miss": 27,
@@ -16,7 +16,7 @@
   },
   "next_due": {
     "date": "2026-12-08",
-    "days": 4
+    "days": 3
   },
   "decided": [
     {
@@ -394,6 +394,20 @@
   ],
   "records": [
     {
+      "id": "2026-12-05-r02",
+      "date": "2026-12-05",
+      "headline": "タスク経験から再利用可能な知識を強化学習で蓄積するフレームワーク「NoteTaker」の論文が公開",
+      "certainty": "confirmed",
+      "url": "https://arxiv.org/abs/2612.06319v1"
+    },
+    {
+      "id": "2026-12-05-r01",
+      "date": "2026-12-05",
+      "headline": "テスト時計算を用いて幾何知覚の推論手順を動的探索する手法「Agentic Geometric Perception」の論文が公開",
+      "certainty": "confirmed",
+      "url": "https://arxiv.org/abs/2612.06322v1"
+    },
+    {
       "id": "2026-12-04-r08",
       "date": "2026-12-04",
       "headline": "anthropicの製造業向けStrategic Account Executive求人の公開",
@@ -462,21 +476,7 @@
       "headline": "[新規求人] anthropic: Manager, Customer Success",
       "certainty": "confirmed",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497209008"
-    },
-    {
-      "id": "2026-12-03-r02",
-      "date": "2026-12-03",
-      "headline": "anthropic Python SDK v2.16.0 リリース",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/anthropic/2.16.0/"
-    },
-    {
-      "id": "2026-12-03-r01",
-      "date": "2026-12-03",
-      "headline": "openai Python SDK v3.62.2 リリース",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/openai/3.62.2/"
     }
   ],
-  "record_count": 416
+  "record_count": 418
 }

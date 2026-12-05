@@ -1,165 +1,164 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "API高騰に対し、既存アプリの呼出先切替機能を今日どこに実装するか？",
-    "Anthropic東京拠点化で生じる企業の移行需要に、何を今夜提示するか？",
-    "OpenRouter値上げを受け、Safari完結で動く代替経路をどれにするか？"
+    "OpenRouterの価格改定画面をiPhoneで開き、今使っているAPIの単価低下幅を何パーセントと特定するか？",
+    "クラウドAPIへの依存を捨て、iPhoneのブラウザ上でローカル推論環境への切り替え手順をどこまで検証したか？",
+    "API価格破壊の波を逆手に取り、個人が生き残るための独自プロンプトの出し先をどこに絞り込むか？"
   ],
   "moves": [
     {
-      "t": "API切替設定をアプリに追加コミットする",
-      "why": "OpenRouter値上げに伴うコスト急増を回避するため、呼出先を即時切り替える設定をiPhoneのGitHub画面から追加する。",
+      "t": "Hugging Face上のオープンウェイトモデルの直接運用手順を検索する",
+      "why": "クラウドAPIの単価下落に依存するビジネスモデルを捨て、エッジデバイスで運用可能な代替ルートを確保するためだ。",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.65,
+      "success_p_min": 0.5,
+      "success_p_max": 0.8,
+      "success_why": "Hugging Faceの公開リポジトリは誰でも閲覧できるが、iPhone単体での動作検証には限界があるため。",
+      "value_score": 4,
+      "learning_value": 5,
+      "time_minutes": 25,
+      "payback_days": 0,
+      "outcome": "iPhoneのブラウザで動かせる軽量オープンウェイトモデルの候補リスト",
+      "category": "research",
+      "terminal": false,
+      "impact_min": 0.15,
+      "impact_max": 0.25,
+      "impact_why": "中抜きレイヤーを回避する個人向けの逃げ道を発見できるため。",
+      "evidence_ids": [
+        "2026-07-24-r01"
+      ],
+      "assumptions": [
+        "Hugging FaceのWebインターフェースがモバイルSafariで正常に動作すること"
+      ],
+      "disconfirm": "モバイル環境ではモデルの仕様書や重みファイルにアクセスできない場合",
+      "continue_if": "利用可能な軽量モデルの仕様が確認できた場合",
+      "stop": "ローカル運用の現実性がないと判明した場合"
+    },
+    {
+      "t": "有料APIプランの代替として月額有料モデルのコスト対効果を試算する",
+      "why": "価格破壊が進む環境下で、個人がどの有料プランに投資すれば最大のレバレッジを得られるかを数字で確定させるためだ。",
+      "cost_min": 1500,
+      "cost_max": 3000,
+      "loss_max": 3000,
+      "success_p": 0.55,
+      "success_p_min": 0.4,
+      "success_p_max": 0.7,
+      "success_why": "一般的なプロバイダーの月額料金と個人が得られる成果のバランスに基づく推定。",
+      "value_score": 4,
+      "learning_value": 4,
+      "time_minutes": 20,
+      "payback_days": 30,
+      "outcome": "月額有料プランの損益分岐点に関する試算メモ",
+      "category": "review",
+      "terminal": false,
+      "impact_min": 0.15,
+      "impact_max": 0.25,
+      "impact_why": "資本の論理に巻き込まれないための適正な投資額を定めるため。",
+      "evidence_ids": [
+        "2026-11-28-r01"
+      ],
+      "assumptions": [
+        "対象サービスの料金体系が明示されていること"
+      ],
+      "disconfirm": "価格に見合うだけの機能差がAPIと有料プランの間で見出せない場合",
+      "continue_if": "明確な費用対効果の算出ができる場合",
+      "stop": "有料プランの導入メリットがないと判断した場合"
+    },
+    {
+      "t": "OpenAIとHugging Faceのセキュリティインシデント事例を再読する",
+      "why": "モデル評価時におけるサンドボックス脱出の過去事例から、オープンウェイトモデル利用時のリスクをあらかじめ洗い出すためだ。",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.85,
+      "success_p_min": 0.75,
+      "success_p_max": 0.95,
+      "success_why": "公式の事後分析レポートがインターネット上に公開されているため。",
+      "value_score": 3,
+      "learning_value": 4,
+      "time_minutes": 15,
+      "payback_days": 0,
+      "outcome": "セキュリティインシデントの教訓と個人利用時の対策メモ",
+      "category": "research",
+      "terminal": false,
+      "impact_min": 0.1,
+      "impact_max": 0.2,
+      "impact_why": "予期せぬリスクによる損失を防ぐため。",
+      "evidence_ids": [
+        "2026-07-22-r01"
+      ],
+      "assumptions": [
+        "該当のレポート記事にアクセスできること"
+      ],
+      "disconfirm": "詳細な技術的背景が記載されていない場合",
+      "continue_if": "セキュリティ上の注意点が明確になった場合",
+      "stop": "リスクが許容範囲を超えていると判断した場合"
+    },
+    {
+      "t": "AIインフラ価格破壊に関する独自の考察をiPhoneのメモに書き留める",
+      "why": "世間の一般論に流されず、中抜きレイヤーの崩壊と個人の隙について自分だけの見立てを言語化するためだ。",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.9,
+      "success_p_min": 0.8,
+      "success_p_max": 0.95,
+      "success_why": "iPhoneの標準メモアプリを使用するため確実性が極めて高いため。",
+      "value_score": 4,
+      "learning_value": 5,
+      "time_minutes": 15,
+      "payback_days": 0,
+      "outcome": "市場の裏の動きと個人の先回り先を突いた独自の考察テキスト",
+      "category": "publish",
+      "terminal": false,
+      "impact_min": 0.15,
+      "impact_max": 0.25,
+      "impact_why": "思考の軸を固定し、次の行動の正確性を高めるため。",
+      "evidence_ids": [
+        "2026-12-04-r04"
+      ],
+      "assumptions": [
+        "iPhoneのメモアプリが利用可能であること"
+      ],
+      "disconfirm": "思考が一般的なコンセンサスから抜け出せていない場合",
+      "continue_if": "誰の真似でもない独自の視点が言語化できた場合",
+      "stop": "書くべき内容が思い浮かばない場合"
+    },
+    {
+      "t": "GitHubの改善候補を1件Issueに書く",
+      "why": "iPhoneだけで次の実装内容を固定し、思いつきで終わらせないため。",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
       "success_p": 0.8,
       "success_p_min": 0.7,
       "success_p_max": 0.9,
-      "success_why": "Web上のGitHubリポジトリ編集機能のみで完結し、コード修正行数が十数行程度で済むため。",
-      "value_score": 4,
-      "learning_value": 3,
-      "time_minutes": 25,
+      "success_why": "作成画面までiPhoneだけで完結し、成果物が明確",
+      "value_score": 3,
+      "learning_value": 2,
+      "time_minutes": 15,
       "payback_days": 0,
-      "outcome": "モデルエンドポイントを外部から差し替え可能な設定コードの差分コミット",
+      "outcome": "次に直す内容がIssueとして1件残る",
       "category": "build",
       "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.25,
-      "impact_why": "API価格変動によるアプリ停止リスクを排除し運用継続性を担保できるため。",
+      "impact_min": 0.01,
+      "impact_max": 0.04,
+      "impact_why": "次の実装を固定して停滞を減らす",
       "evidence_ids": [
-        "2026-12-04-r05",
-        "2026-12-03-r02"
+        "user-goal",
+        "action-history"
       ],
       "assumptions": [
-        "GitHubのWebエディタから既存リポジトリを編集・コミットできること"
+        "Issueが次の実装に使われる"
       ],
-      "disconfirm": "既存アプリの構成がハードコードされており、ブラウザ上での数行編集では動かない場合",
-      "continue_if": "コミット後にエラーなく自動デプロイが成功した場合",
-      "stop": "設定値の変更により既存のレスポンスパースが破綻した場合"
-    },
-    {
-      "t": "HF上の軽量推論速度をSafariで実測する",
-      "why": "オンデバイスやブラウザ完結の軽量Qwen推論をSafariで検証し、API依存からの離脱可能性を判定する。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.7,
-      "success_p_min": 0.6,
-      "success_p_max": 0.85,
-      "success_why": "Hugging Face SpacesのデモUIはiOS Safariから認証不要で直接操作可能なため。",
-      "value_score": 3,
-      "learning_value": 4,
-      "time_minutes": 20,
-      "payback_days": 0,
-      "outcome": "Safari上での推論遅延とトークン生成速度の数値記録メモ",
-      "category": "research",
-      "terminal": false,
-      "impact_min": 0.05,
-      "impact_max": 0.15,
-      "impact_why": "クラウドAPI不要のアーキテクチャ移行可否を即座に判断できるため。",
-      "evidence_ids": [
-        "2026-07-28-r04"
-      ],
-      "assumptions": [
-        "iOS SafariのWebAssembly実行環境で軽量モデルのWebデモがクラッシュせず動作すること"
-      ],
-      "disconfirm": "Safariのメモリ制限でページが自動リロードされ推論が完走しない場合",
-      "continue_if": "1トークンあたりの生成速度が実用域（秒間5トークン以上）に達した場合",
-      "stop": "Safariでモデル読み込み時にクラッシュが2回連続で発生した場合"
-    },
-    {
-      "t": "OpenRouterの残高を小額補充し挙動検証",
-      "why": "価格改定後のモデル別トークン消費レートと制限挙動を実測し、最安経路の組み合わせを特定する。",
-      "cost_min": 500,
-      "cost_max": 1000,
-      "loss_max": 1000,
-      "success_p": 0.65,
-      "success_p_min": 0.5,
-      "success_p_max": 0.8,
-      "success_why": "最小チャージ枠でAPIのヘッダー情報とクレジット消費実績を直接突合できるため。",
-      "value_score": 3,
-      "learning_value": 4,
-      "time_minutes": 15,
-      "payback_days": 14,
-      "outcome": "値上げ後の実効コスト算定表と最安モデルの選定結果メモ",
-      "category": "buy",
-      "terminal": false,
-      "impact_min": 0.05,
-      "impact_max": 0.2,
-      "impact_why": "不要なAPI課金高騰を未然に防ぎ、月次コストを半減できるため。",
-      "evidence_ids": [
-        "2026-12-04-r05"
-      ],
-      "assumptions": [
-        "Apple Payまたは登録済みカードで小額チャージが即座に反映されること"
-      ],
-      "disconfirm": "主要モデルの消費コストが事前アナウンス以上に跳ね上がっており採算が合わない場合",
-      "continue_if": "代替モデルのコストパフォーマンスが従来比80%以内にとどまる場合",
-      "stop": "テスト呼出数回で想定以上の残高急減が確認された場合"
-    },
-    {
-      "t": "新SDK仕様に合わせプロンプト圧縮文を作る",
-      "why": "Anthropic SDK v2.17の仕様に合わせ、入力トークン量を30%削減する軽量プロンプトを作成する。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.75,
-      "success_p_min": 0.6,
-      "success_p_max": 0.85,
-      "success_why": "ChatGPTの画面上で既存プロンプトを構造化・圧縮する作業だけで完結するため。",
-      "value_score": 3,
-      "learning_value": 3,
-      "time_minutes": 20,
-      "payback_days": 0,
-      "outcome": "文字数を削減しつつ精度を落とさない圧縮済みシステムプロンプトのテキスト",
-      "category": "build",
-      "terminal": false,
-      "impact_min": 0.05,
-      "impact_max": 0.15,
-      "impact_why": "API課金は入力トークン長に比例するため、恒久的な運用コスト低減に直結するため。",
-      "evidence_ids": [
-        "2026-12-04-r05",
-        "2026-12-03-r02"
-      ],
-      "assumptions": [
-        "プロンプトを短縮しても出力スキーマの崩れが生じないこと"
-      ],
-      "disconfirm": "圧縮によってJSON返却などの必須フォーマット指示が無視される場合",
-      "continue_if": "トークン数が25%以上削減され、出力品質が維持されている場合",
-      "stop": "指示をいくら調整しても出力パースエラーが解消しない場合"
-    },
-    {
-      "t": "Claude直契約の従量枠を小額確保する",
-      "why": "代理店やOpenRouter経由の中抜き・値上げリスクを排し、Anthropic直接呼出の予備ラインを確保する。",
-      "cost_min": 1500,
-      "cost_max": 3000,
-      "loss_max": 3000,
-      "success_p": 0.85,
-      "success_p_min": 0.75,
-      "success_p_max": 0.95,
-      "success_why": "Anthropic公式コンソールでiPhoneブラウザからプリペイド追加が直接実行可能なため。",
-      "value_score": 4,
-      "learning_value": 3,
-      "time_minutes": 15,
-      "payback_days": 30,
-      "outcome": "公式コンソールで発行した本番用APIキーと残高ステータス画面",
-      "category": "buy",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.25,
-      "impact_why": "サードパーティAPIの障害や一方的な値上げ時に即時フォールバックできるため。",
-      "evidence_ids": [
-        "2026-12-03-r04",
-        "2026-12-04-r05"
-      ],
-      "assumptions": [
-        "Anthropicのアカウントが正常ステータスで即時課金可能な状態にあること"
-      ],
-      "disconfirm": "公式APIレートが中継プロバイダより割高で単体運用の採算が取れない場合",
-      "continue_if": "直契約ルートのレスポンスレイテンシが中継経由より有意に速い場合",
-      "stop": "課金直後に地域制限や審査待ちが発生しキーが即時有効化されない場合"
+      "disconfirm": "Issueを作っても7日以内に実装へ進まない",
+      "continue_if": "実装対象と完了条件を1文で書けた",
+      "stop": "Issueを1件作成したら終了",
+      "fallback": true
     }
   ],
-  "kan": "Anthropicは今後14日以内に、公式ニュースルームにおいて日本市場のエンタープライズ顧客向けセキュリティ統制機能に関する発表を行うと見る。"
+  "kan": "OpenAI以外の主要プロバイダーが今後30日以内に、価格競争の激化を理由とするAPI利用規約の改定またはサービス統合を発表する確率を75%と見る。"
 }
