@@ -11133,5 +11133,45 @@
       "2026-11-26-r01",
       "2026-11-25-r07"
     ]
+  },
+  {
+    "id": "2026-12-05-r01",
+    "created_at": "2026-12-05T12:00:08.563457+09:00",
+    "headline": "テスト時計算を用いて幾何知覚の推論手順を動的探索する手法「Agentic Geometric Perception」の論文が公開",
+    "what_happened": "Seokju Cho氏やJan Kautz氏らの研究チームは、画像・動画からの3D構造および運動推定において、固定的な推論手順ではなくエージェントがテスト時計算（test-time computation）を用いて推論プロセス自体を探索・適応させる新手法「Agentic Geometric Perception」を提案する論文をarXivで公開した。従来のフィードフォワード型や事前定義された最適化手法と異なり、予期せぬ入力や誤差を動的に修正可能にするアプローチを提示している。",
+    "background": "コンピュータビジョンにおける幾何学的知覚（SLAMや3D再構成など）は、従来パイプラインが固定されており、実環境特有のノイズや外乱に対して柔軟性に欠ける課題があった。",
+    "changed": "エージェント型の動的ツール選択および推論経路探索を3Dビジョンタスクへ適用する枠組みが定式化された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.06322v1",
+      "title": "Agentic Geometric Perception",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": []
+  },
+  {
+    "id": "2026-12-05-r02",
+    "created_at": "2026-12-05T12:00:08.563457+09:00",
+    "headline": "タスク経験から再利用可能な知識を強化学習で蓄積するフレームワーク「NoteTaker」の論文が公開",
+    "what_happened": "ワシントン大学およびアレンAI研究所のTong Chen氏、Luke Zettlemoyer氏らの研究チームは、一連のタスクをこなす過程で得た軌跡から汎用的な知識をテキスト形式でノートに抽積・蓄積するモデル「NoteTaker」を発表した。後続タスクの成否結果に基づきノート更新方針を強化学習（RL）で最適化することで、タスク固有の詳細に過適合せず汎用的な手続きを学習できる枠組みを示した。",
+    "background": "大規模言語モデルを用いた自律エージェントにおいて、過去の試行錯誤から再利用可能な教訓を永続メモリへ要約・保存する「経験学習」の精度向上が課題となっていた。",
+    "changed": "エージェントの永続メモリ更新ポリシーを教師あり学習（SFT）と強化学習（RL）の2段階で直接学習させる実装アプローチが提示された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.06319v1",
+      "title": "Learning to Learn Experiential Knowledge",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": []
   }
 ]
