@@ -11173,5 +11173,52 @@
     "body_fetched": true,
     "model": "gemini-3.8-flash",
     "related_ids": []
+  },
+  {
+    "id": "2026-12-06-r01",
+    "created_at": "2026-12-06T11:38:19.087385+09:00",
+    "headline": "OpenAIがPython SDKバージョン3.65.0を公開",
+    "what_happened": "OpenAIは公式Python SDKのバージョン3.65.0をPyPI上で公開した。本ライブラリはOpenAI REST APIへのアクセスを提供するもので、Python 3.10以上に対応している。HTTPXを基盤とした同期的および非同期的なクライアント機能を提供し、OpenAPI仕様から自動生成されている。",
+    "background": "OpenAIはAPIクライアントの開発を自動化パイプラインで行っており、エンドポイントや内部スキーマの更新に合わせてPyPI上で高頻度にSDKを更新している。直近でも12月1日から短期間で複数回の更新が行われている。",
+    "changed": "OpenAIの公式Python SDKが3.63.0系から3.65.0へと更新された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/openai/3.65.0/",
+      "title": "openai Python SDK v3.65.0 リリース",
+      "hn_score": 0,
+      "name": "PyPI:openai",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": [
+      "2026-12-04-r04",
+      "2026-12-03-r01",
+      "2026-12-01-r01",
+      "2026-11-28-r01",
+      "2026-11-25-r06",
+      "2026-11-24-r01"
+    ]
+  },
+  {
+    "id": "2026-12-06-r02",
+    "created_at": "2026-12-06T11:38:19.087385+09:00",
+    "headline": "LTSEがAIシステム構築・活用企業向けの独自上場基準新設をSECに申請",
+    "what_happened": "ロングターム証券取引所（LTSE）は、人工知能（AI）システムを構築または事業基盤とする企業を対象とした任意の上場セグメントおよび基準の新設について、米国証券取引委員会（SEC）に規則変更（Proposed Rule Change）を申請した。米連邦官報（Federal Register）にその届出通知が掲載された。",
+    "background": "LTSE（Long-Term Stock Exchange）は長期的な視点での事業運営を重視する企業向けに設計された米国の認可証券取引所である。AI関連企業におけるガバナンスや開示のあり方が議論される中、AI特化型の追加基準を設けることで差別化を図る狙いがある。",
+    "changed": "LTSEにおいてAI関連企業向けのリスティング規則新設手続きがSEC上で正式に開始され、パブリックコメントの受付プロセスに入った。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+      "title": "[米規制] Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+      "hn_score": 0,
+      "name": "FederalRegister",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": []
   }
 ]
