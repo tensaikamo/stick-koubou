@@ -1,164 +1,165 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "OpenRouterの価格改定画面をiPhoneで開き、今使っているAPIの単価低下幅を何パーセントと特定するか？",
-    "クラウドAPIへの依存を捨て、iPhoneのブラウザ上でローカル推論環境への切り替え手順をどこまで検証したか？",
-    "API価格破壊の波を逆手に取り、個人が生き残るための独自プロンプトの出し先をどこに絞り込むか？"
+    "自作アプリの推論先を即座にgpt-ossへ切り替える準備はあるか？",
+    "DeepSeek値上げで削られる粗利を今日どう防衛するか？",
+    "価格破壊された米系小型モデルをどの機能に割り振るか？"
   ],
   "moves": [
     {
-      "t": "Hugging Face上のオープンウェイトモデルの直接運用手順を検索する",
-      "why": "クラウドAPIの単価下落に依存するビジネスモデルを捨て、エッジデバイスで運用可能な代替ルートを確保するためだ。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.65,
-      "success_p_min": 0.5,
-      "success_p_max": 0.8,
-      "success_why": "Hugging Faceの公開リポジトリは誰でも閲覧できるが、iPhone単体での動作検証には限界があるため。",
-      "value_score": 4,
-      "learning_value": 5,
-      "time_minutes": 25,
-      "payback_days": 0,
-      "outcome": "iPhoneのブラウザで動かせる軽量オープンウェイトモデルの候補リスト",
-      "category": "research",
-      "terminal": false,
-      "impact_min": 0.15,
-      "impact_max": 0.25,
-      "impact_why": "中抜きレイヤーを回避する個人向けの逃げ道を発見できるため。",
-      "evidence_ids": [
-        "2026-07-24-r01"
-      ],
-      "assumptions": [
-        "Hugging FaceのWebインターフェースがモバイルSafariで正常に動作すること"
-      ],
-      "disconfirm": "モバイル環境ではモデルの仕様書や重みファイルにアクセスできない場合",
-      "continue_if": "利用可能な軽量モデルの仕様が確認できた場合",
-      "stop": "ローカル運用の現実性がないと判明した場合"
-    },
-    {
-      "t": "有料APIプランの代替として月額有料モデルのコスト対効果を試算する",
-      "why": "価格破壊が進む環境下で、個人がどの有料プランに投資すれば最大のレバレッジを得られるかを数字で確定させるためだ。",
-      "cost_min": 1500,
-      "cost_max": 3000,
-      "loss_max": 3000,
-      "success_p": 0.55,
-      "success_p_min": 0.4,
-      "success_p_max": 0.7,
-      "success_why": "一般的なプロバイダーの月額料金と個人が得られる成果のバランスに基づく推定。",
-      "value_score": 4,
-      "learning_value": 4,
-      "time_minutes": 20,
-      "payback_days": 30,
-      "outcome": "月額有料プランの損益分岐点に関する試算メモ",
-      "category": "review",
-      "terminal": false,
-      "impact_min": 0.15,
-      "impact_max": 0.25,
-      "impact_why": "資本の論理に巻き込まれないための適正な投資額を定めるため。",
-      "evidence_ids": [
-        "2026-11-28-r01"
-      ],
-      "assumptions": [
-        "対象サービスの料金体系が明示されていること"
-      ],
-      "disconfirm": "価格に見合うだけの機能差がAPIと有料プランの間で見出せない場合",
-      "continue_if": "明確な費用対効果の算出ができる場合",
-      "stop": "有料プランの導入メリットがないと判断した場合"
-    },
-    {
-      "t": "OpenAIとHugging Faceのセキュリティインシデント事例を再読する",
-      "why": "モデル評価時におけるサンドボックス脱出の過去事例から、オープンウェイトモデル利用時のリスクをあらかじめ洗い出すためだ。",
+      "t": "推論設定に新モデルを追加する",
+      "why": "DeepSeek値上げによる粗利圧迫を回避するため、82%安価なgpt-oss-20bを即座に予備へ組み込む必要がある。",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
       "success_p": 0.85,
-      "success_p_min": 0.75,
+      "success_p_min": 0.7,
       "success_p_max": 0.95,
-      "success_why": "公式の事後分析レポートがインターネット上に公開されているため。",
-      "value_score": 3,
-      "learning_value": 4,
+      "success_why": "GitHubのWebエディタ上で環境変数または設定配列に1行追記してコミットするだけで完了するため。",
+      "value_score": 4,
+      "learning_value": 3,
       "time_minutes": 15,
       "payback_days": 0,
-      "outcome": "セキュリティインシデントの教訓と個人利用時の対策メモ",
-      "category": "research",
+      "outcome": "GitHubリポジトリにフォールバック先モデルが定義されたコミット履歴",
+      "category": "build",
       "terminal": false,
       "impact_min": 0.1,
-      "impact_max": 0.2,
-      "impact_why": "予期せぬリスクによる損失を防ぐため。",
-      "evidence_ids": [
-        "2026-07-22-r01"
-      ],
-      "assumptions": [
-        "該当のレポート記事にアクセスできること"
-      ],
-      "disconfirm": "詳細な技術的背景が記載されていない場合",
-      "continue_if": "セキュリティ上の注意点が明確になった場合",
-      "stop": "リスクが許容範囲を超えていると判断した場合"
-    },
-    {
-      "t": "AIインフラ価格破壊に関する独自の考察をiPhoneのメモに書き留める",
-      "why": "世間の一般論に流されず、中抜きレイヤーの崩壊と個人の隙について自分だけの見立てを言語化するためだ。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.9,
-      "success_p_min": 0.8,
-      "success_p_max": 0.95,
-      "success_why": "iPhoneの標準メモアプリを使用するため確実性が極めて高いため。",
-      "value_score": 4,
-      "learning_value": 5,
-      "time_minutes": 15,
-      "payback_days": 0,
-      "outcome": "市場の裏の動きと個人の先回り先を突いた独自の考察テキスト",
-      "category": "publish",
-      "terminal": false,
-      "impact_min": 0.15,
       "impact_max": 0.25,
-      "impact_why": "思考の軸を固定し、次の行動の正確性を高めるため。",
+      "impact_why": "推論コスト高騰のリスクを即座に遮断し稼働継続性を確保できるため。",
       "evidence_ids": [
-        "2026-12-04-r04"
+        "2026-12-06-r01"
       ],
       "assumptions": [
-        "iPhoneのメモアプリが利用可能であること"
+        "自作WebアプリがOpenRouterのモデル名指定を外部設定化していること"
       ],
-      "disconfirm": "思考が一般的なコンセンサスから抜け出せていない場合",
-      "continue_if": "誰の真似でもない独自の視点が言語化できた場合",
-      "stop": "書くべき内容が思い浮かばない場合"
+      "disconfirm": "gpt-oss-20bのエンドポイントがエラーを返し代替として機能しないこと",
+      "continue_if": "コミット後にビルドが通り設定が反映された場合",
+      "stop": "設定ファイルの構文エラーで本番ビルドが停止した場合"
     },
     {
-      "t": "GitHubの改善候補を1件Issueに書く",
-      "why": "iPhoneだけで次の実装内容を固定し、思いつきで終わらせないため。",
+      "t": "新モデルの出力互換性を試す",
+      "why": "モデル切り替えで既存プロンプトの出力フォーマットが崩れる事故を事前に防ぐため。",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
       "success_p": 0.8,
-      "success_p_min": 0.7,
+      "success_p_min": 0.65,
       "success_p_max": 0.9,
-      "success_why": "作成画面までiPhoneだけで完結し、成果物が明確",
+      "success_why": "SafariからChatGPT上で同一プロンプトの応答差分を直接比較検証できるため。",
       "value_score": 3,
-      "learning_value": 2,
-      "time_minutes": 15,
+      "learning_value": 4,
+      "time_minutes": 20,
       "payback_days": 0,
-      "outcome": "次に直す内容がIssueとして1件残る",
-      "category": "build",
+      "outcome": "JSON出力指示に対する追従性の確認結果メモ",
+      "category": "review",
       "terminal": false,
-      "impact_min": 0.01,
-      "impact_max": 0.04,
-      "impact_why": "次の実装を固定して停滞を減らす",
+      "impact_min": 0.05,
+      "impact_max": 0.15,
+      "impact_why": "本番切り替え時のレスポンス崩れによるアプリ停止を防ぐため。",
       "evidence_ids": [
-        "user-goal",
-        "action-history"
+        "2026-12-06-r01"
       ],
       "assumptions": [
-        "Issueが次の実装に使われる"
+        "自作アプリがJSONモード等の構造化出力をモデルに要求していること"
       ],
-      "disconfirm": "Issueを作っても7日以内に実装へ進まない",
-      "continue_if": "実装対象と完了条件を1文で書けた",
-      "stop": "Issueを1件作成したら終了",
-      "fallback": true
+      "disconfirm": "指示通りのJSON構造を返せず正規表現パースに失敗すること",
+      "continue_if": "主要な入出力パターンで仕様通りのレスポンスが得られた場合",
+      "stop": "出力指示の遵守率が50%を下回り修正工数が過大になる場合"
+    },
+    {
+      "t": "従量課金残高を補充し実測する",
+      "why": "机上の価格差だけでなく、実際の呼び出しレイテンシと課金引き落とし額を確認するため。",
+      "cost_min": 500,
+      "cost_max": 1000,
+      "loss_max": 1000,
+      "success_p": 0.75,
+      "success_p_min": 0.6,
+      "success_p_max": 0.85,
+      "success_why": "OpenRouterのダッシュボードからクレジットカード決済で即時反映されるため。",
+      "value_score": 3,
+      "learning_value": 4,
+      "time_minutes": 20,
+      "payback_days": 7,
+      "outcome": "100リクエスト実行時の平均応答時間と実効コストの記録",
+      "category": "buy",
+      "terminal": false,
+      "impact_min": 0.05,
+      "impact_max": 0.2,
+      "impact_why": "実測値に基づく正確な粗利計算が可能になるため。",
+      "evidence_ids": [
+        "2026-12-06-r01",
+        "2026-12-04-r04"
+      ],
+      "assumptions": [
+        "OpenRouterの残高補充が最小単位で決済可能であること"
+      ],
+      "disconfirm": "gpt-oss-20bのレスポンス遅延がDeepSeekの3倍以上発生すること",
+      "continue_if": "実効レイテンシが許容範囲内でトークン単価が公称通り安価な場合",
+      "stop": "実測レイテンシが10秒を超えアプリの体感速度を損なう場合"
+    },
+    {
+      "t": "コスト比較検証を実行する",
+      "why": "DeepSeek値上げ後とgpt-oss-20bの実コスト差を把握し、ルーティング配分を最適化するため。",
+      "cost_min": 1000,
+      "cost_max": 2000,
+      "loss_max": 2000,
+      "success_p": 0.7,
+      "success_p_min": 0.55,
+      "success_p_max": 0.85,
+      "success_why": "Web画面上でテストスクリプトを実行し使用トークンと課金額のログを抽出できるため。",
+      "value_score": 4,
+      "learning_value": 4,
+      "time_minutes": 25,
+      "payback_days": 14,
+      "outcome": "主要ユースケース別トークン消費と費用削減率の集計データ",
+      "category": "other",
+      "terminal": false,
+      "impact_min": 0.1,
+      "impact_max": 0.25,
+      "impact_why": "月間推論費用の削減幅を確定し事業継続性を高められるため。",
+      "evidence_ids": [
+        "2026-12-06-r01",
+        "2026-12-03-r01"
+      ],
+      "assumptions": [
+        "Webアプリの過去リクエストログから代表的な入力サンプルを抽出できること"
+      ],
+      "disconfirm": "トークン効率が悪くトータルコストで値上げ後のDeepSeekと大差ないこと",
+      "continue_if": "推論コスト削減率が40%以上を達成できると実証された場合",
+      "stop": "削減率が10%未満にとどまり移行リスクに見合わない場合"
+    },
+    {
+      "t": "自動切り替え関数を実装する",
+      "why": "プロバイダーの急な価格変動や障害時に人手介入なしで最安モデルへ迂回させるため。",
+      "cost_min": 1500,
+      "cost_max": 3000,
+      "loss_max": 3000,
+      "success_p": 0.65,
+      "success_p_min": 0.5,
+      "success_p_max": 0.8,
+      "success_why": "GitHubのWeb上でAPI呼び出しエラー時のリトライ分岐を追加記述できるため。",
+      "value_score": 4,
+      "learning_value": 5,
+      "time_minutes": 30,
+      "payback_days": 21,
+      "outcome": "プライマリ失敗時にフォールバックモデルへ自動接続するコードの反映",
+      "category": "build",
+      "terminal": false,
+      "impact_min": 0.1,
+      "impact_max": 0.3,
+      "impact_why": "外部APIの価格変更や停止に耐えうる堅牢な基盤が手に入るため。",
+      "evidence_ids": [
+        "2026-12-06-r01",
+        "2026-12-01-r01"
+      ],
+      "assumptions": [
+        "サーバーレス関数のタイムアウト制限内にフォールバック試行が収まること"
+      ],
+      "disconfirm": "二重呼び出しにより関数の実行時間超過エラーが頻発すること",
+      "continue_if": "自動フォールバックがエラー率0%で成功動作した場合",
+      "stop": "例外処理の複雑化により通常リクエストの応答が著しく劣化する場合"
     }
   ],
-  "kan": "OpenAI以外の主要プロバイダーが今後30日以内に、価格競争の激化を理由とするAPI利用規約の改定またはサービス統合を発表する確率を75%と見る。"
+  "kan": "OpenAIが主要な価格引き下げを公式発表する頻度は四半期に1回程度（基準率約25%）だが、今回のアグリゲーター側での82%急落を先行シグナルと踏まえても、五分には届かないが今後30日以内にOpenAIが公式APIでオープン対抗小型モデルの値下げを発表する確率は4割強と見る。"
 }

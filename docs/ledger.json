@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 12:01",
+  "updated_at": "2026-12-06 11:39",
   "score": {
     "hit": 25,
     "miss": 27,
@@ -16,7 +16,7 @@
   },
   "next_due": {
     "date": "2026-12-08",
-    "days": 3
+    "days": 2
   },
   "decided": [
     {
@@ -345,11 +345,6 @@
       "subject": "OpenAI",
       "events": [
         {
-          "date": "2026-11-28",
-          "headline": "OpenAIが公式Python SDKバージョン3.60.0を公開",
-          "url": "https://pypi.org/project/openai/3.60.0/"
-        },
-        {
           "date": "2026-12-01",
           "headline": "openai Python SDK v3.61.0 リリース",
           "url": "https://pypi.org/project/openai/3.61.0/"
@@ -363,6 +358,11 @@
           "date": "2026-12-04",
           "headline": "openai Python SDK v3.63.0のリリース",
           "url": "https://pypi.org/project/openai/3.63.0/"
+        },
+        {
+          "date": "2026-12-06",
+          "headline": "OpenAIがPython SDKバージョン3.65.0を公開",
+          "url": "https://pypi.org/project/openai/3.65.0/"
         }
       ]
     },
@@ -393,6 +393,20 @@
     }
   ],
   "records": [
+    {
+      "id": "2026-12-06-r02",
+      "date": "2026-12-06",
+      "headline": "LTSEがAIシステム構築・活用企業向けの独自上場基準新設をSECに申請",
+      "certainty": "confirmed",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change"
+    },
+    {
+      "id": "2026-12-06-r01",
+      "date": "2026-12-06",
+      "headline": "OpenAIがPython SDKバージョン3.65.0を公開",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/openai/3.65.0/"
+    },
     {
       "id": "2026-12-05-r02",
       "date": "2026-12-05",
@@ -462,21 +476,7 @@
       "headline": "Grounded Policy Learning for Computer Use Agents論文の公開",
       "certainty": "reported",
       "url": "https://arxiv.org/abs/2612.04357v1"
-    },
-    {
-      "id": "2026-12-03-r04",
-      "date": "2026-12-03",
-      "headline": "[新規求人] anthropic: Partner Sales Manager (Tokyo, Japan)",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497417008"
-    },
-    {
-      "id": "2026-12-03-r03",
-      "date": "2026-12-03",
-      "headline": "[新規求人] anthropic: Manager, Customer Success",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497209008"
     }
   ],
-  "record_count": 418
+  "record_count": 420
 }
