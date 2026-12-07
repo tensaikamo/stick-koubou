@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06 11:39",
+  "updated_at": "2026-12-07 11:52",
   "score": {
     "hit": 25,
     "miss": 27,
     "total": 52,
     "rate": 0.4807692307692308,
-    "pending": 5,
+    "pending": 6,
     "brier": 0.2980435576923078,
     "brier_n": 52,
     "brier_initial": 0.3106576923076924,
@@ -16,7 +16,7 @@
   },
   "next_due": {
     "date": "2026-12-08",
-    "days": 2
+    "days": 1
   },
   "decided": [
     {
@@ -288,17 +288,26 @@
       "counter": "求人は運用拡大のための追加採用に過ぎず、主要機能の開発は既に水面下で完了しており、突発的に新機能ローンチが発表される展開。",
       "evidence": "",
       "signals": []
+    },
+    {
+      "id": "2026-12-07-h01",
+      "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいてClaude Appsに関する新たな外部連携パートナープログラムのローンチを発表しない。",
+      "subject": "Anthropic",
+      "deadline": "2026-12-21",
+      "confidence": 0.65,
+      "initial_confidence": null,
+      "result": null,
+      "status": "pending",
+      "alert": false,
+      "counter": "既に水面下で連携の準備が完了しており、採用と同時にプレスリリースが打たれるケースが存在すること。",
+      "evidence": "",
+      "signals": []
     }
   ],
   "threads": [
     {
       "subject": "Anthropic",
       "events": [
-        {
-          "date": "2026-12-03",
-          "headline": "anthropic Python SDK v2.16.0 リリース",
-          "url": "https://pypi.org/project/anthropic/2.16.0/"
-        },
         {
           "date": "2026-12-04",
           "headline": "anthropic Python SDK v2.17.0のリリース",
@@ -313,6 +322,11 @@
           "date": "2026-12-04",
           "headline": "anthropicの製造業向けStrategic Account Executive求人の公開",
           "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499956008"
+        },
+        {
+          "date": "2026-12-07",
+          "headline": "[新規求人] anthropic: Product Marketing Manager, Integrations and Partners for Claude Appsの募集",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008"
         }
       ]
     },
@@ -394,6 +408,34 @@
   ],
   "records": [
     {
+      "id": "2026-12-07-r04",
+      "date": "2026-12-07",
+      "headline": "[新規求人] anthropic: Product Marketing Manager, Integrations and Partners for Claude Appsの募集",
+      "certainty": "confirmed",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008"
+    },
+    {
+      "id": "2026-12-07-r03",
+      "date": "2026-12-07",
+      "headline": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarksの論文発表",
+      "certainty": "reported",
+      "url": "https://arxiv.org/abs/2612.06911v1"
+    },
+    {
+      "id": "2026-12-07-r02",
+      "date": "2026-12-07",
+      "headline": "Lie Generation and Optimal-Depth Representation for Unnormalized Linear Attentionの論文発表",
+      "certainty": "reported",
+      "url": "https://arxiv.org/abs/2612.06913v1"
+    },
+    {
+      "id": "2026-12-07-r01",
+      "date": "2026-12-07",
+      "headline": "RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinementの論文発表",
+      "certainty": "reported",
+      "url": "https://arxiv.org/abs/2612.06917v1"
+    },
+    {
       "id": "2026-12-06-r02",
       "date": "2026-12-06",
       "headline": "LTSEがAIシステム構築・活用企業向けの独自上場基準新設をSECに申請",
@@ -448,35 +490,7 @@
       "headline": "anthropic Python SDK v2.17.0のリリース",
       "certainty": "confirmed",
       "url": "https://pypi.org/project/anthropic/2.17.0/"
-    },
-    {
-      "id": "2026-12-04-r04",
-      "date": "2026-12-04",
-      "headline": "openai Python SDK v3.63.0のリリース",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/openai/3.63.0/"
-    },
-    {
-      "id": "2026-12-04-r03",
-      "date": "2026-12-04",
-      "headline": "Double Conditioning Architecture論文の公開",
-      "certainty": "reported",
-      "url": "https://arxiv.org/abs/2612.04348v1"
-    },
-    {
-      "id": "2026-12-04-r02",
-      "date": "2026-12-04",
-      "headline": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks論文の公開",
-      "certainty": "reported",
-      "url": "https://arxiv.org/abs/2612.04353v1"
-    },
-    {
-      "id": "2026-12-04-r01",
-      "date": "2026-12-04",
-      "headline": "Grounded Policy Learning for Computer Use Agents論文の公開",
-      "certainty": "reported",
-      "url": "https://arxiv.org/abs/2612.04357v1"
     }
   ],
-  "record_count": 420
+  "record_count": 424
 }

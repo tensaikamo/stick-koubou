@@ -1,165 +1,163 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "自作アプリの推論先を即座にgpt-ossへ切り替える準備はあるか？",
-    "DeepSeek値上げで削られる粗利を今日どう防衛するか？",
-    "価格破壊された米系小型モデルをどの機能に割り振るか？"
+    "OpenRouterの値上げを受け、既存アプリのAPIルーティングを即座にZ.aiへ書き換えるか。",
+    "Anthropicのインテグレーション拡大の動きに対し、どの既存フロントエンド機能の連携を先回りして実装するか。",
+    "iPhoneから30分以内でAPI設定画面にアクセスし、モデル切り替えのテストを完了できるか。"
   ],
   "moves": [
     {
-      "t": "推論設定に新モデルを追加する",
-      "why": "DeepSeek値上げによる粗利圧迫を回避するため、82%安価なgpt-oss-20bを即座に予備へ組み込む必要がある。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.85,
-      "success_p_min": 0.7,
-      "success_p_max": 0.95,
-      "success_why": "GitHubのWebエディタ上で環境変数または設定配列に1行追記してコミットするだけで完了するため。",
-      "value_score": 4,
-      "learning_value": 3,
-      "time_minutes": 15,
-      "payback_days": 0,
-      "outcome": "GitHubリポジトリにフォールバック先モデルが定義されたコミット履歴",
-      "category": "build",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.25,
-      "impact_why": "推論コスト高騰のリスクを即座に遮断し稼働継続性を確保できるため。",
-      "evidence_ids": [
-        "2026-12-06-r01"
-      ],
-      "assumptions": [
-        "自作WebアプリがOpenRouterのモデル名指定を外部設定化していること"
-      ],
-      "disconfirm": "gpt-oss-20bのエンドポイントがエラーを返し代替として機能しないこと",
-      "continue_if": "コミット後にビルドが通り設定が反映された場合",
-      "stop": "設定ファイルの構文エラーで本番ビルドが停止した場合"
-    },
-    {
-      "t": "新モデルの出力互換性を試す",
-      "why": "モデル切り替えで既存プロンプトの出力フォーマットが崩れる事故を事前に防ぐため。",
+      "t": "Anthropicの最新Python SDK v2.17.0のリリースノートを確認し変更点を抽出する",
+      "why": "SDKの更新内容に追従し、次期パートナープログラムへの連携準備を進めるためと見る。",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
       "success_p": 0.8,
-      "success_p_min": 0.65,
+      "success_p_min": 0.7,
       "success_p_max": 0.9,
-      "success_why": "SafariからChatGPT上で同一プロンプトの応答差分を直接比較検証できるため。",
+      "success_why": "PyPIにv2.17.0が公式公開されているため。",
       "value_score": 3,
       "learning_value": 4,
       "time_minutes": 20,
       "payback_days": 0,
-      "outcome": "JSON出力指示に対する追従性の確認結果メモ",
-      "category": "review",
-      "terminal": false,
-      "impact_min": 0.05,
-      "impact_max": 0.15,
-      "impact_why": "本番切り替え時のレスポンス崩れによるアプリ停止を防ぐため。",
-      "evidence_ids": [
-        "2026-12-06-r01"
-      ],
-      "assumptions": [
-        "自作アプリがJSONモード等の構造化出力をモデルに要求していること"
-      ],
-      "disconfirm": "指示通りのJSON構造を返せず正規表現パースに失敗すること",
-      "continue_if": "主要な入出力パターンで仕様通りのレスポンスが得られた場合",
-      "stop": "出力指示の遵守率が50%を下回り修正工数が過大になる場合"
-    },
-    {
-      "t": "従量課金残高を補充し実測する",
-      "why": "机上の価格差だけでなく、実際の呼び出しレイテンシと課金引き落とし額を確認するため。",
-      "cost_min": 500,
-      "cost_max": 1000,
-      "loss_max": 1000,
-      "success_p": 0.75,
-      "success_p_min": 0.6,
-      "success_p_max": 0.85,
-      "success_why": "OpenRouterのダッシュボードからクレジットカード決済で即時反映されるため。",
-      "value_score": 3,
-      "learning_value": 4,
-      "time_minutes": 20,
-      "payback_days": 7,
-      "outcome": "100リクエスト実行時の平均応答時間と実効コストの記録",
-      "category": "buy",
-      "terminal": false,
-      "impact_min": 0.05,
-      "impact_max": 0.2,
-      "impact_why": "実測値に基づく正確な粗利計算が可能になるため。",
-      "evidence_ids": [
-        "2026-12-06-r01",
-        "2026-12-04-r04"
-      ],
-      "assumptions": [
-        "OpenRouterの残高補充が最小単位で決済可能であること"
-      ],
-      "disconfirm": "gpt-oss-20bのレスポンス遅延がDeepSeekの3倍以上発生すること",
-      "continue_if": "実効レイテンシが許容範囲内でトークン単価が公称通り安価な場合",
-      "stop": "実測レイテンシが10秒を超えアプリの体感速度を損なう場合"
-    },
-    {
-      "t": "コスト比較検証を実行する",
-      "why": "DeepSeek値上げ後とgpt-oss-20bの実コスト差を把握し、ルーティング配分を最適化するため。",
-      "cost_min": 1000,
-      "cost_max": 2000,
-      "loss_max": 2000,
-      "success_p": 0.7,
-      "success_p_min": 0.55,
-      "success_p_max": 0.85,
-      "success_why": "Web画面上でテストスクリプトを実行し使用トークンと課金額のログを抽出できるため。",
-      "value_score": 4,
-      "learning_value": 4,
-      "time_minutes": 25,
-      "payback_days": 14,
-      "outcome": "主要ユースケース別トークン消費と費用削減率の集計データ",
-      "category": "other",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.25,
-      "impact_why": "月間推論費用の削減幅を確定し事業継続性を高められるため。",
-      "evidence_ids": [
-        "2026-12-06-r01",
-        "2026-12-03-r01"
-      ],
-      "assumptions": [
-        "Webアプリの過去リクエストログから代表的な入力サンプルを抽出できること"
-      ],
-      "disconfirm": "トークン効率が悪くトータルコストで値上げ後のDeepSeekと大差ないこと",
-      "continue_if": "推論コスト削減率が40%以上を達成できると実証された場合",
-      "stop": "削減率が10%未満にとどまり移行リスクに見合わない場合"
-    },
-    {
-      "t": "自動切り替え関数を実装する",
-      "why": "プロバイダーの急な価格変動や障害時に人手介入なしで最安モデルへ迂回させるため。",
-      "cost_min": 1500,
-      "cost_max": 3000,
-      "loss_max": 3000,
-      "success_p": 0.65,
-      "success_p_min": 0.5,
-      "success_p_max": 0.8,
-      "success_why": "GitHubのWeb上でAPI呼び出しエラー時のリトライ分岐を追加記述できるため。",
-      "value_score": 4,
-      "learning_value": 5,
-      "time_minutes": 30,
-      "payback_days": 21,
-      "outcome": "プライマリ失敗時にフォールバックモデルへ自動接続するコードの反映",
-      "category": "build",
+      "outcome": "SDKの変更点に関するメモが作成されている状態",
+      "category": "research",
       "terminal": false,
       "impact_min": 0.1,
       "impact_max": 0.3,
-      "impact_why": "外部APIの価格変更や停止に耐えうる堅牢な基盤が手に入るため。",
+      "impact_why": "今後のAPI仕様変更に先回りして対応できるため。",
       "evidence_ids": [
-        "2026-12-06-r01",
-        "2026-12-01-r01"
+        "2026-12-04-r05"
       ],
       "assumptions": [
-        "サーバーレス関数のタイムアウト制限内にフォールバック試行が収まること"
+        "PyPIの公開ページにiPhoneからアクセスできること"
       ],
-      "disconfirm": "二重呼び出しにより関数の実行時間超過エラーが頻発すること",
-      "continue_if": "自動フォールバックがエラー率0%で成功動作した場合",
-      "stop": "例外処理の複雑化により通常リクエストの応答が著しく劣化する場合"
+      "disconfirm": "ドキュメントに実用的な変更記載がない場合",
+      "continue_if": "新機能の仕様が確認できた場合",
+      "stop": "マイナーアップデートのみで影響がない場合"
+    },
+    {
+      "t": "AnthropicのProduct Marketing Manager求人詳細を読み込み連携要件を分析する",
+      "why": "Claude Appsの外部連携の方向性を推測し、個人の先回り領域を特定するためと見る。",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.75,
+      "success_p_min": 0.65,
+      "success_p_max": 0.85,
+      "success_why": "Greenhouse上に実際の求人情報が公開されているため。",
+      "value_score": 4,
+      "learning_value": 4,
+      "time_minutes": 25,
+      "payback_days": 0,
+      "outcome": "連携パートナーが狙うべきターゲット層の仮説が1枚のメモにまとまっている状態",
+      "category": "research",
+      "terminal": false,
+      "impact_min": 0.2,
+      "impact_max": 0.3,
+      "impact_why": "プラットフォーム側の要件から個人の隙を見つけるため。",
+      "evidence_ids": [
+        "2026-12-07-r04"
+      ],
+      "assumptions": [
+        "求人要件に具体的な外部連携の記述が含まれていること"
+      ],
+      "disconfirm": "一般的な営業職の募集に留まっている場合",
+      "continue_if": "具体的なAPI統合のキーワードが確認できた場合",
+      "stop": "採用情報の募集が締め切られた場合"
+    },
+    {
+      "t": "Z.aiの有料プランの料金体系を確認し低価格モデルの制限枠を検証する",
+      "why": "コストを抑えつつ運用するための上限値を正確に把握するためと見る。",
+      "cost_min": 1000,
+      "cost_max": 5000,
+      "loss_max": 5000,
+      "success_p": 0.6,
+      "success_p_min": 0.5,
+      "success_p_max": 0.7,
+      "success_why": "中国系モデルの価格優位性が報じられているため。",
+      "value_score": 3,
+      "learning_value": 3,
+      "time_minutes": 30,
+      "payback_days": 14,
+      "outcome": "有料プランの機能制限とコスト対効果の試算結果が残る状態",
+      "category": "buy",
+      "terminal": false,
+      "impact_min": 0.1,
+      "impact_max": 0.2,
+      "impact_why": "コスト効率の高い運用基盤を確保するため。",
+      "evidence_ids": [
+        "2026-12-07-r04"
+      ],
+      "assumptions": [
+        "海外発行クレジットカードが決済に使用できること"
+      ],
+      "disconfirm": "日本からの決済が弾かれる場合",
+      "continue_if": "APIのレートリミットが許容範囲内である場合",
+      "stop": "予期せぬ追加課金が発生した場合"
+    },
+    {
+      "t": "既存のWebフロントエンド設定画面に新しいAPIエンドポイントの入力欄を追加する",
+      "why": "プロバイダ切り替えを迅速に行えるUIを構築するためと見る。",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.7,
+      "success_p_min": 0.6,
+      "success_p_max": 0.8,
+      "success_why": "GitHubのWebエディタを用いて直接コードを修正できるため。",
+      "value_score": 4,
+      "learning_value": 4,
+      "time_minutes": 30,
+      "payback_days": 0,
+      "outcome": "設定画面からエンドポイントの切り替えが保存できるようになっている状態",
+      "category": "build",
+      "terminal": false,
+      "impact_min": 0.2,
+      "impact_max": 0.3,
+      "impact_why": "インフラ変更に対する耐性を高めるため。",
+      "evidence_ids": [
+        "2026-12-07-r04"
+      ],
+      "assumptions": [
+        "GitHubのWeb画面のみでコード編集とデプロイが完結すること"
+      ],
+      "disconfirm": "Webエディタでのビルドエラーが解消しない場合",
+      "continue_if": "デプロイが正常に完了した場合",
+      "stop": "リポジトリの構造が想定以上に複雑である場合"
+    },
+    {
+      "t": "Anthropicの製造業・ハイテク向けアカウントエグゼクティブ求人からターゲット企業群を洗い出す",
+      "why": "大手が囲い込みを狙う業界の隙を突くためと見る。",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.75,
+      "success_p_min": 0.65,
+      "success_p_max": 0.85,
+      "success_why": "求人ページに担当領域のターゲットが明記されているため。",
+      "value_score": 3,
+      "learning_value": 3,
+      "time_minutes": 20,
+      "payback_days": 0,
+      "outcome": "ターゲット業界のリストと除外すべき領域の整理メモ",
+      "category": "research",
+      "terminal": false,
+      "impact_min": 0.1,
+      "impact_max": 0.2,
+      "impact_why": "大手が狙う本丸を避け、個人が入り込める周辺領域を特定するため。",
+      "evidence_ids": [
+        "2026-12-04-r08",
+        "2026-12-04-r07"
+      ],
+      "assumptions": [
+        "求人情報に具体的な担当セクターの記載があること"
+      ],
+      "disconfirm": "抽象的な営業職の募集に過ぎない場合",
+      "continue_if": "特定の垂直統合型セクターが名指しされている場合",
+      "stop": "募集情報が削除された場合"
     }
   ],
-  "kan": "OpenAIが主要な価格引き下げを公式発表する頻度は四半期に1回程度（基準率約25%）だが、今回のアグリゲーター側での82%急落を先行シグナルと踏まえても、五分には届かないが今後30日以内にOpenAIが公式APIでオープン対抗小型モデルの値下げを発表する確率は4割強と見る。"
+  "kan": "Anthropicは今後14日以内に、公式ニュースルームにおいてClaude Appsに関する新たな外部連携パートナープログラムのローンチを発表しない。"
 }
