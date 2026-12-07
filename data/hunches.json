@@ -3601,5 +3601,45 @@
     "model": "gemini-3.5-flash-lite",
     "schema_version": "1",
     "generator_ver": "v1"
+  },
+  {
+    "id": "2026-12-07-h01",
+    "created_at": "2026-12-07T11:48:17.710943+09:00",
+    "based_on": [
+      "2026-12-07-r04"
+    ],
+    "prose": "AnthropicはClaude Apps向けのインテグレーションおよびパートナー戦略を担当するプロダクトマーケティングマネージャーの採用を開始した。短期の基準率に鑑みると、こうした採用告知の直後に大規模な外部連携プラットフォームの一般開放や新機能が14日以内に露出する頻度は低く、通常は組織体制の整備期間が挟まる。したがって、期間内に新たなパートナー連携機能やアプリストア機能が公式ニュースルームで発表されると踏むのは時期尚早であり、静観が妥当である。",
+    "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいてClaude Appsに関する新たな外部連携パートナープログラムのローンチを発表しない。",
+    "subject": "Anthropic",
+    "resolution": {
+      "source": "https://www.anthropic.com/news",
+      "check_query": "partner integrations claude apps",
+      "decider": "Anthropicの公式ニュースルームにおいて、指定期間内にClaude Apps向けの新パートナープログラムや連携機能の一般公開を告げるプレスリリースが掲載されていないこと。"
+    },
+    "deadline": "2026-12-21",
+    "confidence": 0.65,
+    "base_rate": 0.7,
+    "base_rate_class": "AI企業がマーケティング職の求人出稿後14日以内に新規インテグレーションプログラムを発表する頻度",
+    "confidence_why": "求人票の公開は組織立ち上げの初期段階を示唆しており、短期での外部発表よりも内部の体制構築が先行するため、基準率をやや下回る水準に調整した。",
+    "counter": "既に水面下で連携の準備が完了しており、採用と同時にプレスリリースが打たれるケースが存在すること。",
+    "indicators": [
+      {
+        "sign": "Anthropic公式ブログやニュースルームの更新",
+        "dir": "kill"
+      },
+      {
+        "sign": "Claudeの外部パートナー向けドキュメントページの突発的な刷新",
+        "dir": "kill"
+      }
+    ],
+    "signals": [],
+    "status": "pending",
+    "resolved_at": null,
+    "result": null,
+    "evidence": null,
+    "rejected": [],
+    "model": "gemini-3.5-flash-lite",
+    "schema_version": "1",
+    "generator_ver": "v1"
   }
 ]

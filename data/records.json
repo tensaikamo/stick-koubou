@@ -11220,5 +11220,92 @@
     "body_fetched": true,
     "model": "gemini-3.8-flash",
     "related_ids": []
+  },
+  {
+    "id": "2026-12-07-r01",
+    "created_at": "2026-12-07T11:48:17.710943+09:00",
+    "headline": "RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinementの論文発表",
+    "what_happened": "Keli Heらによる論文『RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement』がarXivに投稿された。本文によれば、大規模言語モデルの知識編集において、古い事実を想起させる文脈による知識のロールバック現象とその計算経路について調査している。",
+    "background": "大規模言語モデルの知識編集技術において、文脈起因の回帰や忘却を防ぐ手法の研究が進められている。",
+    "changed": "知識編集時の文脈ロールバック抑制に関する新しい手法と分析がarXivで公開された。",
+    "certainty": "reported",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.06917v1",
+      "title": "RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
+  },
+  {
+    "id": "2026-12-07-r02",
+    "created_at": "2026-12-07T11:48:17.710943+09:00",
+    "headline": "Lie Generation and Optimal-Depth Representation for Unnormalized Linear Attentionの論文発表",
+    "what_happened": "Kuo Gaiらによる論文『Lie Generation and Optimal-Depth Representation for Unnormalized Linear Attention』がarXivに投稿された。本文によれば、非正規化線形アテンションヘッドが定義する立方多項式写像に関するLie代数と最小アテンション深度の表現について結果を確立している。",
+    "background": "Transformerの効率化や線形アテンション機構の理論的解析が活発に行われている。",
+    "changed": "非正規化線形アテンションのLie代数的性質と表現力に関する理論的知見が公開された。",
+    "certainty": "reported",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.06913v1",
+      "title": "Lie Generation and Optimal-Depth Representation for Unnormalized Linear Attention",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
+  },
+  {
+    "id": "2026-12-07-r03",
+    "created_at": "2026-12-07T11:48:17.710943+09:00",
+    "headline": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarksの論文発表",
+    "what_happened": "Rohith Namaらによる論文『What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks』がarXivに投稿された。本文によれば、エージェントベンチマークのスコアに影響を与えるハネスの設定変更を監査するプロトコル「HSA」を提案している。",
+    "background": "AIエージェントの性能評価において、評価環境（ハネス）の差異が測定結果に与える影響への関心が高まっている。",
+    "changed": "エージェントベンチマークのハネス感度を監査する再利用可能なプロトコルが提案された。",
+    "certainty": "reported",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.06911v1",
+      "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
+  },
+  {
+    "id": "2026-12-07-r04",
+    "created_at": "2026-12-07T11:48:17.710943+09:00",
+    "headline": "[新規求人] anthropic: Product Marketing Manager, Integrations and Partners for Claude Appsの募集",
+    "what_happened": "Anthropicは、サンフランシスコまたはニューヨークを勤務地とする「Product Marketing Manager, Integrations and Partners for Claude Apps」の求人情報をGreenhouse上で公開した。本文によれば、Claudeのインテグレーションやパートナーシップ、コネクタ、プラグインなどの製品マーケティングをリードするシニア個人貢献者枠のポジションである。",
+    "background": "AnthropicはClaudeの外部ツール連携やパートナーエコシステムの拡大に向けた人材採用を進めている。",
+    "changed": "Claudeアプリのインテグレーションおよびパートナー向けプロダクトマーケティングマネージャーの求人が公開された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008",
+      "title": "[新規求人] anthropic: Product Marketing Manager, Integrations and Partners for Claude Apps (San Francisco, CA | New York City, NY)",
+      "hn_score": 0,
+      "name": "求人:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-04-r08",
+      "2026-12-04-r07",
+      "2026-12-04-r05",
+      "2026-12-03-r04",
+      "2026-12-03-r03",
+      "2026-12-03-r02"
+    ]
   }
 ]
