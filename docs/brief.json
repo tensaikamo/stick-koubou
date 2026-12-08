@@ -1,45 +1,67 @@
 {
-  "date": "2026-12-07",
-  "updated_at": "2026-12-07 11:58",
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08 16:26",
   "build_id": "truthful-ui-v1",
-  "omote": "OpenRouterにおいて主要モデルが最大130%値上げされる一方で、Z.aiはGLM 5.3 Flashの76%値下げを単独で断行した。インフラ原価の高騰を転嫁する側と、資本力でシェアを奪いに行く側の消耗戦が表面化している。",
-  "ura": "APIアグリゲーターの価格二極化により、安価なプロキシを前提に組まれた個人開発の自動化スキームは維持できなくなった。高騰を嫌った個人が中国系などの低価格モデルへ雪崩れ込むことで、プラットフォーム側の力学が再編される過渡期にあたる。",
-  "ura_taikou": "価格変動は一時的なプロモーションにすぎないという仮説は、値上げ幅の大きさと対象モデルの偏りから却下した。",
-  "dousuru": "Z.aiの低価格Flashモデルへの切り替えをiPhoneのSafariからAPI設定画面にアクセスして今夜30分以内で完了させろ。Pythonやローカル環境は使わず、既存のWebフロントエンドのルーティング設定のみを書き換えろ。",
-  "kan": "Anthropicは今後14日以内に、公式ニュースルームにおいてClaude Appsに関する新たな外部連携パートナープログラムのローンチを発表しない。",
-  "kan_konkyo": "求人票の公開は組織立ち上げの初期段階を示唆しており、短期での外部発表よりも内部の体制構築が先行するため、基準率をやや下回る水準に調整した。",
-  "kan_hantai": "既に水面下で連携の準備が完了しており、採用と同時にプレスリリースが打たれるケースが存在すること。",
-  "kan_conf": 0.65,
-  "ippan": "AIサービスのAPI価格が急激に変動しており、アプリの裏側で使われているモデルが値上がりすると知らぬ間に利用コストが跳ね上がることがある。普段使っているAIツールの料金体系やプランに値上げの兆候がないか今一度確認し、割高なサービスへの課金を避けるようにせよ。",
-  "votes": [],
+  "omote": "米証券取引所のLTSEがAI依存企業の新しい上場基準を申請し、OpenAIとAnthropicが暗号数学の弱点について共同声明を出し、GoogleがGemini APIに会話中の動的指示変更機能を追加した。",
+  "ura": "LTSEの新規上場基準申請は、監査コストを年間30%以上引き上げることで資本力のない個人や小規模チームを市場から物理的に排除し、コンプライアンス管理費を払える既存のVC案件だけを囲い込むための先制工作である。",
+  "ura_taikou": "単なる学術的・技術的な発見の共有に過ぎず、商業的な製品展開の意図はないという仮説は、大手企業がリスク管理の主導権を握る文脈から見て不自然であるため退けた。",
+  "dousuru": "GoogleのAPI更新ドキュメントを開き、会話途中の動的指示を変更するパラメータの仕様を今すぐ確認しろ。GitHub上の自分のWebアプリのAPI呼び出し部分にその動的制御を1箇所だけ組み込め。余計な新ネタへ飛ぶな。",
+  "kan": "今月中にAnthropicが暗号脆弱性の共同声明を足がかりにして開発者向けセキュリティ監査ツールを公式発表する目がある。",
+  "kan_konkyo": "OpenAIとAnthropicが異例の共同声明で暗号の弱点に言及した直後のタイミングであること。",
+  "kan_hantai": "暗号の脆弱性は基礎研究の成果発表に留まり、具体的な開発者向けツールとして製品化されるには時間がかかる。",
+  "kan_conf": 0.12,
+  "ippan": "AIチャットを使うときは、運営企業が突然の仕様変更や価格改定を行うことがあるため、一つのサービスやモデルに依存しすぎないように注意しましょう。特にAPIや有料プランを利用する際は、毎月のコストと得られる成果のバランスを見直す習慣をつけておくと損をしません。",
+  "votes": [
+    0.12,
+    0.08,
+    0.12
+  ],
   "mijoriku": [
     {
-      "title": "Z.ai: GLM 5.3 Flash",
-      "desc": "76%の大幅値下げを実施したFlash系モデル",
-      "why": "海外APIアグリゲーターにおける価格破壊の動きは、日本の個人開発者がiPhoneからコストを抑えてエージェントを動かすための最大の逃げ道になるから"
+      "title": "Qwen3Guard: Real-time Safety for Your Token Stream",
+      "desc": "トークンストリーム全体をリアルタイムで監視するオープンなガードレールモデル",
+      "why": "日本語圏ではまだ個人開発者の間でほとんど話題になっておらず、ローカル運用の安全監視の構造を先回りして把握できるため。"
     }
   ],
   "diffs": [
-    "[差分] 価格が動いた: DeepSeek: DeepSeek Pro Latest 値上げ 130%",
-    "[差分] 価格が動いた: Z.ai: GLM 5.3 Flash 値下げ 76%",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek V4 Pro 0813 値上げ 130%",
-    "[差分] 価格が動いた: OpenAI: GPT-5.6 Sol 値上げ 10%",
-    "[差分] 価格が動いた: Qwen: Qwen3.6 35B A3B 値上げ 9%",
-    "[差分] 価格が動いた: Qwen: Qwen3.5-9B 値上げ 2%"
+    "[差分] 退役予定日が設定された: Tinsel Alpha → 2026-12-08",
+    "[差分] 退役予定日が設定された: inclusionAI: Ling 3.0 Flash VL → 2026-12-15",
+    "[差分] 退役予定日が設定された: Mistral: Codestral 2508 → 2026-12-31",
+    "[差分] 退役予定日が設定された: Mistral: Codestral 2508 (batch) → 2026-12-31",
+    "[差分] 退役予定日が設定された: OpenAI: GPT-4o (2024-05-13) → 2027-01-13",
+    "[差分] 価格が動いた: inclusionAI: LingSante 3.1 Air VL 値上げ 100%"
   ],
   "evidence": [
     {
-      "claim": "OpenRouterでの主要モデル130%値上げとZ.aiの76%値下げによる二極化",
+      "claim": "LTSEの上場基準申請は資本力の低い小規模チームを排除するための囲い込みである",
       "confidence": 0.8,
-      "disconfirm": "全アグリゲーターが一斉に一律の価格体系へ収束すること",
+      "disconfirm": "規制当局がこの申請を完全に却下し、基準適用が免除される場合",
       "sources": [
         {
-          "title": "[差分] 価格が動いた: DeepSeek: DeepSeek Pro Latest 値上げ 130%",
-          "url": "https://openrouter.ai/models"
-        },
+          "title": "[米規制] Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+          "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change"
+        }
+      ]
+    },
+    {
+      "claim": "GoogleがGemini APIに動的指示変更機能を追加し、プラットフォーム側が対話の制御基盤を固めている",
+      "confidence": 0.7,
+      "disconfirm": "開発者による利用が広がらず、単なるマイナーアップデートで終わる場合",
+      "sources": [
         {
-          "title": "[差分] 価格が動いた: Z.ai: GLM 5.3 Flash 値下げ 76%",
-          "url": "https://openrouter.ai/models"
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        }
+      ]
+    },
+    {
+      "claim": "OpenAIとAnthropicの共同声明は量子時代を見据えたセキュリティ主導権の誇示である",
+      "confidence": 0.65,
+      "disconfirm": "発見された脆弱性が実際のインフラに何の影響も与えないことが証明される場合",
+      "sources": [
+        {
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
         }
       ]
     }

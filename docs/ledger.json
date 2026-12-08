@@ -1,24 +1,38 @@
 {
-  "updated_at": "2026-12-07 11:52",
+  "updated_at": "2026-12-08 16:21",
   "score": {
     "hit": 25,
-    "miss": 27,
-    "total": 52,
-    "rate": 0.4807692307692308,
-    "pending": 6,
-    "brier": 0.2980435576923078,
-    "brier_n": 52,
-    "brier_initial": 0.3106576923076924,
+    "miss": 28,
+    "total": 53,
+    "rate": 0.4716981132075472,
+    "pending": 5,
+    "brier": 0.30039179245283026,
+    "brier_n": 53,
+    "brier_initial": 0.312767924528302,
     "baseline": {
       "always50": 0.25,
       "always50_note": "常に50%と答えた場合の値。問題セットに依らず一定なので直接比較できる"
     }
   },
   "next_due": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "days": 1
   },
   "decided": [
+    {
+      "id": "2026-11-24-h01",
+      "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいて新しいパートナープログラムや統合プラットフォームの大規模な一般提供開始を発表しない。",
+      "subject": "Anthropic",
+      "deadline": "2026-12-08",
+      "confidence": 0.65,
+      "initial_confidence": null,
+      "result": "miss",
+      "status": "resolved",
+      "alert": false,
+      "counter": "突発的な外部企業との提携発表やエコシステム拡大のプレッシャーにより、予想外のタイミングでプレスリリースが投下される可能性。",
+      "evidence": "2026年11月24日から12月8日までの公式ニュースルームにおいて、パートナーシッププログラムや統合プラットフォームの一般提供開始を告げるプレスリリースは掲載されていません。",
+      "signals": []
+    },
     {
       "id": "2026-11-16-h01",
       "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいて「Claude Code」専用の独立した料金体系または新有料プランの開始を公表しない",
@@ -202,37 +216,9 @@
           "why": "Anthropicの公式求人一覧にインディアナ州およびケンタッキー州を対象とするデータセンター地域連携マネージャー職（Community Engagement Manager, Data Centers）の募集が確認されたため。"
         }
       ]
-    },
-    {
-      "id": "2026-10-08-h01",
-      "claim": "Googleは今後14日以内に、公式ブログまたはGitHubリポジトリにおいて「google-genai」の新たなメジャーバージョンをリリースすることを見送る。",
-      "subject": "Google",
-      "deadline": "2026-10-22",
-      "confidence": 0.62,
-      "initial_confidence": null,
-      "result": "hit",
-      "status": "resolved",
-      "alert": false,
-      "counter": "予告から急遽フィードバックを受けて想定以上に早い段階でメジャーバージョンが切られる可能性",
-      "evidence": "GitHubのreleasesページにおいて、2026年10月8日から22日までの最新リリースはv2.32.0であり、v3.0.0等の新しいメジャーバージョンタグは公開されなかった。",
-      "signals": []
     }
   ],
   "pending": [
-    {
-      "id": "2026-11-24-h01",
-      "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいて新しいパートナープログラムや統合プラットフォームの大規模な一般提供開始を発表しない。",
-      "subject": "Anthropic",
-      "deadline": "2026-12-08",
-      "confidence": 0.65,
-      "initial_confidence": null,
-      "result": null,
-      "status": "pending",
-      "alert": false,
-      "counter": "突発的な外部企業との提携発表やエコシステム拡大のプレッシャーにより、予想外のタイミングでプレスリリースが投下される可能性。",
-      "evidence": "",
-      "signals": []
-    },
     {
       "id": "2026-11-25-h01",
       "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいて新しいサイバーセキュリティ製品の提供開始を発表しない",
@@ -310,16 +296,6 @@
       "events": [
         {
           "date": "2026-12-04",
-          "headline": "anthropic Python SDK v2.17.0のリリース",
-          "url": "https://pypi.org/project/anthropic/2.17.0/"
-        },
-        {
-          "date": "2026-12-04",
-          "headline": "anthropicの半導体・ハイテク向けStrategic Account Executive求人の公開",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499955008"
-        },
-        {
-          "date": "2026-12-04",
           "headline": "anthropicの製造業向けStrategic Account Executive求人の公開",
           "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499956008"
         },
@@ -327,6 +303,16 @@
           "date": "2026-12-07",
           "headline": "[新規求人] anthropic: Product Marketing Manager, Integrations and Partners for Claude Appsの募集",
           "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008"
+        },
+        {
+          "date": "2026-12-08",
+          "headline": "[新規求人] anthropic: Sales & Use Tax Lead, Infrastructure",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503134008"
+        },
+        {
+          "date": "2026-12-08",
+          "headline": "anthropic Python SDK v2.18.0 リリース",
+          "url": "https://pypi.org/project/anthropic/2.18.0/"
         }
       ]
     },
@@ -359,11 +345,6 @@
       "subject": "OpenAI",
       "events": [
         {
-          "date": "2026-12-01",
-          "headline": "openai Python SDK v3.61.0 リリース",
-          "url": "https://pypi.org/project/openai/3.61.0/"
-        },
-        {
           "date": "2026-12-03",
           "headline": "openai Python SDK v3.62.2 リリース",
           "url": "https://pypi.org/project/openai/3.62.2/"
@@ -377,17 +358,17 @@
           "date": "2026-12-06",
           "headline": "OpenAIがPython SDKバージョン3.65.0を公開",
           "url": "https://pypi.org/project/openai/3.65.0/"
+        },
+        {
+          "date": "2026-12-08",
+          "headline": "openai Python SDK v3.66.0 リリース",
+          "url": "https://pypi.org/project/openai/3.66.0/"
         }
       ]
     },
     {
       "subject": "Google",
       "events": [
-        {
-          "date": "2026-11-13",
-          "headline": "google-genai Python SDK v3.3.0 リリース",
-          "url": "https://pypi.org/project/google-genai/3.3.0/"
-        },
         {
           "date": "2026-11-17",
           "headline": "GoogleがGemini向けgoogle-genai Python SDKバージョン3.4.0を公開",
@@ -402,11 +383,65 @@
           "date": "2026-12-04",
           "headline": "google-genai Python SDK v3.7.0のリリース",
           "url": "https://pypi.org/project/google-genai/3.7.0/"
+        },
+        {
+          "date": "2026-12-08",
+          "headline": "google-genai Python SDK v3.8.0 リリース",
+          "url": "https://pypi.org/project/google-genai/3.8.0/"
         }
       ]
     }
   ],
   "records": [
+    {
+      "id": "2026-12-08-r07",
+      "date": "2026-12-08",
+      "headline": "[新規求人] anthropic: Sales & Use Tax Lead, Infrastructure",
+      "certainty": "confirmed",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503134008"
+    },
+    {
+      "id": "2026-12-08-r06",
+      "date": "2026-12-08",
+      "headline": "一時的制約違反の探索による分散型計画調整の論文の公開 (arXiv)",
+      "certainty": "confirmed",
+      "url": "https://arxiv.org/abs/2612.11549v1"
+    },
+    {
+      "id": "2026-12-08-r05",
+      "date": "2026-12-08",
+      "headline": "モデル変更時の安全監視維持に関する論文の公開 (arXiv)",
+      "certainty": "confirmed",
+      "url": "https://arxiv.org/abs/2612.11554v1"
+    },
+    {
+      "id": "2026-12-08-r04",
+      "date": "2026-12-08",
+      "headline": "AI利用制限とトークン不安に関する論文の公開 (arXiv)",
+      "certainty": "confirmed",
+      "url": "https://arxiv.org/abs/2612.11559v1"
+    },
+    {
+      "id": "2026-12-08-r03",
+      "date": "2026-12-08",
+      "headline": "google-genai Python SDK v3.8.0 リリース",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/google-genai/3.8.0/"
+    },
+    {
+      "id": "2026-12-08-r02",
+      "date": "2026-12-08",
+      "headline": "anthropic Python SDK v2.18.0 リリース",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/anthropic/2.18.0/"
+    },
+    {
+      "id": "2026-12-08-r01",
+      "date": "2026-12-08",
+      "headline": "openai Python SDK v3.66.0 リリース",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/openai/3.66.0/"
+    },
     {
       "id": "2026-12-07-r04",
       "date": "2026-12-07",
@@ -441,56 +476,7 @@
       "headline": "LTSEがAIシステム構築・活用企業向けの独自上場基準新設をSECに申請",
       "certainty": "confirmed",
       "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change"
-    },
-    {
-      "id": "2026-12-06-r01",
-      "date": "2026-12-06",
-      "headline": "OpenAIがPython SDKバージョン3.65.0を公開",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/openai/3.65.0/"
-    },
-    {
-      "id": "2026-12-05-r02",
-      "date": "2026-12-05",
-      "headline": "タスク経験から再利用可能な知識を強化学習で蓄積するフレームワーク「NoteTaker」の論文が公開",
-      "certainty": "confirmed",
-      "url": "https://arxiv.org/abs/2612.06319v1"
-    },
-    {
-      "id": "2026-12-05-r01",
-      "date": "2026-12-05",
-      "headline": "テスト時計算を用いて幾何知覚の推論手順を動的探索する手法「Agentic Geometric Perception」の論文が公開",
-      "certainty": "confirmed",
-      "url": "https://arxiv.org/abs/2612.06322v1"
-    },
-    {
-      "id": "2026-12-04-r08",
-      "date": "2026-12-04",
-      "headline": "anthropicの製造業向けStrategic Account Executive求人の公開",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499956008"
-    },
-    {
-      "id": "2026-12-04-r07",
-      "date": "2026-12-04",
-      "headline": "anthropicの半導体・ハイテク向けStrategic Account Executive求人の公開",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499955008"
-    },
-    {
-      "id": "2026-12-04-r06",
-      "date": "2026-12-04",
-      "headline": "google-genai Python SDK v3.7.0のリリース",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/google-genai/3.7.0/"
-    },
-    {
-      "id": "2026-12-04-r05",
-      "date": "2026-12-04",
-      "headline": "anthropic Python SDK v2.17.0のリリース",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/anthropic/2.17.0/"
     }
   ],
-  "record_count": 424
+  "record_count": 431
 }

@@ -1,163 +1,166 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "OpenRouterの値上げを受け、既存アプリのAPIルーティングを即座にZ.aiへ書き換えるか。",
-    "Anthropicのインテグレーション拡大の動きに対し、どの既存フロントエンド機能の連携を先回りして実装するか。",
-    "iPhoneから30分以内でAPI設定画面にアクセスし、モデル切り替えのテストを完了できるか。"
+    "Googleの動的指示変更API仕様をどのファイルに組み込むか？",
+    "ANTHROPICのPython SDK v2.18を今日のアプリのどこで呼ぶか？",
+    "API呼び出しエラーをiPhoneのSafariコンソールでどう確認するか？"
   ],
   "moves": [
     {
-      "t": "Anthropicの最新Python SDK v2.17.0のリリースノートを確認し変更点を抽出する",
-      "why": "SDKの更新内容に追従し、次期パートナープログラムへの連携準備を進めるためと見る。",
+      "t": "GitHub上の自分のWebアプリコードを開きAPI呼び出し部分を1箇所特定する",
+      "why": "動的制御を差し込むポイントを明確にするためと見る。",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.75,
+      "success_p_min": 0.6,
+      "success_p_max": 0.85,
+      "success_why": "既に動いているリポジトリの構造に基づいているからだ。",
+      "value_score": 3,
+      "learning_value": 3,
+      "time_minutes": 15,
+      "payback_days": 0,
+      "outcome": "変更対象のファイル名と行番号の特定",
+      "category": "review",
+      "terminal": false,
+      "impact_min": 0.1,
+      "impact_max": 0.2,
+      "impact_why": "改修対象がはっきりするため。",
+      "evidence_ids": [
+        "2026-12-08-r03"
+      ],
+      "assumptions": [
+        "GitHubのWeb画面からコードの閲覧ができること"
+      ],
+      "disconfirm": "リポジトリにアクセスできない場合",
+      "continue_if": "該当のコード行が特定できた場合",
+      "stop": "コードが消去されている場合"
+    },
+    {
+      "t": "GitHub Web画面上でAPI呼び出し部分のコードを1箇所だけ書き換える",
+      "why": "動的指示変更の仕様をアプリに反映させるためと見る。",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.6,
+      "success_p_min": 0.5,
+      "success_p_max": 0.7,
+      "success_why": "スマホからの直接編集はミスが起きやすいため成功率を抑える。",
+      "value_score": 4,
+      "learning_value": 4,
+      "time_minutes": 25,
+      "payback_days": 0,
+      "outcome": "GitHub上のコードが更新された状態",
+      "category": "build",
+      "terminal": false,
+      "impact_min": 0.2,
+      "impact_max": 0.3,
+      "impact_why": "実際にプロダクトの挙動が変わる初手だから。",
+      "evidence_ids": [
+        "2026-12-08-r03"
+      ],
+      "assumptions": [
+        "GitHubのWebエディタで直接コミットが可能なこと"
+      ],
+      "disconfirm": "構文エラーでコミットが拒絶される場合",
+      "continue_if": "コミットが正常に完了した場合",
+      "stop": "リポジトリの構造が想定外に変更されていた場合"
+    },
+    {
+      "t": "エージェント境界外アクセス論文の要点をSafariで翻訳して自分のメモアプリに保存する",
+      "why": "最新の脆弱性トレンドを自身のシステム設計に組み込むためと見る。",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
       "success_p": 0.8,
       "success_p_min": 0.7,
       "success_p_max": 0.9,
-      "success_why": "PyPIにv2.17.0が公式公開されているため。",
+      "success_why": "公開された学術論文のURLが有効であるため。",
       "value_score": 3,
       "learning_value": 4,
       "time_minutes": 20,
       "payback_days": 0,
-      "outcome": "SDKの変更点に関するメモが作成されている状態",
+      "outcome": "論文の要約メモ",
       "category": "research",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.3,
-      "impact_why": "今後のAPI仕様変更に先回りして対応できるため。",
-      "evidence_ids": [
-        "2026-12-04-r05"
-      ],
-      "assumptions": [
-        "PyPIの公開ページにiPhoneからアクセスできること"
-      ],
-      "disconfirm": "ドキュメントに実用的な変更記載がない場合",
-      "continue_if": "新機能の仕様が確認できた場合",
-      "stop": "マイナーアップデートのみで影響がない場合"
-    },
-    {
-      "t": "AnthropicのProduct Marketing Manager求人詳細を読み込み連携要件を分析する",
-      "why": "Claude Appsの外部連携の方向性を推測し、個人の先回り領域を特定するためと見る。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.75,
-      "success_p_min": 0.65,
-      "success_p_max": 0.85,
-      "success_why": "Greenhouse上に実際の求人情報が公開されているため。",
-      "value_score": 4,
-      "learning_value": 4,
-      "time_minutes": 25,
-      "payback_days": 0,
-      "outcome": "連携パートナーが狙うべきターゲット層の仮説が1枚のメモにまとまっている状態",
-      "category": "research",
-      "terminal": false,
-      "impact_min": 0.2,
-      "impact_max": 0.3,
-      "impact_why": "プラットフォーム側の要件から個人の隙を見つけるため。",
-      "evidence_ids": [
-        "2026-12-07-r04"
-      ],
-      "assumptions": [
-        "求人要件に具体的な外部連携の記述が含まれていること"
-      ],
-      "disconfirm": "一般的な営業職の募集に留まっている場合",
-      "continue_if": "具体的なAPI統合のキーワードが確認できた場合",
-      "stop": "採用情報の募集が締め切られた場合"
-    },
-    {
-      "t": "Z.aiの有料プランの料金体系を確認し低価格モデルの制限枠を検証する",
-      "why": "コストを抑えつつ運用するための上限値を正確に把握するためと見る。",
-      "cost_min": 1000,
-      "cost_max": 5000,
-      "loss_max": 5000,
-      "success_p": 0.6,
-      "success_p_min": 0.5,
-      "success_p_max": 0.7,
-      "success_why": "中国系モデルの価格優位性が報じられているため。",
-      "value_score": 3,
-      "learning_value": 3,
-      "time_minutes": 30,
-      "payback_days": 14,
-      "outcome": "有料プランの機能制限とコスト対効果の試算結果が残る状態",
-      "category": "buy",
       "terminal": false,
       "impact_min": 0.1,
       "impact_max": 0.2,
-      "impact_why": "コスト効率の高い運用基盤を確保するため。",
+      "impact_why": "セキュリティ対策の知見が深まるから。",
       "evidence_ids": [
-        "2026-12-07-r04"
+        "2026-10-12-r02"
       ],
       "assumptions": [
-        "海外発行クレジットカードが決済に使用できること"
+        "arXivのページが閲覧できること"
       ],
-      "disconfirm": "日本からの決済が弾かれる場合",
-      "continue_if": "APIのレートリミットが許容範囲内である場合",
-      "stop": "予期せぬ追加課金が発生した場合"
+      "disconfirm": "論文ページが削除されている場合",
+      "continue_if": "要約が完了した場合",
+      "stop": "内容が理解できない場合"
     },
     {
-      "t": "既存のWebフロントエンド設定画面に新しいAPIエンドポイントの入力欄を追加する",
-      "why": "プロバイダ切り替えを迅速に行えるUIを構築するためと見る。",
+      "t": "GitHubの改善候補を1件Issueに書く",
+      "why": "iPhoneだけで次の実装内容を固定し、思いつきで終わらせないため。",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
-      "success_p": 0.7,
-      "success_p_min": 0.6,
-      "success_p_max": 0.8,
-      "success_why": "GitHubのWebエディタを用いて直接コードを修正できるため。",
-      "value_score": 4,
-      "learning_value": 4,
-      "time_minutes": 30,
+      "success_p": 0.8,
+      "success_p_min": 0.7,
+      "success_p_max": 0.9,
+      "success_why": "作成画面までiPhoneだけで完結し、成果物が明確",
+      "value_score": 3,
+      "learning_value": 2,
+      "time_minutes": 15,
       "payback_days": 0,
-      "outcome": "設定画面からエンドポイントの切り替えが保存できるようになっている状態",
+      "outcome": "次に直す内容がIssueとして1件残る",
       "category": "build",
       "terminal": false,
-      "impact_min": 0.2,
-      "impact_max": 0.3,
-      "impact_why": "インフラ変更に対する耐性を高めるため。",
+      "impact_min": 0.01,
+      "impact_max": 0.04,
+      "impact_why": "次の実装を固定して停滞を減らす",
       "evidence_ids": [
-        "2026-12-07-r04"
+        "user-goal",
+        "action-history"
       ],
       "assumptions": [
-        "GitHubのWeb画面のみでコード編集とデプロイが完結すること"
+        "Issueが次の実装に使われる"
       ],
-      "disconfirm": "Webエディタでのビルドエラーが解消しない場合",
-      "continue_if": "デプロイが正常に完了した場合",
-      "stop": "リポジトリの構造が想定以上に複雑である場合"
+      "disconfirm": "Issueを作っても7日以内に実装へ進まない",
+      "continue_if": "実装対象と完了条件を1文で書けた",
+      "stop": "Issueを1件作成したら終了",
+      "fallback": true
     },
     {
-      "t": "Anthropicの製造業・ハイテク向けアカウントエグゼクティブ求人からターゲット企業群を洗い出す",
-      "why": "大手が囲い込みを狙う業界の隙を突くためと見る。",
+      "t": "今日の一次情報を1本選び要点を3行残す",
+      "why": "読むだけで終えず、次の判断に再利用できる材料へ変えるため。",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
       "success_p": 0.75,
-      "success_p_min": 0.65,
+      "success_p_min": 0.6,
       "success_p_max": 0.85,
-      "success_why": "求人ページに担当領域のターゲットが明記されているため。",
-      "value_score": 3,
+      "success_why": "読む対象を1本に固定すれば30分内に収まる",
+      "value_score": 2,
       "learning_value": 3,
       "time_minutes": 20,
       "payback_days": 0,
-      "outcome": "ターゲット業界のリストと除外すべき領域の整理メモ",
+      "outcome": "一次情報の要点メモが3行残る",
       "category": "research",
       "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.2,
-      "impact_why": "大手が狙う本丸を避け、個人が入り込める周辺領域を特定するため。",
+      "impact_min": 0.0,
+      "impact_max": 0.02,
+      "impact_why": "意思決定へ使えた時だけ価値になる",
       "evidence_ids": [
-        "2026-12-04-r08",
-        "2026-12-04-r07"
+        "user-goal",
+        "action-history"
       ],
       "assumptions": [
-        "求人情報に具体的な担当セクターの記載があること"
+        "読む情報が現在の目標に関係する"
       ],
-      "disconfirm": "抽象的な営業職の募集に過ぎない場合",
-      "continue_if": "特定の垂直統合型セクターが名指しされている場合",
-      "stop": "募集情報が削除された場合"
+      "disconfirm": "要点が次の行動を一つも変えない",
+      "continue_if": "次の判断に使える差分が1つ見つかった",
+      "stop": "3行書いたら終了",
+      "fallback": true
     }
   ],
-  "kan": "Anthropicは今後14日以内に、公式ニュースルームにおいてClaude Appsに関する新たな外部連携パートナープログラムのローンチを発表しない。"
+  "kan": "今月中にAnthropicが暗号脆弱性の共同声明を足がかりにして開発者向けセキュリティ監査ツールを公式発表する目がある。"
 }
