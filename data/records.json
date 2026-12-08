@@ -11307,5 +11307,173 @@
       "2026-12-03-r03",
       "2026-12-03-r02"
     ]
+  },
+  {
+    "id": "2026-12-08-r01",
+    "created_at": "2026-12-08T16:14:23.926640+09:00",
+    "headline": "openai Python SDK v3.66.0 リリース",
+    "what_happened": "PyPIにおいてopenai Python SDKのバージョン3.66.0が公開された。本文の取得結果によれば、OpenAI REST APIへのアクセスのための同期および非同期クライアント、HTTPX2による実装が含まれている。",
+    "background": "Python環境からOpenAIのAPIを利用するための公式SDKであり、頻繁にマイナーバージョンアップが行われている。",
+    "changed": "openai Python SDKの最新バージョンが3.66.0に更新された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/openai/3.66.0/",
+      "title": "openai Python SDK v3.66.0 リリース",
+      "hn_score": 0,
+      "name": "PyPI:openai",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-06-r01",
+      "2026-12-04-r04",
+      "2026-12-03-r01",
+      "2026-12-01-r01",
+      "2026-11-28-r01",
+      "2026-11-25-r06"
+    ]
+  },
+  {
+    "id": "2026-12-08-r02",
+    "created_at": "2026-12-08T16:14:23.926640+09:00",
+    "headline": "anthropic Python SDK v2.18.0 リリース",
+    "what_happened": "PyPIにおいてanthropic Python SDKのバージョン2.18.0が公開された。本文の取得結果によれば、Claude APIへアクセスするためのPython用SDKとなっている。",
+    "background": "Anthropicが提供するClaude APIをPythonから利用するための公式ライブラリである。",
+    "changed": "anthropic Python SDKの最新バージョンが2.18.0に更新された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/anthropic/2.18.0/",
+      "title": "anthropic Python SDK v2.18.0 リリース",
+      "hn_score": 0,
+      "name": "PyPI:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-07-r04",
+      "2026-12-04-r08",
+      "2026-12-04-r07",
+      "2026-12-04-r05",
+      "2026-12-03-r04",
+      "2026-12-03-r03"
+    ]
+  },
+  {
+    "id": "2026-12-08-r03",
+    "created_at": "2026-12-08T16:14:23.926640+09:00",
+    "headline": "google-genai Python SDK v3.8.0 リリース",
+    "what_happened": "PyPIにおいてgoogle-genai Python SDKのバージョン3.8.0が公開された。本文の取得結果によれば、Gemini Developer APIおよびGeminiプラットフォームAPIを統合するためのインターフェースを提供する。",
+    "background": "Googleの生成AIモデルをPythonアプリケーションから統合するための公式SDKである。",
+    "changed": "google-genai Python SDKの最新バージョンが3.8.0に更新された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/google-genai/3.8.0/",
+      "title": "google-genai Python SDK v3.8.0 リリース",
+      "hn_score": 0,
+      "name": "PyPI:google-genai",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-04-r06",
+      "2026-11-24-r03",
+      "2026-11-17-r04",
+      "2026-11-13-r02",
+      "2026-11-11-r03",
+      "2026-11-08-r02"
+    ]
+  },
+  {
+    "id": "2026-12-08-r04",
+    "created_at": "2026-12-08T16:14:23.926640+09:00",
+    "headline": "AI利用制限とトークン不安に関する論文の公開 (arXiv)",
+    "what_happened": "arXivに「AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations」と題する論文が投稿された。ユーザーのAIリソース制約への反応やトークンバジェットの影響についての調査およびプロトタイプ評価について述べられている。body_fetched=falseではないが、タイトルとアブストラクトに基づく。",
+    "background": "AI支出の急増に伴うトークン制限や利用上限がユーザー行動に与える影響に関する学術的研究。",
+    "changed": "AIの利用制限やリソース可視化に関する論文が公開された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.11559v1",
+      "title": "AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
+  },
+  {
+    "id": "2026-12-08-r05",
+    "created_at": "2026-12-08T16:14:23.926640+09:00",
+    "headline": "モデル変更時の安全監視維持に関する論文の公開 (arXiv)",
+    "what_happened": "arXivに「Keeping Safety Monitors When the Model Changes」と題する論文が投稿された。LLMの活性化値に対する線形検出器を用いて、モデル変更時に安全監視機能を維持・翻訳する手法についてテストしている。body_fetched=falseではないが、タイトルとアブストラクトに基づく。",
+    "background": "LLMのモデル更新やサイズ変更の際に行われる安全監視（セーフティモニター）の再学習コストを軽減する研究。",
+    "changed": "モデル変更時の安全監視に関する新しい検証手法の論文が公開された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.11554v1",
+      "title": "Keeping Safety Monitors When the Model Changes",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
+  },
+  {
+    "id": "2026-12-08-r06",
+    "created_at": "2026-12-08T16:14:23.926640+09:00",
+    "headline": "一時的制約違反の探索による分散型計画調整の論文の公開 (arXiv)",
+    "what_happened": "arXivに「Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations」と題する論文が投稿された。自律エージェントの分散型計画調整フレームワーク「Compass」について述べられている。body_fetched=falseではないが、タイトルとアブストラクトに基づく。",
+    "background": "工場スケジューリングやロボットフリートなど、制限された資源を巡る自律エージェントの分散協調に関する研究。",
+    "changed": "分散型計画調整フレームワークに関する論文が公開された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.11549v1",
+      "title": "Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
+  },
+  {
+    "id": "2026-12-08-r07",
+    "created_at": "2026-12-08T16:14:23.926640+09:00",
+    "headline": "[新規求人] anthropic: Sales & Use Tax Lead, Infrastructure",
+    "what_happened": "Anthropicがインフラストラクチャプロジェクトにおける売上税・使用税のリードポジション（Sales & Use Tax Lead, Infrastructure）の求人をGreenhouseの求人ボードに掲載した。インフラ契約における間接税の交渉や予測を担当する役割となっている。",
+    "background": "Anthropicが計算基盤やインフラストラクチャへの大規模な投資を継続する中で、関連する税務・財務体制を強化している。",
+    "changed": "インフラストラクチャの税務を専門とする新しい求人が公開された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503134008",
+      "title": "[新規求人] anthropic: Sales & Use Tax Lead, Infrastructure (Remote-Friendly (Travel Required), United States; San Francisco, CA)",
+      "hn_score": 0,
+      "name": "求人:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-07-r04",
+      "2026-12-04-r08",
+      "2026-12-04-r07",
+      "2026-12-04-r05",
+      "2026-12-03-r04",
+      "2026-12-03-r03"
+    ]
   }
 ]
