@@ -1,166 +1,162 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "Googleの動的指示変更API仕様をどのファイルに組み込むか？",
-    "ANTHROPICのPython SDK v2.18を今日のアプリのどこで呼ぶか？",
-    "API呼び出しエラーをiPhoneのSafariコンソールでどう確認するか？"
+    "OpenRouterのモデル別価格変動に対し、お前のWebアプリのルーティング定義JSONを今すぐ書き換えるか？",
+    "DeepSeek Flash単一依存を断ち、複数供給が確立されたQwen4 35Bをフォールバックに組み込むコード変更を今夜の30分枠でするか？",
+    "TencentのHy4プレビュー退役を見越し、商用版移行への動的切り替えロジックをリポジトリへコミットするか？"
   ],
   "moves": [
     {
-      "t": "GitHub上の自分のWebアプリコードを開きAPI呼び出し部分を1箇所特定する",
-      "why": "動的制御を差し込むポイントを明確にするためと見る。",
+      "t": "GitHub上のルーティングJSONでDeepSeek Flashのコストキャップを設定する",
+      "why": "推論ホスティングの寡占化による急激な値上げから利益率の蒸発を防ぐため。OpenRouterの価格破壊と値上げの二極化に対応する",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
-      "success_p": 0.75,
-      "success_p_min": 0.6,
-      "success_p_max": 0.85,
-      "success_why": "既に動いているリポジトリの構造に基づいているからだ。",
-      "value_score": 3,
-      "learning_value": 3,
-      "time_minutes": 15,
-      "payback_days": 0,
-      "outcome": "変更対象のファイル名と行番号の特定",
-      "category": "review",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.2,
-      "impact_why": "改修対象がはっきりするため。",
-      "evidence_ids": [
-        "2026-12-08-r03"
-      ],
-      "assumptions": [
-        "GitHubのWeb画面からコードの閲覧ができること"
-      ],
-      "disconfirm": "リポジトリにアクセスできない場合",
-      "continue_if": "該当のコード行が特定できた場合",
-      "stop": "コードが消去されている場合"
-    },
-    {
-      "t": "GitHub Web画面上でAPI呼び出し部分のコードを1箇所だけ書き換える",
-      "why": "動的指示変更の仕様をアプリに反映させるためと見る。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.6,
-      "success_p_min": 0.5,
-      "success_p_max": 0.7,
-      "success_why": "スマホからの直接編集はミスが起きやすいため成功率を抑える。",
+      "success_p": 0.85,
+      "success_p_min": 0.75,
+      "success_p_max": 0.95,
+      "success_why": "SafariからGitHubリポジトリのJSONを直接編集しコミットするだけであるため",
       "value_score": 4,
       "learning_value": 4,
-      "time_minutes": 25,
+      "time_minutes": 15,
       "payback_days": 0,
-      "outcome": "GitHub上のコードが更新された状態",
+      "outcome": "DeepSeek Flashへの単一依存によるコスト超過リスクを遮断したルーティング定義のコミット",
       "category": "build",
-      "terminal": false,
-      "impact_min": 0.2,
-      "impact_max": 0.3,
-      "impact_why": "実際にプロダクトの挙動が変わる初手だから。",
-      "evidence_ids": [
-        "2026-12-08-r03"
-      ],
-      "assumptions": [
-        "GitHubのWebエディタで直接コミットが可能なこと"
-      ],
-      "disconfirm": "構文エラーでコミットが拒絶される場合",
-      "continue_if": "コミットが正常に完了した場合",
-      "stop": "リポジトリの構造が想定外に変更されていた場合"
-    },
-    {
-      "t": "エージェント境界外アクセス論文の要点をSafariで翻訳して自分のメモアプリに保存する",
-      "why": "最新の脆弱性トレンドを自身のシステム設計に組み込むためと見る。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.8,
-      "success_p_min": 0.7,
-      "success_p_max": 0.9,
-      "success_why": "公開された学術論文のURLが有効であるため。",
-      "value_score": 3,
-      "learning_value": 4,
-      "time_minutes": 20,
-      "payback_days": 0,
-      "outcome": "論文の要約メモ",
-      "category": "research",
       "terminal": false,
       "impact_min": 0.1,
       "impact_max": 0.2,
-      "impact_why": "セキュリティ対策の知見が深まるから。",
+      "impact_why": "運用コストの突然死を防ぎ、アプリの生存率を直接引き上げるため",
       "evidence_ids": [
-        "2026-10-12-r02"
+        "2026-07-22-r02",
+        "2026-08-01-r02"
       ],
       "assumptions": [
-        "arXivのページが閲覧できること"
+        "OpenRouterのAPI仕様に変更がないこと",
+        "iPhoneのブラウザからGitHubの編集機能が正常に使えること"
       ],
-      "disconfirm": "論文ページが削除されている場合",
-      "continue_if": "要約が完了した場合",
-      "stop": "内容が理解できない場合"
+      "disconfirm": "コミット後にAPIエラーが多発すること",
+      "continue_if": "ルーティング切り替えが正常に動作すること",
+      "stop": "OpenRouter自体のサービスが停止すること"
     },
     {
-      "t": "GitHubの改善候補を1件Issueに書く",
-      "why": "iPhoneだけで次の実装内容を固定し、思いつきで終わらせないため。",
+      "t": "Qwen4 35B A3Bを第一候補フォールバックにルーティング定義へ追加する",
+      "why": "複数業者による競合供給で60%値下げされたQwen4を取り込み、推論コストを最適化するため",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
       "success_p": 0.8,
       "success_p_min": 0.7,
       "success_p_max": 0.9,
-      "success_why": "作成画面までiPhoneだけで完結し、成果物が明確",
-      "value_score": 3,
-      "learning_value": 2,
+      "success_why": "OpenRouter経由で単一のモデル名指定を変更するだけの軽微な作業であるため",
+      "value_score": 4,
+      "learning_value": 3,
       "time_minutes": 15,
       "payback_days": 0,
-      "outcome": "次に直す内容がIssueとして1件残る",
+      "outcome": "安価な複数ホストモデルへのフォールバック構造の確立",
       "category": "build",
       "terminal": false,
-      "impact_min": 0.01,
-      "impact_max": 0.04,
-      "impact_why": "次の実装を固定して停滞を減らす",
+      "impact_min": 0.1,
+      "impact_max": 0.2,
+      "impact_why": "API利用単価を引き下げて持続的な運用を可能にするため",
       "evidence_ids": [
-        "user-goal",
-        "action-history"
+        "2026-07-22-r02"
       ],
       "assumptions": [
-        "Issueが次の実装に使われる"
+        "Qwen4 35B A3Bのレスポンス速度が実用範囲内であること"
       ],
-      "disconfirm": "Issueを作っても7日以内に実装へ進まない",
-      "continue_if": "実装対象と完了条件を1文で書けた",
-      "stop": "Issueを1件作成したら終了",
-      "fallback": true
+      "disconfirm": "Qwen4の応答遅延が許容値を超えること",
+      "continue_if": "コスト削減効果と速度が両立すること",
+      "stop": "モデルの供給業者がすべて撤退すること"
     },
     {
-      "t": "今日の一次情報を1本選び要点を3行残す",
-      "why": "読むだけで終えず、次の判断に再利用できる材料へ変えるため。",
+      "t": "Fireworks.aiの複数モデルルーティング設定をリポジトリへ試験実装する",
+      "why": "Kimi K3とFableのルーティングによるコスト削減手法を自分のWebアプリ基盤にも部分的に応用するため",
+      "cost_min": 1000,
+      "cost_max": 3000,
+      "loss_max": 3000,
+      "success_p": 0.55,
+      "success_p_min": 0.45,
+      "success_p_max": 0.65,
+      "success_why": "Fireworks.ai公式ブログの構成をiPhoneからのAPIコールで模倣する必要があるため",
+      "value_score": 5,
+      "learning_value": 5,
+      "time_minutes": 30,
+      "payback_days": 14,
+      "outcome": "複数モデルの自動振り分けロジックのプロトタイプコード",
+      "category": "build",
+      "terminal": false,
+      "impact_min": 0.15,
+      "impact_max": 0.25,
+      "impact_why": "中継層の価格変動リスクを完全に分散できるため",
+      "evidence_ids": [
+        "2026-07-22-r02"
+      ],
+      "assumptions": [
+        "Fireworks.aiのAPIエンドポイントがモバイルからのリクエストに対応していること"
+      ],
+      "disconfirm": "ルーティングのオーバーヘッドが大きすぎる場合",
+      "continue_if": "コスト削減効果が検証ログで確認できた場合",
+      "stop": "API仕様が複雑すぎてiPhoneから実装できない場合"
+    },
+    {
+      "t": "Tencent Hy4 previewの退役日切替用フラグをJSONに追加する",
+      "why": "2026年12月9日の退役に伴うAPI不通を防ぎ、正式版リリースへの自動移行に備えるため",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
-      "success_p": 0.75,
+      "success_p": 0.7,
       "success_p_min": 0.6,
-      "success_p_max": 0.85,
-      "success_why": "読む対象を1本に固定すれば30分内に収まる",
-      "value_score": 2,
+      "success_p_max": 0.8,
+      "success_why": "日付ベースの条件分岐フラグをコードに記述するだけであるため",
+      "value_score": 3,
       "learning_value": 3,
-      "time_minutes": 20,
+      "time_minutes": 10,
       "payback_days": 0,
-      "outcome": "一次情報の要点メモが3行残る",
-      "category": "research",
+      "outcome": "プレビュー版退役時のエラーを防ぐフェイルセーフ機構",
+      "category": "build",
       "terminal": false,
-      "impact_min": 0.0,
-      "impact_max": 0.02,
-      "impact_why": "意思決定へ使えた時だけ価値になる",
+      "impact_min": 0.05,
+      "impact_max": 0.15,
+      "impact_why": "予期せぬAPI停止によるアプリケーションの全面停止を防ぐため",
+      "evidence_ids": [],
+      "assumptions": [
+        "退役日前に正式版がリリースされること"
+      ],
+      "disconfirm": "予告なく即座にエンドポイントが消去されること",
+      "continue_if": "プレビュー版の動作が継続している間",
+      "stop": "Tencentがプレビュー版を予定通り停止した場合"
+    },
+    {
+      "t": "有料ホスティング監視用WebhookをGitHub Actionsに設定する",
+      "why": "主要モデルの価格変動や退役予定を自動検知し、人間の手動チェックの手間をゼロにするため",
+      "cost_min": 5000,
+      "cost_max": 15000,
+      "loss_max": 15000,
+      "success_p": 0.45,
+      "success_p_min": 0.35,
+      "success_p_max": 0.55,
+      "success_why": "GitHub ActionsのYAMLファイル記述と外部監視サービスの有料プラン契約が必要なため",
+      "value_score": 4,
+      "learning_value": 4,
+      "time_minutes": 30,
+      "payback_days": 30,
+      "outcome": "価格変動を自動検知してスマホに通知する仕組み",
+      "category": "build",
+      "terminal": false,
+      "impact_min": 0.15,
+      "impact_max": 0.25,
+      "impact_why": "情報優位を維持するための自動化基盤になるため",
       "evidence_ids": [
-        "user-goal",
-        "action-history"
+        "2026-07-22-r02"
       ],
       "assumptions": [
-        "読む情報が現在の目標に関係する"
+        "GitHub Actionsの実行時間が制限内に収まること"
       ],
-      "disconfirm": "要点が次の行動を一つも変えない",
-      "continue_if": "次の判断に使える差分が1つ見つかった",
-      "stop": "3行書いたら終了",
-      "fallback": true
+      "disconfirm": "監視対象のAPIが頻繁に仕様変更を行うこと",
+      "continue_if": "通知が正確に届き続けること",
+      "stop": "コストに見合うだけの価格変動が起きなくなった場合"
     }
   ],
-  "kan": "今月中にAnthropicが暗号脆弱性の共同声明を足がかりにして開発者向けセキュリティ監査ツールを公式発表する目がある。"
+  "kan": "中国系大手テックによるプレビューモデルの退役指定から正式商用版移行に至る基準率は過去事例で約60%に留まる。この基準率を前提に、TencentはHy4 preview退役指定日（2026年12月9日）から14日以内となる2026年12月23日までに、公式または主要ハブ経由で正式版『Hy4』の商用一般提供を開始する公算が四分六分で優勢と見る。"
 }

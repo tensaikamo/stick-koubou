@@ -1,24 +1,38 @@
 {
-  "updated_at": "2026-12-08 16:21",
+  "updated_at": "2026-12-09 15:10",
   "score": {
-    "hit": 25,
+    "hit": 26,
     "miss": 28,
-    "total": 53,
-    "rate": 0.4716981132075472,
-    "pending": 5,
-    "brier": 0.30039179245283026,
-    "brier_n": 53,
-    "brier_initial": 0.312767924528302,
+    "total": 54,
+    "rate": 0.48148148148148145,
+    "pending": 4,
+    "brier": 0.2955697222222223,
+    "brier_n": 54,
+    "brier_initial": 0.30771666666666675,
     "baseline": {
       "always50": 0.25,
       "always50_note": "常に50%と答えた場合の値。問題セットに依らず一定なので直接比較できる"
     }
   },
   "next_due": {
-    "date": "2026-12-09",
-    "days": 1
+    "date": "2026-12-13",
+    "days": 4
   },
   "decided": [
+    {
+      "id": "2026-11-25-h01",
+      "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいて新しいサイバーセキュリティ製品の提供開始を発表しない",
+      "subject": "Anthropic",
+      "deadline": "2026-12-09",
+      "confidence": 0.8,
+      "initial_confidence": null,
+      "result": "hit",
+      "status": "resolved",
+      "alert": false,
+      "counter": "すでに極秘裏に開発が進んでいたプロトタイプが予想以上に早く完成し、採用活動と並行して今週中にも発表される可能性がゼロではない。",
+      "evidence": "Anthropic公式ニュースルームの2026年11月25日から12月9日までの発表に、新しいサイバーセキュリティ製品の提供開始に関する公式発表は確認されなかった。",
+      "signals": []
+    },
     {
       "id": "2026-11-24-h01",
       "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいて新しいパートナープログラムや統合プラットフォームの大規模な一般提供開始を発表しない。",
@@ -196,43 +210,9 @@
       "counter": "競合の次世代モデル発表に対抗するため、すでに評価を終えているClaude Fable 5.1またはOpus 5.5が21日以内に前倒しでプレビュー公開されること。",
       "evidence": "2026年9月22日に「Introducing Claude Opus 5.5」の公式発表が掲載されており、予測の「発表しない」という条件に反するため。",
       "signals": []
-    },
-    {
-      "id": "2026-10-19-h01",
-      "claim": "Anthropicは今後21日以内に、公式ニュースルームにおいて、インディアナ州またはケンタッキー州でのデータセンター施設計画に関する発表を行わない",
-      "subject": "Anthropic",
-      "deadline": "2026-11-09",
-      "confidence": 0.848,
-      "initial_confidence": 0.78,
-      "result": "hit",
-      "status": "resolved",
-      "alert": false,
-      "counter": "求人公開を発端として地元紙や環境団体からの問い合わせが急増し、透明性確保を名目に協調声明を前倒しでニュースルームに掲載する事態。",
-      "evidence": "判定期限日時点でAnthropic公式ニュースルームにインディアナ州やケンタッキー州でのデータセンター施設計画に関する発表記事は存在しないため。",
-      "signals": [
-        {
-          "date": "2026-10-19",
-          "dir": "confirm",
-          "why": "Anthropicの公式求人一覧にインディアナ州およびケンタッキー州を対象とするデータセンター地域連携マネージャー職（Community Engagement Manager, Data Centers）の募集が確認されたため。"
-        }
-      ]
     }
   ],
   "pending": [
-    {
-      "id": "2026-11-25-h01",
-      "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいて新しいサイバーセキュリティ製品の提供開始を発表しない",
-      "subject": "Anthropic",
-      "deadline": "2026-12-09",
-      "confidence": 0.8,
-      "initial_confidence": null,
-      "result": null,
-      "status": "pending",
-      "alert": false,
-      "counter": "すでに極秘裏に開発が進んでいたプロトタイプが予想以上に早く完成し、採用活動と並行して今週中にも発表される可能性がゼロではない。",
-      "evidence": "",
-      "signals": []
-    },
     {
       "id": "2026-11-22-h01",
       "claim": "Anthropicは今後21日以内に、公式ニュースルームにおいて韓国（KoreaまたはSeoul）での新オフィス開設または事業拡大に関する公式発表を行わない",

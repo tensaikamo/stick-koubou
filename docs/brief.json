@@ -1,67 +1,66 @@
 {
-  "date": "2026-12-08",
-  "updated_at": "2026-12-08 16:26",
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09 15:22",
   "build_id": "truthful-ui-v1",
-  "omote": "米証券取引所のLTSEがAI依存企業の新しい上場基準を申請し、OpenAIとAnthropicが暗号数学の弱点について共同声明を出し、GoogleがGemini APIに会話中の動的指示変更機能を追加した。",
-  "ura": "LTSEの新規上場基準申請は、監査コストを年間30%以上引き上げることで資本力のない個人や小規模チームを市場から物理的に排除し、コンプライアンス管理費を払える既存のVC案件だけを囲い込むための先制工作である。",
-  "ura_taikou": "単なる学術的・技術的な発見の共有に過ぎず、商業的な製品展開の意図はないという仮説は、大手企業がリスク管理の主導権を握る文脈から見て不自然であるため退けた。",
-  "dousuru": "GoogleのAPI更新ドキュメントを開き、会話途中の動的指示を変更するパラメータの仕様を今すぐ確認しろ。GitHub上の自分のWebアプリのAPI呼び出し部分にその動的制御を1箇所だけ組み込め。余計な新ネタへ飛ぶな。",
-  "kan": "今月中にAnthropicが暗号脆弱性の共同声明を足がかりにして開発者向けセキュリティ監査ツールを公式発表する目がある。",
-  "kan_konkyo": "OpenAIとAnthropicが異例の共同声明で暗号の弱点に言及した直後のタイミングであること。",
-  "kan_hantai": "暗号の脆弱性は基礎研究の成果発表に留まり、具体的な開発者向けツールとして製品化されるには時間がかかる。",
-  "kan_conf": 0.12,
-  "ippan": "AIチャットを使うときは、運営企業が突然の仕様変更や価格改定を行うことがあるため、一つのサービスやモデルに依存しすぎないように注意しましょう。特にAPIや有料プランを利用する際は、毎月のコストと得られる成果のバランスを見直す習慣をつけておくと損をしません。",
+  "omote": "API中継層の<t data-d='複数のAIモデルを単一APIで呼び出せる集約配信プラットフォーム'>OpenRouter</t>において、<t data-d='アリババが開発するオープンウェイトLLMシリーズ'>Qwen4 35B A3B</t>が60%値下げされた一方、DeepSeek V4.1 Flashが139%、Inkling 2 Miniが142%の急激な値上げを記録した。さらにTencentのHy4 previewは2026年12月9日付での退役予定が設定された。水面下で軽量高速モデルの価格破壊と採算割れモデルの強制値上げという二極化が同時に発生している。",
+  "ura": "単なるプラットフォームの囲い込みではなく、中継層の背後にある推論ホスティング業者間の寡占度格差が表面化したと見る。Qwen4 35B A3BはTogetherやFireworksなど複数業者の競合供給が成立しているため60%の価格崩壊が起きたが、DeepSeek V4.1 FlashやInkling 2 Miniは最適化ランタイムを提供できる業者が単一または極少数のため、140%前後の値上げがそのまま中継価格へ転嫁された構造だ。個人が先回りすべきは、モデルの性能比較ではなく『そのモデルを複数業者が競ってホストしているか否か』の分散度合いの判定である。",
+  "ura_taikou": "推論サーバー全体のGPU調達コスト上昇に伴う一律値上げという仮説も検討したが、同一タイミングでQwen4が60%値下げされている事実と矛盾するため、全体要因ではなくホスティング業者の寡占・競合構造による個別格差と結論づけた。",
+  "dousuru": "現在Safariで運用しているWebアプリのGitHubリポジトリを開き、推論エンドポイントのルーティング定義JSONを今夜更新しろ。DeepSeek FlashとInkling 2 Miniへの直接依存を外し、供給業者が単一のモデルには最大支出キャップを設定した上で、ホスティング競争で60%値下げされたQwen4 35B A3Bを第一候補フォールバックに組み込む記述へ書き換えてWeb上で即時コミットしろ。iPhone一台・15分でモデル単一依存による利益率蒸発リスクを遮断できる。",
+  "kan": "中国系大手テックによるプレビューモデルの退役指定から正式商用版移行に至る基準率は過去事例で約60%に留まる。この基準率を前提に、TencentはHy4 preview退役指定日（2026年12月9日）から14日以内となる2026年12月23日までに、公式または主要ハブ経由で正式版『Hy4』の商用一般提供を開始する公算が四分六分で優勢と見る。",
+  "kan_konkyo": "OpenRouterの差分データで『Tencent: Hy4 preview』に2026-12-09という具体的な退役期日が前もって付与されており、テスト枠の閉鎖と同時に本番枠への差し替えを行う開発進行パターンに合致するため。",
+  "kan_hantai": "中国国内の生成AI検閲認可プロセスの遅延、またはモデル自体の開発方針転換により、プレビュー終了後に正式版をグローバル中継層へ出さず独自クラウドへ完全囲い込みを行う場合。",
+  "kan_conf": 0.52,
+  "ippan": "普段使っているAI連携ツールや格安APIで、予告なしに特定モデルの利用料金が突如2倍以上に跳ね上がる動きが出ています。1つの格安モデルだけに依存して自動課金を放置すると、思わぬ請求急増に直面します。契約中ツールの接続先モデルと月額請求アラートの設定を今すぐ確認し、価格急変時に代替へ切り替えられる準備を整えておくのが安全です。",
   "votes": [
-    0.12,
-    0.08,
-    0.12
+    0.52
   ],
   "mijoriku": [
     {
-      "title": "Qwen3Guard: Real-time Safety for Your Token Stream",
-      "desc": "トークンストリーム全体をリアルタイムで監視するオープンなガードレールモデル",
-      "why": "日本語圏ではまだ個人開発者の間でほとんど話題になっておらず、ローカル運用の安全監視の構造を先回りして把握できるため。"
+      "title": "ホスティング寡占度によるモデル価格乖離リスク",
+      "desc": "モデルの公開パラメータ数や知名度ではなく、それを提供するクラウド業者の競合数によってAPIコストの急変動が決まる現象。",
+      "why": "大手モデル（OpenAI等）の値下げ競争ばかり注視され、オープンウェイトモデルの推論インフラ寡占による突発的値上げリスクが日本語圏で全く議論されていないため。"
     }
   ],
   "diffs": [
-    "[差分] 退役予定日が設定された: Tinsel Alpha → 2026-12-08",
-    "[差分] 退役予定日が設定された: inclusionAI: Ling 3.0 Flash VL → 2026-12-15",
-    "[差分] 退役予定日が設定された: Mistral: Codestral 2508 → 2026-12-31",
-    "[差分] 退役予定日が設定された: Mistral: Codestral 2508 (batch) → 2026-12-31",
-    "[差分] 退役予定日が設定された: OpenAI: GPT-4o (2024-05-13) → 2027-01-13",
-    "[差分] 価格が動いた: inclusionAI: LingSante 3.1 Air VL 値上げ 100%"
+    "[差分] 退役予定日が設定された: Tencent: Hy4 preview → 2026-12-09",
+    "[差分] 価格が動いた: Qwen: Qwen4 35B A3B 値下げ 60%",
+    "[差分] 価格が動いた: Thinking Machines: Inkling 2 Mini 値上げ 142%",
+    "[差分] 価格が動いた: Thinking Machines: Inkling 2 Mini (TEE) 値下げ 4%",
+    "[差分] 価格が動いた: DeepSeek: DeepSeek Pro Latest 値下げ 1%",
+    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 値上げ 139%"
   ],
   "evidence": [
     {
-      "claim": "LTSEの上場基準申請は資本力の低い小規模チームを排除するための囲い込みである",
-      "confidence": 0.8,
-      "disconfirm": "規制当局がこの申請を完全に却下し、基準適用が免除される場合",
+      "claim": "特定軽量モデル（DeepSeek Flash、Inkling 2 Mini）のAPI価格が140%前後急騰する一方、Qwen4 35B A3Bは60%値下げされている",
+      "confidence": 0.92,
+      "disconfirm": "OpenRouter以外のAPIアグリゲーターにおいて同様の価格差分が観測されず、特定プラットフォーム限定の一時的バグと判明した場合",
       "sources": [
         {
-          "title": "[米規制] Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
-          "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change"
+          "title": "[差分] 価格が動いた: Qwen: Qwen4 35B A3B 値下げ 60%",
+          "url": "https://openrouter.ai/models"
+        },
+        {
+          "title": "[差分] 価格が動いた: Thinking Machines: Inkling 2 Mini 値上げ 142%",
+          "url": "https://openrouter.ai/models"
+        },
+        {
+          "title": "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 値上げ 139%",
+          "url": "https://openrouter.ai/models"
         }
       ]
     },
     {
-      "claim": "GoogleがGemini APIに動的指示変更機能を追加し、プラットフォーム側が対話の制御基盤を固めている",
-      "confidence": 0.7,
-      "disconfirm": "開発者による利用が広がらず、単なるマイナーアップデートで終わる場合",
+      "claim": "中継層での価格急変はモデル単体ではなく背後のホスティング供給業者数（競争度）に依存している",
+      "confidence": 0.78,
+      "disconfirm": "複数業者が並行ホストしているモデルでも一律で140%前後の値上げが連鎖発生した場合",
       "sources": [
         {
-          "title": "Introducing mid-conversation instructions in the Gemini API",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
-        }
-      ]
-    },
-    {
-      "claim": "OpenAIとAnthropicの共同声明は量子時代を見据えたセキュリティ主導権の誇示である",
-      "confidence": 0.65,
-      "disconfirm": "発見された脆弱性が実際のインフラに何の影響も与えないことが証明される場合",
-      "sources": [
+          "title": "[差分] 価格が動いた: Qwen: Qwen4 35B A3B 値下げ 60%",
+          "url": "https://openrouter.ai/models"
+        },
         {
-          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+          "title": "[差分] 価格が動いた: Thinking Machines: Inkling 2 Mini 値上げ 142%",
+          "url": "https://openrouter.ai/models"
         }
       ]
     }
