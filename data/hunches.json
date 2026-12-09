@@ -3516,14 +3516,18 @@
       }
     ],
     "signals": [],
-    "status": "pending",
-    "resolved_at": null,
-    "result": null,
-    "evidence": null,
+    "status": "resolved",
+    "resolved_at": "2026-12-09T15:09:07.194791+09:00",
+    "result": "hit",
+    "evidence": {
+      "summary": "Anthropic公式ニュースルームの2026年11月25日から12月9日までの発表に、新しいサイバーセキュリティ製品の提供開始に関する公式発表は確認されなかった。",
+      "url": "https://www.anthropic.com/news"
+    },
     "rejected": [],
     "model": "gemini-3.5-flash-lite",
     "schema_version": "1",
-    "generator_ver": "v1"
+    "generator_ver": "v1",
+    "needs_review": false
   },
   {
     "id": "2026-11-29-h01",
