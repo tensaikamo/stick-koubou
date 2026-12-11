@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 18:59",
+  "updated_at": "2026-12-11 20:08",
   "score": {
     "hit": 26,
     "miss": 28,
@@ -16,7 +16,7 @@
   },
   "next_due": {
     "date": "2026-12-13",
-    "days": 3
+    "days": 2
   },
   "decided": [
     {
