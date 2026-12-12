@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11 20:08",
+  "updated_at": "2026-12-12 20:25",
   "score": {
     "hit": 26,
     "miss": 28,
     "total": 54,
     "rate": 0.48148148148148145,
-    "pending": 4,
+    "pending": 5,
     "brier": 0.2955697222222223,
     "brier_n": 54,
     "brier_initial": 0.30771666666666675,
@@ -16,7 +16,7 @@
   },
   "next_due": {
     "date": "2026-12-13",
-    "days": 2
+    "days": 1
   },
   "decided": [
     {
@@ -268,22 +268,32 @@
       "counter": "既に水面下で連携の準備が完了しており、採用と同時にプレスリリースが打たれるケースが存在すること。",
       "evidence": "",
       "signals": []
+    },
+    {
+      "id": "2026-12-12-h01",
+      "claim": "Anthropicは今後21日以内に、公式ニュースルームにおいて医療またはヘルスケア分野に特化した新しいセーフガード指針やポリシーを単独発表しない。",
+      "subject": "Anthropic",
+      "deadline": "2027-01-02",
+      "confidence": 0.947,
+      "initial_confidence": 0.92,
+      "result": null,
+      "status": "pending",
+      "alert": false,
+      "counter": "すでに外部アドバイザーや既存セーフガードチームによって医療ガイドラインのドラフトが完成しており、リード採用とほぼ同時にポリシー発表を先行させる場合。",
+      "evidence": "",
+      "signals": [
+        {
+          "date": "2026-12-12",
+          "dir": "confirm",
+          "why": "Anthropicの求人情報においてPolicy Design Lead, Healthの募集が確認されたため。"
+        }
+      ]
     }
   ],
   "threads": [
     {
       "subject": "Anthropic",
       "events": [
-        {
-          "date": "2026-12-04",
-          "headline": "anthropicの製造業向けStrategic Account Executive求人の公開",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499956008"
-        },
-        {
-          "date": "2026-12-07",
-          "headline": "[新規求人] anthropic: Product Marketing Manager, Integrations and Partners for Claude Appsの募集",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008"
-        },
         {
           "date": "2026-12-08",
           "headline": "[新規求人] anthropic: Sales & Use Tax Lead, Infrastructure",
@@ -293,6 +303,16 @@
           "date": "2026-12-08",
           "headline": "anthropic Python SDK v2.18.0 リリース",
           "url": "https://pypi.org/project/anthropic/2.18.0/"
+        },
+        {
+          "date": "2026-12-12",
+          "headline": "AnthropicがPython SDKバージョン2.20.0を公開",
+          "url": "https://pypi.org/project/anthropic/2.20.0/"
+        },
+        {
+          "date": "2026-12-12",
+          "headline": "Anthropicがヘルスケア領域のポリシー設計を統括する専任医師の求人を開始",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506847008"
         }
       ]
     },
@@ -325,11 +345,6 @@
       "subject": "OpenAI",
       "events": [
         {
-          "date": "2026-12-03",
-          "headline": "openai Python SDK v3.62.2 リリース",
-          "url": "https://pypi.org/project/openai/3.62.2/"
-        },
-        {
           "date": "2026-12-04",
           "headline": "openai Python SDK v3.63.0のリリース",
           "url": "https://pypi.org/project/openai/3.63.0/"
@@ -343,6 +358,11 @@
           "date": "2026-12-08",
           "headline": "openai Python SDK v3.66.0 リリース",
           "url": "https://pypi.org/project/openai/3.66.0/"
+        },
+        {
+          "date": "2026-12-12",
+          "headline": "OpenAIがPython SDKバージョン3.68.0を公開",
+          "url": "https://pypi.org/project/openai/3.68.0/"
         }
       ]
     },
@@ -373,6 +393,27 @@
     }
   ],
   "records": [
+    {
+      "id": "2026-12-12-r03",
+      "date": "2026-12-12",
+      "headline": "AnthropicがPython SDKバージョン2.20.0を公開",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/anthropic/2.20.0/"
+    },
+    {
+      "id": "2026-12-12-r02",
+      "date": "2026-12-12",
+      "headline": "OpenAIがPython SDKバージョン3.68.0を公開",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/openai/3.68.0/"
+    },
+    {
+      "id": "2026-12-12-r01",
+      "date": "2026-12-12",
+      "headline": "Anthropicがヘルスケア領域のポリシー設計を統括する専任医師の求人を開始",
+      "certainty": "confirmed",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506847008"
+    },
     {
       "id": "2026-12-08-r07",
       "date": "2026-12-08",
@@ -435,28 +476,7 @@
       "headline": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarksの論文発表",
       "certainty": "reported",
       "url": "https://arxiv.org/abs/2612.06911v1"
-    },
-    {
-      "id": "2026-12-07-r02",
-      "date": "2026-12-07",
-      "headline": "Lie Generation and Optimal-Depth Representation for Unnormalized Linear Attentionの論文発表",
-      "certainty": "reported",
-      "url": "https://arxiv.org/abs/2612.06913v1"
-    },
-    {
-      "id": "2026-12-07-r01",
-      "date": "2026-12-07",
-      "headline": "RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinementの論文発表",
-      "certainty": "reported",
-      "url": "https://arxiv.org/abs/2612.06917v1"
-    },
-    {
-      "id": "2026-12-06-r02",
-      "date": "2026-12-06",
-      "headline": "LTSEがAIシステム構築・活用企業向けの独自上場基準新設をSECに申請",
-      "certainty": "confirmed",
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change"
     }
   ],
-  "record_count": 431
+  "record_count": 434
 }

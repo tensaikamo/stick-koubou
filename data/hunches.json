@@ -3665,7 +3665,7 @@
       "decider": "期日までにAnthropic公式ニュースルーム（https://www.anthropic.com/news）において、タイトルまたは要約に医療・健康・ヘルスケア（Medical, Healthcare, Health）特化のセーフガードポリシー新設・改定に関する独立した発表記事が公開されなければ的中。公開された場合は外れ。"
     },
     "deadline": "2027-01-02",
-    "confidence": 0.92,
+    "confidence": 0.947,
     "base_rate": 0.89,
     "base_rate_class": "大手AI企業が特定領域の専任責任者の求人を開始した直後21日以内に、その領域に特化した単独ポリシーを発表しない頻度",
     "confidence_why": "求人開始時点で実務責任者が未着任であり、臨床的ガイドラインの策定・検証には数ヶ月のリードタイムを要するため、基準率（0.89）からさらに起きない方向へ上方調整した。",
@@ -3680,7 +3680,16 @@
         "dir": "confirm"
       }
     ],
-    "signals": [],
+    "signals": [
+      {
+        "date": "2026-12-12",
+        "sign": "Policy Design Lead, Healthの求人がGreenhouse上で募集中のまま維持される",
+        "dir": "confirm",
+        "why": "Anthropicの求人情報においてPolicy Design Lead, Healthの募集が確認されたため。",
+        "conf_before": 0.92,
+        "conf_after": 0.947
+      }
+    ],
     "status": "pending",
     "resolved_at": null,
     "result": null,
@@ -3688,6 +3697,7 @@
     "rejected": [],
     "model": "gemini-3.8-flash",
     "schema_version": "1",
-    "generator_ver": "v1"
+    "generator_ver": "v1",
+    "initial_confidence": 0.92
   }
 ]

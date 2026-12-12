@@ -1,162 +1,165 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "OpenRouterの価格倍増に対抗し、今日APIの無駄なトークン消費をどこまで削るか？",
-    "Anthropicの求人拡大局面で、自分のアプリのどの自動化処理を検証対象に固定するか？",
-    "限られた朝晩の時間で、すでに動かしているAPI連携のコード量をどう維持するか？"
+    "自作ツールの入出力仕様を今夜MCP準拠へ統一するか？",
+    "OpenAIとClaudeのどちらでも動くJSON形式に直すか？",
+    "規格統一で浮いた時間をどの有料機能の実装に充てるか？"
   ],
   "moves": [
     {
-      "t": "OpenRouterの利用履歴を開き過去7日間のコスト効率が最悪だったAPI呼び出しログを一件消去する",
-      "why": "DeepSeek Pro系の価格倍増に対応し、即座にトークン無駄打ちの元凶を断つためであると見る。",
+      "t": "Webアプリの入出力をMCP準拠に書き直す",
+      "why": "OpenAIがmcpfsを出し規格統一が決着したため、自前仕様を捨てて工数をゼロにするのが最善手である。",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
       "success_p": 0.85,
-      "success_p_min": 0.8,
+      "success_p_min": 0.75,
       "success_p_max": 0.9,
-      "success_why": "iPhoneのSafariからブラウザ操作のみで直接ログ削除まで完結できるため。",
+      "success_why": "GitHubのWebエディタ上でJSONスキーマを数行書き換えるだけで完結するため。",
       "value_score": 4,
-      "learning_value": 3,
-      "time_minutes": 10,
-      "payback_days": 0,
-      "outcome": "無駄なトークンを消費するAPIエンドポイントの履歴が削除されていること",
-      "category": "review",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.2,
-      "impact_why": "日々のコスト最適化の基盤となる最初の実務ステップであるため。",
-      "evidence_ids": [
-        "2026-12-08-r07"
-      ],
-      "assumptions": [
-        "OpenRouterのマイページにiPhoneからアクセス可能であること"
-      ],
-      "disconfirm": "削除すべき高コストなログがそもそも存在しない場合",
-      "continue_if": "コスト効率の低いプロンプト構造が特定できた場合",
-      "stop": "API料金の仕組みが根本から刷新された場合"
-    },
-    {
-      "t": "Anthropicのインフラ系求人ページを読みインフラ運用の自動化要件を1行でメモする",
-      "why": "ロンドンでのシニア人材急募の裏にあるマルチエージェント化の実装意図を掴むためであると見る。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.75,
-      "success_p_min": 0.7,
-      "success_p_max": 0.8,
-      "success_why": "Greenhouse上の公式求人情報が直接公開されているため。",
-      "value_score": 3,
       "learning_value": 4,
       "time_minutes": 15,
       "payback_days": 0,
-      "outcome": "インフラ運用の自動化に関する必須要件がメモ化されていること",
-      "category": "research",
+      "outcome": "ClaudeとChatGPT双方で再利用可能なMCP準拠スキーマ定義ファイル",
+      "category": "build",
       "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.15,
-      "impact_why": "大手企業が次にどのレイヤーをAIに置き換えるかの予測精度が上がるため。",
+      "impact_min": 0.15,
+      "impact_max": 0.25,
+      "impact_why": "規格争いによる将来的なコード書き直しの手戻りを完全に封じるため。",
       "evidence_ids": [
-        "2026-12-08-r07"
+        "2026-12-12-r02",
+        "2026-12-12-r03"
       ],
       "assumptions": [
-        "Greenhouseの求人詳細文が閲覧可能であること"
+        "GitHubのWeb編集画面がSafariで正常に動作すること"
       ],
-      "disconfirm": "求人内容が通常のバックオフィス業務のみで技術的示唆がない場合",
-      "continue_if": "具体的なマルチエージェント運用の要件が読み取れた場合",
-      "stop": "求人が全て非公開化された場合"
+      "disconfirm": "主要LLMがMCPプロトコルのサポートを即座に破棄した場合",
+      "continue_if": "更新したJSON定義が構文エラーなく保存できた場合",
+      "stop": "独自規格への固執が必要な特殊要件がアプリ内に見つかった場合"
     },
     {
-      "t": "Claude Appsのインテグレーション求人情報から外部連携の必須条件を洗い出す",
-      "why": "今後のエコシステム拡張における個人の隙を見つけるためであると見る。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.7,
-      "success_p_min": 0.65,
-      "success_p_max": 0.75,
-      "success_why": "Product Marketing Managerの求人要件にパートナーシップの条件が明記されているため。",
-      "value_score": 3,
-      "learning_value": 4,
-      "time_minutes": 20,
-      "payback_days": 0,
-      "outcome": "外部連携パートナーに求められる要件リストが完成していること",
-      "category": "research",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.2,
-      "impact_why": "プラットフォーム側の公式連携の隙間を突く足がかりになるため。",
-      "evidence_ids": [
-        "2026-12-07-r04"
-      ],
-      "assumptions": [
-        "求人の応募要件欄にパートナー連携の記述があること"
-      ],
-      "disconfirm": "大手企業との独占契約しか視野に入っていない場合",
-      "continue_if": "個人開発者が参入可能なAPI連携の余地がある場合",
-      "stop": "パートナープログラム自体が凍結された場合"
-    },
-    {
-      "t": "有料のAPIトークン最適化ツールまたはプランを小額決済で試験導入する",
-      "why": "価格倍増環境下でスループットを維持するための有料インフラを確保するためであると見る。",
-      "cost_min": 1500,
-      "cost_max": 3000,
-      "loss_max": 3000,
-      "success_p": 0.65,
-      "success_p_min": 0.6,
-      "success_p_max": 0.7,
-      "success_why": "月額の低価格プランが存在しiPhoneから即時決済可能なため。",
-      "value_score": 4,
-      "learning_value": 4,
-      "time_minutes": 20,
-      "payback_days": 14,
-      "outcome": "最適化ツールの有料プランが有効化されダッシュボードにアクセスできること",
-      "category": "buy",
-      "terminal": false,
-      "impact_min": 0.2,
-      "impact_max": 0.3,
-      "impact_why": "コスト制約下での処理能力が直接底上げされるため。",
-      "evidence_ids": [
-        "2026-12-08-r07"
-      ],
-      "assumptions": [
-        "クレジットカード決済が即座に反映されること"
-      ],
-      "disconfirm": "価格倍増を吸収できるほどのコスト削減効果が得られない場合",
-      "continue_if": "トークン単価の上昇分を十分に上回る効率化が確認できた場合",
-      "stop": "サービス側が突如として有料プランを廃止した場合"
-    },
-    {
-      "t": "製造業向けStrategic Account Executive求人ページを開きターゲット層の動向を記録する",
-      "why": "既存プレイヤーの営業戦略の方向性を特定するためであると見る。",
+      "t": "mcpfsの仕様差分を自作コードに反映する",
+      "why": "公式実装のツール呼び出しインターフェースに合わせることで境界外エラーを防げるからだ。",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
       "success_p": 0.8,
-      "success_p_min": 0.75,
+      "success_p_min": 0.7,
       "success_p_max": 0.85,
-      "success_why": "公式の求人ページが一般公開されているため。",
-      "value_score": 2,
-      "learning_value": 3,
-      "time_minutes": 10,
+      "success_why": "公開リポジトリのスキーマ定義をSafariで開き差分を目視突合できるため。",
+      "value_score": 3,
+      "learning_value": 4,
+      "time_minutes": 20,
       "payback_days": 0,
-      "outcome": "ターゲット顧客層の業種と狙いが1行で記録されていること",
-      "category": "research",
+      "outcome": "mcpfs互換に調整された自作アプリのツール定義コード",
+      "category": "review",
       "terminal": false,
-      "impact_min": 0.05,
-      "impact_max": 0.1,
-      "impact_why": "大手がどの産業のパイを奪い合っているかの全体像が把握できるため。",
+      "impact_min": 0.1,
+      "impact_max": 0.2,
+      "impact_why": "OpenAI新SDK環境下でのツール呼び出し成功率を担保できるため。",
       "evidence_ids": [
-        "2026-12-04-r08"
+        "2026-10-12-r02",
+        "2026-12-12-r02"
       ],
       "assumptions": [
-        "求人ページのターゲット記述が明確であること"
+        "mcpfsの公開リポジトリ仕様がSafariから閲覧可能であること"
       ],
-      "disconfirm": "求人内容が抽象的で具体的なターゲットが読み取れない場合",
-      "continue_if": "特定の垂直統合型市場への傾注が確認できた場合",
-      "stop": "求人が募集終了した場合"
+      "disconfirm": "mcpfsが標準MCPスキーマから逸脱した独自拡張を強制している場合",
+      "continue_if": "引数仕様の差分が特定でき修正箇所が3箇所以内に収まる場合",
+      "stop": "リポジトリのアクセス制限等で仕様確認ができない場合"
+    },
+    {
+      "t": "Claude新APIでMCP連携の疎通を試す",
+      "why": "SDK更新に合わせて最小クレジットでツール呼び出しレスポンスの挙動を確認するためだ。",
+      "cost_min": 500,
+      "cost_max": 1000,
+      "loss_max": 1000,
+      "success_p": 0.75,
+      "success_p_min": 0.65,
+      "success_p_max": 0.85,
+      "success_why": "Web画面のコンソールから少額プリペイド枠で即座にテストAPIを叩けるため。",
+      "value_score": 4,
+      "learning_value": 4,
+      "time_minutes": 20,
+      "payback_days": 7,
+      "outcome": "自作MCPスキーマに対するClaude APIの正常応答ログ",
+      "category": "build",
+      "terminal": false,
+      "impact_min": 0.1,
+      "impact_max": 0.25,
+      "impact_why": "実環境での呼び出し挙動を検証し本番不具合を未然に防ぐため。",
+      "evidence_ids": [
+        "2026-12-12-r03",
+        "2026-12-08-r02"
+      ],
+      "assumptions": [
+        "少額決済可能なカード枠が手元にあること"
+      ],
+      "disconfirm": "API側でツール呼び出しエラーが連続発生し原因特定不能な場合",
+      "continue_if": "テストリクエストがHTTPステータス200を返し想定スキーマで応答した場合",
+      "stop": "API課金残高の消費が1000円を超えても疎通が取れない場合"
+    },
+    {
+      "t": "独自ドメインを充ててエンドポイントを固定する",
+      "why": "Claude Apps連携等の外部審査を見据え、変わりやすいデフォルトURLから脱却するためだ。",
+      "cost_min": 1200,
+      "cost_max": 2000,
+      "loss_max": 2000,
+      "success_p": 0.9,
+      "success_p_min": 0.85,
+      "success_p_max": 0.95,
+      "success_why": "主要レジストラ管理画面からiPhoneで即座に購入およびDNS設定が可能なため。",
+      "value_score": 3,
+      "learning_value": 3,
+      "time_minutes": 15,
+      "payback_days": 30,
+      "outcome": "自作Webアプリに紐づいた永続的なカスタムドメイン",
+      "category": "buy",
+      "terminal": false,
+      "impact_min": 0.1,
+      "impact_max": 0.2,
+      "impact_why": "外部パートナー連携の技術要件を満たし信用度を底上げするため。",
+      "evidence_ids": [
+        "2026-12-07-r04"
+      ],
+      "assumptions": [
+        "DNS反映が短時間で完了するホスティング構成であること"
+      ],
+      "disconfirm": "ドメイン接続後もSSL証明書の発行エラーが解消しない場合",
+      "continue_if": "設定後30分以内に独自ドメイン経由でアプリ画面が表示された場合",
+      "stop": "レジストラ側で本人確認トラブル等が発生し即時発行できない場合"
+    },
+    {
+      "t": "MCP連携機能にStripe決済ボタンを埋め込む",
+      "why": "規格統一により汎用化したツール機能を即座にマネタイズ検証にかけるためだ。",
+      "cost_min": 3000,
+      "cost_max": 5000,
+      "loss_max": 5000,
+      "success_p": 0.6,
+      "success_p_min": 0.45,
+      "success_p_max": 0.7,
+      "success_why": "Stripe Payment LinksのHTML埋め込みはコード改修量が極小で済むため。",
+      "value_score": 5,
+      "learning_value": 4,
+      "time_minutes": 25,
+      "payback_days": 14,
+      "outcome": "有料会員のみMCP連携エンドポイントを叩ける課金ゲートリンク",
+      "category": "sell",
+      "terminal": false,
+      "impact_min": 0.15,
+      "impact_max": 0.3,
+      "impact_why": "製品から直接現金を回収する導線が完成するため。",
+      "evidence_ids": [
+        "2026-12-08-r07"
+      ],
+      "assumptions": [
+        "Stripeアカウントが開設済みでリンク発行が可能であること"
+      ],
+      "disconfirm": "決済完了後のリダイレクト処理がモバイルSafari上で正常動作しない場合",
+      "continue_if": "テスト決済リンクが正常に生成され動作テストを通過した場合",
+      "stop": "アカウント審査等で即日リンク公開がブロックされた場合"
     }
   ],
-  "kan": "Anthropicは今後14日以内に、公式ニュースルームにおいてマルチエージェント環境向けの自律型タスク管理に関する新しい開発者向け機能を発表すると見る。年間数件しか起きない大規模な基盤アップデートの頻度と、ロンドン拠点でのシニア人材急募という基準率から調整した。"
+  "kan": "Anthropicは今後21日以内に、公式ニュースルームにおいて医療またはヘルスケア分野に特化した新しいセーフガード指針やポリシーを単独発表しない。"
 }

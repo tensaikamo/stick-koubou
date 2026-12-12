@@ -1,54 +1,68 @@
 {
-  "date": "2026-12-11",
-  "updated_at": "2026-12-11 20:10",
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12 20:28",
   "build_id": "truthful-ui-v1",
-  "omote": "OpenRouterにおいてDeepSeek Pro系モデルの価格が100%以上の値上げとなり、同時にAnthropicがロンドンでマルチエージェントシステムのシニア求人を出した。",
-  "ura": "API価格の倍増は、資本力のない個人や自動化スクレイパーを経済的に締め出すためのインフラ側のフィルタリングであると見る。Anthropicのロンドン求人は、人間を介さずAI群だけでインフラ運用を回すマルチエージェントの実装フェーズに入った証左だ。",
-  "ura_taikou": "APIの値上げは単純なインフラ維持コストの転嫁にすぎず、特定のユーザー層を排除する意図的なフィルタリングではないという仮説は、値上げが一部のモデルに集中している点と矛盾するため棄却した（ACH）。インフラ維持費の全体転嫁なら全モデルが一律で値上がりするはずだからだ。",
-  "dousuru": "DeepSeekのAPI価格倍増に伴い、自前のプロンプト検証環境におけるトークン消費量を直ちに半分に圧縮せよ。iPhoneのブラウザからOpenRouterの利用履歴を開き、過去7日間のコスト効率が最悪だったAPI呼び出しのログを一件消去しろ。新しいモデルへの乗り換えを考えず、今使っている単一のAPIエンドポイントの最適化だけに集中せよ。",
-  "kan": "Anthropicは今後14日以内に、公式ニュースルームにおいてマルチエージェント環境向けの自律型タスク管理に関する新しい開発者向け機能を発表すると見る。年間数件しか起きない大規模な基盤アップデートの頻度と、ロンドン拠点でのシニア人材急募という基準率から調整した。",
-  "kan_konkyo": "ロンドンの特定拠点におけるStaff+規模のマルチエージェント求人が継続的に出されているという一次データから判断した。",
-  "kan_hantai": "Anthropicが求人を出したのは既存システムの保守要員補充であり、新機能の発表には至らないという可能性が最も強い。",
-  "kan_conf": 0.08,
-  "ippan": "AIサービスの価格が予告なく倍増することが増えているため、月額定額プランに入っているからと油断して大量のデータを自動処理させないように注意しろ。使っていないAPIキーやサブスクリプションがバックグラウンドで課金されていないか、今日の段階で必ず契約状況を確認しておけ。",
-  "votes": [
-    0.08,
-    0.08,
-    0.08
+  "omote": "OpenAIがAnthropic主導の接続規格である<t data-d='外部ツールやデータをAIモデルに安全接続するためのオープン標準プロトコル'>MCP</t>に準拠した公式ツール『mcpfs』を公開し、Anthropicは自社の物理生命科学ラボ向けに<t data-d='環境・安全・衛生管理。実験室のバイオハザードや化学物質安全を統括する実務責任者'>EHS</t>責任者の採用を開始した。水面下で両社が暗号の数学的脆弱性を共同で政府報告する一方、OpenAIの広告売上30億ドル予測は特定日の数値を年換算した誇張試算に過ぎないとの指摘も浮上した。",
+  "ura": "基盤インターフェースの規格争いはAnthropic規格（MCP）への統一で事実上決着した。OpenAIは自前プロトコルによる囲い込みを諦めて公式に『openai/mcpfs』を切り、Anthropicの規格に乗る側へ回った。モデル知能単体での差別化が限界に達し、OpenAIが広告や薄利APIの数字作りに追われる間に、Anthropicは自前BSL-1/2ウェットラボによる生物物理実験という『ソフトウェアで模倣できない実世界検証基盤』へ堀を移している。",
+  "ura_taikou": "OpenAIのmcpfs公開は単なる開発者向けオープンソース実験に過ぎず、独自プロトコル開発を諦めたわけではないという仮説。しかし競合規格を公式リポジトリ名に冠して追従した事実は開発現場でのMCPデファクト化を追認した証拠であり退けた。",
+  "dousuru": "iPhoneのSafariからGitHubの『openai/mcpfs』リポジトリを開き、OpenAIが外部データ参照にどのMCPツール定義スキーマを採用したか確認しろ。開発中のWebアプリやプロンプト基盤で独自API連携を作るのを今夜打ち切り、ClaudeとChatGPT双方でそのまま再利用できるMCP準拠のJSON入出力フォーマットへコードを一本化しろ。費用ゼロ、Safari上のファイル編集15分で規格争いによる将来の手戻りを封じ込める。",
+  "kan": "Anthropicは今後21日以内に、公式ニュースルームにおいて医療またはヘルスケア分野に特化した新しいセーフガード指針やポリシーを単独発表しない。",
+  "kan_konkyo": "求人開始時点で実務責任者が未着任であり、臨床的ガイドラインの策定・検証には数ヶ月のリードタイムを要するため、基準率（0.89）からさらに起きない方向へ上方調整した。",
+  "kan_hantai": "すでに外部アドバイザーや既存セーフガードチームによって医療ガイドラインのドラフトが完成しており、リード採用とほぼ同時にポリシー発表を先行させる場合。",
+  "kan_conf": 0.947,
+  "ippan": "AI業界では『売上急拡大』といった数字が宣伝用に誇張される例が珍しくありません。甘い収益予測に釣られて高額なAI副業サロンや未検証のAI関連株に手を出すのは避け、自分が日常作業で実際に役立てられている無料ツールだけを使い倒す姿勢を貫いてください。",
+  "votes": [],
+  "mijoriku": [
+    {
+      "title": "OpenAI mcpfs リポジトリ公開",
+      "desc": "OpenAIがAnthropic主導のMCPに準拠したファイルシステム連携ツールを密かに公開した動き。",
+      "why": "規格争いがMCP一択へ収束したことを示しており、個人開発者が独自連携ツールを作る無駄を即座に防げるため。"
+    },
+    {
+      "title": "米証券取引所LTSEのAI企業向け自主上場基準",
+      "desc": "米ロングターム証券取引所がAI開発・依存企業向けの特設上場セグメントをSECへ申請した動き。",
+      "why": "AI企業のガバナンスと説明責任の規格化が金融市場側から先取りされており、国内では誰も触れていないため。"
+    }
   ],
-  "mijoriku": [],
   "diffs": [
-    "[差分] 価格が動いた: Tencent: Hy4 値下げ 50%",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek Pro Latest 値上げ 100%",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek Flash Latest 値上げ 30%",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek V4 Pro 0813 値上げ 101%",
-    "[差分] 価格が動いた: MoonshotAI: Kimi Latest 値上げ 32%",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek V4 Pro 0423 値下げ 7%"
+    "[差分] 退役予定日が設定された: inclusionAI: LingSante 3.1 Air VL → 2027-01-10",
+    "[差分] 価格が動いた: Thinking Machines: Inkling 2 Small 値上げ 100%",
+    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1017 値上げ 233%",
+    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 値下げ 58%",
+    "[差分] 価格が動いた: Qwen: Qwen3.8 Flash 値上げ 33%",
+    "[差分] 価格が動いた: Z.ai: GLM 5.3 Flash 値下げ 30%"
   ],
   "evidence": [
     {
-      "claim": "DeepSeekの価格が100%以上値上がりし、小規模ユーザーのAPIコスト負担が急増している",
+      "claim": "OpenAIがAnthropic提唱のMCP規格に準拠した公式ツールmcpfsの提供を開始した",
       "confidence": 0.85,
-      "disconfirm": "価格が一時的なシステムバグや誤表記であり、数日以内に元の水準へ戻ること",
+      "disconfirm": "OpenAIが本リポジトリを実験用として放置し、数ヶ月以内にChatGPT専用の非公開・独自上位規格を打ち出してMCPサポートを打ち切ること",
       "sources": [
         {
-          "title": "[差分] 価格が動いた: DeepSeek: DeepSeek Pro Latest 値上げ 100%",
-          "url": "https://openrouter.ai/models"
-        },
-        {
-          "title": "[差分] 価格が動いた: DeepSeek: DeepSeek V4 Pro 0813 値上げ 101%",
-          "url": "https://openrouter.ai/models"
+          "title": "OpenAI mcpfs: MCP Filesystem Tools",
+          "url": "https://github.com/openai/mcpfs"
         }
       ]
     },
     {
-      "claim": "Anthropicがロンドンでマルチエージェントシステムのシニアエンジニアを採用し、自律運用基盤を作っている",
-      "confidence": 0.75,
-      "disconfirm": "単なる小規模な研究用チームの試験募集であり、商用インフラへの統合予定がないこと",
+      "claim": "Anthropicが自前の生命科学実験ラボ向けにBSL対応EHS責任者の採用を進めている",
+      "confidence": 0.8,
+      "disconfirm": "募集されたEHS責任者が単なる机上のシミュレーション安全評価チームに配属され、物理的なウェットラボの設備投資が行われないこと",
       "sources": [
         {
-          "title": "[新規求人] anthropic: Staff+ Software Engineer, Multi-Agent Systems (London, UK)",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508560008"
+          "title": "[新規求人] anthropic: EHS Lead: LifeScience R&D Labs (San Francisco, CA)",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508906008"
+        }
+      ]
+    },
+    {
+      "claim": "OpenAIの広告売上30億ドル予測は単日数値からの年換算推計であるとの指摘がなされた",
+      "confidence": 0.75,
+      "disconfirm": "OpenAIが四半期決算等の監査済み財務諸表で持続的な年間30億ドルの広告売上実績を公式開示すること",
+      "sources": [
+        {
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
         }
       ]
     }
