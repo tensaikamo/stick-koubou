@@ -3649,5 +3649,45 @@
     "model": "gemini-3.5-flash-lite",
     "schema_version": "1",
     "generator_ver": "v1"
+  },
+  {
+    "id": "2026-12-12-h01",
+    "created_at": "2026-12-12T20:24:12.832362+09:00",
+    "based_on": [
+      "2026-12-12-r01"
+    ],
+    "prose": "AnthropicはSafeguards組織において医療・ヘルスケア分野のポリシー設計を率いる医師の採用を開始した。しかし求人公開の段階で当該領域のポリシー枠組みが完成している例は稀であり、専門家の着任および審査プロセスの確立には少なくとも数か月を要する。今後21日の短期間において、Anthropicが公式ニュースルームで医療・ヘルスケアに特化した新規セーフガード指針を単独発表する可能性は極めて低く、現状の包括的安全基準が維持される見通しである。",
+    "claim": "Anthropicは今後21日以内に、公式ニュースルームにおいて医療またはヘルスケア分野に特化した新しいセーフガード指針やポリシーを単独発表しない。",
+    "subject": "Anthropic",
+    "resolution": {
+      "source": "https://www.anthropic.com/news",
+      "check_query": "health policy safeguards",
+      "decider": "期日までにAnthropic公式ニュースルーム（https://www.anthropic.com/news）において、タイトルまたは要約に医療・健康・ヘルスケア（Medical, Healthcare, Health）特化のセーフガードポリシー新設・改定に関する独立した発表記事が公開されなければ的中。公開された場合は外れ。"
+    },
+    "deadline": "2027-01-02",
+    "confidence": 0.92,
+    "base_rate": 0.89,
+    "base_rate_class": "大手AI企業が特定領域の専任責任者の求人を開始した直後21日以内に、その領域に特化した単独ポリシーを発表しない頻度",
+    "confidence_why": "求人開始時点で実務責任者が未着任であり、臨床的ガイドラインの策定・検証には数ヶ月のリードタイムを要するため、基準率（0.89）からさらに起きない方向へ上方調整した。",
+    "counter": "すでに外部アドバイザーや既存セーフガードチームによって医療ガイドラインのドラフトが完成しており、リード採用とほぼ同時にポリシー発表を先行させる場合。",
+    "indicators": [
+      {
+        "sign": "Anthropic公式ニュースルームにヘルスケアAIの安全基準に関するプレスリリースが掲載される",
+        "dir": "kill"
+      },
+      {
+        "sign": "Policy Design Lead, Healthの求人がGreenhouse上で募集中のまま維持される",
+        "dir": "confirm"
+      }
+    ],
+    "signals": [],
+    "status": "pending",
+    "resolved_at": null,
+    "result": null,
+    "evidence": null,
+    "rejected": [],
+    "model": "gemini-3.8-flash",
+    "schema_version": "1",
+    "generator_ver": "v1"
   }
 ]

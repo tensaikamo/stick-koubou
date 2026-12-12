@@ -11475,5 +11475,86 @@
       "2026-12-03-r04",
       "2026-12-03-r03"
     ]
+  },
+  {
+    "id": "2026-12-12-r01",
+    "created_at": "2026-12-12T20:24:12.832362+09:00",
+    "headline": "Anthropicがヘルスケア領域のポリシー設計を統括する専任医師の求人を開始",
+    "what_happened": "Anthropicは「Policy Design Lead, Health」の募集を開始した。同ポジションはSafeguards組織に所属し、患者安全の専門知識を持つ医師がClaudeの身体的健康に関する利用ポリシーやエンフォースメントガイドラインを策定することを目的としている。臨床現場での直接的な診療や個別ユーザーへの助言は行わず、モデル挙動の医学的根拠の検証等を担う。",
+    "background": "ClaudeをはじめとするLLMは一般健康相談に頻繁に利用されているが、誤情報や診断類似行為のリスクが極めて高い。AI各社はこれまで包括的な利用規約で対応してきたが、医療固有の安全性担保のために専門医師の社内配置が進みつつある。",
+    "changed": "Anthropicがヘルスケア分野のセーフガード策定に医師資格保有者の専任リードを配置する採用プロセスを開始した。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506847008",
+      "title": "[新規求人] anthropic: Policy Design Lead, Health (New York City, NY; San Francisco, CA; Washington, DC)",
+      "hn_score": 0,
+      "name": "求人:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": [
+      "2026-12-08-r07",
+      "2026-12-08-r02",
+      "2026-12-07-r04",
+      "2026-12-04-r08",
+      "2026-12-04-r07",
+      "2026-12-04-r05"
+    ]
+  },
+  {
+    "id": "2026-12-12-r02",
+    "created_at": "2026-12-12T20:24:12.832362+09:00",
+    "headline": "OpenAIがPython SDKバージョン3.68.0を公開",
+    "what_happened": "OpenAIは公式Python SDKのバージョン3.68.0をPyPIに公開した。本バージョンはHTTPXを利用した非同期および同期クライアント機能、REST APIの型定義を含んでいる。ライブラリはOpenAPI仕様から自動生成されている。",
+    "background": "OpenAIはAPIクライアントライブラリを頻繁にアップデートしており、新機能や型定義の改善を継続的に提供している。",
+    "changed": "開発者が利用するOpenAI公式Pythonライブラリの最新バージョンが3.68.0へ更新された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/openai/3.68.0/",
+      "title": "openai Python SDK v3.68.0 リリース",
+      "hn_score": 0,
+      "name": "PyPI:openai",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": [
+      "2026-12-08-r01",
+      "2026-12-06-r01",
+      "2026-12-04-r04",
+      "2026-12-03-r01",
+      "2026-12-01-r01",
+      "2026-11-28-r01"
+    ]
+  },
+  {
+    "id": "2026-12-12-r03",
+    "created_at": "2026-12-12T20:24:12.832362+09:00",
+    "headline": "AnthropicがPython SDKバージョン2.20.0を公開",
+    "what_happened": "AnthropicはClaude API向け公式Python SDKのバージョン2.20.0をPyPIに公開した。PythonアプリケーションからClaude APIへアクセスするためのクライアントライブラリと型定義を提供する。",
+    "background": "AnthropicはClaudeモデルの機能追加やAPI仕様更新に伴い、公式クライアントライブラリを継続的に更新している。",
+    "changed": "Claude APIの公式Python SDKが2.20.0へ更新された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/anthropic/2.20.0/",
+      "title": "anthropic Python SDK v2.20.0 リリース",
+      "hn_score": 0,
+      "name": "PyPI:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": [
+      "2026-12-08-r07",
+      "2026-12-08-r02",
+      "2026-12-07-r04",
+      "2026-12-04-r08",
+      "2026-12-04-r07",
+      "2026-12-04-r05"
+    ]
   }
 ]
