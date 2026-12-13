@@ -3432,14 +3432,18 @@
       }
     ],
     "signals": [],
-    "status": "pending",
-    "resolved_at": null,
-    "result": null,
-    "evidence": null,
+    "status": "resolved",
+    "resolved_at": "2026-12-13T18:15:42.869979+09:00",
+    "result": "hit",
+    "evidence": {
+      "summary": "期日である2026年12月13日時点のAnthropic公式ニュースルームにおいて、韓国でのオフィス開設や事業拡大を主題とする記事は掲載されていないことが確認できたため。",
+      "url": "https://www.anthropic.com/news"
+    },
     "rejected": [],
     "model": "gemini-3.8-flash",
     "schema_version": "1",
-    "generator_ver": "v1"
+    "generator_ver": "v1",
+    "needs_review": false
   },
   {
     "id": "2026-11-24-h01",
