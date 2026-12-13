@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-12 20:25",
+  "updated_at": "2026-12-13 18:15",
   "score": {
-    "hit": 26,
+    "hit": 27,
     "miss": 28,
-    "total": 54,
-    "rate": 0.48148148148148145,
-    "pending": 5,
-    "brier": 0.2955697222222223,
-    "brier_n": 54,
-    "brier_initial": 0.30771666666666675,
+    "total": 55,
+    "rate": 0.4909090909090909,
+    "pending": 4,
+    "brier": 0.2907848181818183,
+    "brier_n": 55,
+    "brier_initial": 0.30271090909090914,
     "baseline": {
       "always50": 0.25,
       "always50_note": "常に50%と答えた場合の値。問題セットに依らず一定なので直接比較できる"
     }
   },
   "next_due": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "days": 1
   },
   "decided": [
@@ -45,6 +45,20 @@
       "alert": false,
       "counter": "突発的な外部企業との提携発表やエコシステム拡大のプレッシャーにより、予想外のタイミングでプレスリリースが投下される可能性。",
       "evidence": "2026年11月24日から12月8日までの公式ニュースルームにおいて、パートナーシッププログラムや統合プラットフォームの一般提供開始を告げるプレスリリースは掲載されていません。",
+      "signals": []
+    },
+    {
+      "id": "2026-11-22-h01",
+      "claim": "Anthropicは今後21日以内に、公式ニュースルームにおいて韓国（KoreaまたはSeoul）での新オフィス開設または事業拡大に関する公式発表を行わない",
+      "subject": "Anthropic",
+      "deadline": "2026-12-13",
+      "confidence": 0.82,
+      "initial_confidence": null,
+      "result": "hit",
+      "status": "resolved",
+      "alert": false,
+      "counter": "既に韓国の大手通信キャリアやクラウド事業者との資本・業務提携が水面下で合意に達しており、求人公開に合わせて一気に公式発表を打つ可能性がある。",
+      "evidence": "期日である2026年12月13日時点のAnthropic公式ニュースルームにおいて、韓国でのオフィス開設や事業拡大を主題とする記事は掲載されていないことが確認できたため。",
       "signals": []
     },
     {
@@ -196,37 +210,9 @@
           "why": "Anthropicの採用情報に「Partner Enablement Lead, Beneficial Deployments」の募集が掲載されたことが確認されたため。"
         }
       ]
-    },
-    {
-      "id": "2026-10-22-h01",
-      "claim": "Anthropicは今後21日以内に、公式ニュースルームにおいて『Claude Fable 5.1』または『Claude Opus 5.5』と明記した新モデルの一般提供またはAPI公開を発表しない。",
-      "subject": "Anthropic",
-      "deadline": "2026-11-12",
-      "confidence": 0.77,
-      "initial_confidence": null,
-      "result": "miss",
-      "status": "resolved",
-      "alert": false,
-      "counter": "競合の次世代モデル発表に対抗するため、すでに評価を終えているClaude Fable 5.1またはOpus 5.5が21日以内に前倒しでプレビュー公開されること。",
-      "evidence": "2026年9月22日に「Introducing Claude Opus 5.5」の公式発表が掲載されており、予測の「発表しない」という条件に反するため。",
-      "signals": []
     }
   ],
   "pending": [
-    {
-      "id": "2026-11-22-h01",
-      "claim": "Anthropicは今後21日以内に、公式ニュースルームにおいて韓国（KoreaまたはSeoul）での新オフィス開設または事業拡大に関する公式発表を行わない",
-      "subject": "Anthropic",
-      "deadline": "2026-12-13",
-      "confidence": 0.82,
-      "initial_confidence": null,
-      "result": null,
-      "status": "pending",
-      "alert": false,
-      "counter": "既に韓国の大手通信キャリアやクラウド事業者との資本・業務提携が水面下で合意に達しており、求人公開に合わせて一気に公式発表を打つ可能性がある。",
-      "evidence": "",
-      "signals": []
-    },
     {
       "id": "2026-11-30-h01",
       "claim": "xAIは今後14日以内に、公式ニュースルームまたは公式ブログにおいて「X Chat」の一般提供開始やE2EE機能の実装完了を発表しない。",
@@ -394,6 +380,20 @@
   ],
   "records": [
     {
+      "id": "2026-12-13-r02",
+      "date": "2026-12-13",
+      "headline": "UCバークレー等の研究陣がAIモデル自己開発評価ベンチマークMini-Frontier-Labを発表",
+      "certainty": "confirmed",
+      "url": "https://arxiv.org/abs/2612.17333v1"
+    },
+    {
+      "id": "2026-12-13-r01",
+      "date": "2026-12-13",
+      "headline": "vLLMがv0.35.0を公開、次世代GPU対応とKimi K3.1 Pro推論を最適化",
+      "certainty": "confirmed",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+    },
+    {
       "id": "2026-12-12-r03",
       "date": "2026-12-12",
       "headline": "AnthropicがPython SDKバージョン2.20.0を公開",
@@ -462,21 +462,7 @@
       "headline": "openai Python SDK v3.66.0 リリース",
       "certainty": "confirmed",
       "url": "https://pypi.org/project/openai/3.66.0/"
-    },
-    {
-      "id": "2026-12-07-r04",
-      "date": "2026-12-07",
-      "headline": "[新規求人] anthropic: Product Marketing Manager, Integrations and Partners for Claude Appsの募集",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008"
-    },
-    {
-      "id": "2026-12-07-r03",
-      "date": "2026-12-07",
-      "headline": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarksの論文発表",
-      "certainty": "reported",
-      "url": "https://arxiv.org/abs/2612.06911v1"
     }
   ],
-  "record_count": 434
+  "record_count": 436
 }
