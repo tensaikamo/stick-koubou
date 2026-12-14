@@ -1,162 +1,163 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "監査厳格化に備え、自作アプリの入力検証コードを今夜修正するか？",
-    "最新SDKへ更新し、外部APIの境界外アクセス耐性を今日試すか？",
-    "自作Webアプリの安全ログ出力を今日1本追加して差分を作るか？"
+    "Anthropicの日本直販から溢れる中小SaaSに対し何を最初に提示するか？",
+    "エージェントの境界外アクセスを防ぐ検証項目を今朝どの形式で公開するか？",
+    "iPhone上でClaude APIを叩き出す監査ツールの骨組みをどこに置くか？"
   ],
   "moves": [
     {
-      "t": "入力検証コードをChatGPTで修正する",
-      "why": "大手による監査規格囲い込みに対し、自前Webアプリの入力漏洩を防ぐ最小防衛を固めるため。",
+      "t": "LLM入力監視シートをGitHubへ公開",
+      "why": "Anthropicのセキュリティ専任採用に伴い、国内SaaSで先行検証テンプレートの需要が立ち上がるため。",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
-      "success_p": 0.85,
-      "success_p_min": 0.75,
-      "success_p_max": 0.95,
-      "success_why": "ChatGPT無料枠にコードを貼り付けて修正パッチを得る作業は環境依存なく成立するため。",
-      "value_score": 3,
+      "success_p": 0.45,
+      "success_p_min": 0.35,
+      "success_p_max": 0.55,
+      "success_why": "GitHub Web画面からのMarkdown作成はiPhoneで完結し、競合テンプレートが国内でまだ僅少であるため。",
+      "value_score": 4,
       "learning_value": 4,
       "time_minutes": 25,
       "payback_days": 0,
-      "outcome": "GitHub上のリポジトリにサニタイズ処理パッチがコミットされた状態",
-      "category": "build",
+      "outcome": "GitHub上に公開された国内SaaS向けLLM入力監視チェックリストのリポジトリ",
+      "category": "publish",
       "terminal": false,
-      "impact_min": 0.05,
-      "impact_max": 0.15,
-      "impact_why": "30分のコード防御で既知の入力バイパスを塞ぎアプリ停止リスクを減らせるため。",
+      "impact_min": 0.1,
+      "impact_max": 0.25,
+      "impact_why": "初期成果物としての公開実績が今後のツール展開の一次信用となるため。",
       "evidence_ids": [
         "2026-10-12-r02"
       ],
       "assumptions": [
-        "GitHubのWeb編集画面から直接コミットできる状態にあること"
+        "GitHubアカウントを保持しておりブラウザ上でリポジトリ作成が可能であること"
       ],
-      "disconfirm": "ChatGPTが構文エラーを含むコードしか返さずコミットできない場合",
-      "continue_if": "修正パッチが構文エラーなくコミット完了した場合",
-      "stop": "コード修正で既存の主要ロジックが破壊され復旧に30分以上要する場合"
+      "disconfirm": "公開後7日間でStarおよびCloneが全く発生せず国内SaaS層の検索流入皆無の場合",
+      "continue_if": "GitHub上でStarまたは閲覧反応が1件以上確認できた場合",
+      "stop": "公開後14日間でアクセス数がゼロかつ何の問い合わせも発生しない場合"
     },
     {
-      "t": "SDK依存関係をv2.20に更新する",
-      "why": "Anthropicが最新SDKを公開したため、手元のアプリ依存定義を即座に追従させるため。",
-      "cost_min": 0,
-      "cost_max": 500,
-      "loss_max": 500,
-      "success_p": 0.7,
-      "success_p_min": 0.6,
-      "success_p_max": 0.8,
-      "success_why": "requirements.txtやpackage.jsonのバージョン文字列書き換えはWeb編集で即完了するため。",
+      "t": "SDK2.20差分検証プロンプトを実行",
+      "why": "Anthropic Python SDK v2.20.0リリースに伴い、最新の境界制御仕様に沿った検証入力を確定させるため。",
+      "cost_min": 500,
+      "cost_max": 1500,
+      "loss_max": 1500,
+      "success_p": 0.4,
+      "success_p_min": 0.3,
+      "success_p_max": 0.5,
+      "success_why": "公式SDK更新直後は境界防御プロンプトの抜け穴に関する技術的検証データの価値が跳ね上がるため。",
       "value_score": 3,
-      "learning_value": 3,
-      "time_minutes": 15,
-      "payback_days": 7,
-      "outcome": "GitHub上でAnthropic SDKのバージョン指定がv2.20.0に更新されたコミット",
-      "category": "build",
-      "terminal": false,
-      "impact_min": 0.04,
-      "impact_max": 0.1,
-      "impact_why": "脆弱性パッチ適用済みの最新SDKに追従することで実行時エラーを防止できるため。",
-      "evidence_ids": [
-        "2026-12-12-r03"
-      ],
-      "assumptions": [
-        "アプリがAnthropic公式SDKを直接インポートしていること"
-      ],
-      "disconfirm": "SDK更新によりビルドパイプラインが非互換エラーで即時停止した場合",
-      "continue_if": "バージョン書き換え後も既存テストやデプロイが正常終了した場合",
-      "stop": "破壊的変更により呼び出しシグネチャの大規模書き換えが必要と判明した場合"
-    },
-    {
-      "t": "境界外アクセス遮断テストを書く",
-      "why": "エージェントの境界外アクセス問題が指摘されたため、自前API呼び出しの制限を単体テスト化するため。",
-      "cost_min": 0,
-      "cost_max": 3000,
-      "loss_max": 3000,
-      "success_p": 0.65,
-      "success_p_min": 0.5,
-      "success_p_max": 0.75,
-      "success_why": "ChatGPT Plus等の有料枠でテストスクリプトを生成させれば短時間でテスト記述が完了するため。",
-      "value_score": 4,
       "learning_value": 4,
-      "time_minutes": 30,
+      "time_minutes": 20,
       "payback_days": 14,
-      "outcome": "不正なパラメータ入力を遮断するテストケースのコードファイル1件",
-      "category": "build",
+      "outcome": "Claude APIのWebコンソール上で実行した境界テスト結果のログテキスト",
+      "category": "research",
       "terminal": false,
       "impact_min": 0.05,
-      "impact_max": 0.18,
-      "impact_why": "外部APIコール前のバリデーションを自動検証可能にし事故を防げるため。",
+      "impact_max": 0.2,
+      "impact_why": "最新バージョンに対応した具体ログが診断ツールの中核ロジックになるため。",
       "evidence_ids": [
+        "2026-12-12-r03",
         "2026-10-12-r02"
       ],
       "assumptions": [
-        "テストコードを追加するディレクトリ構成がリポジトリ内に存在すること"
+        "Claude APIコンソールへのiPhoneからのアクセスとクレジット残高があること"
       ],
-      "disconfirm": "テスト実行環境が存在せずコードを追加しても検証不能な場合",
-      "continue_if": "テストケースが期待通り不正入力を検出してパスした場合",
-      "stop": "テスト記述に過度なモックが必要で30分以内に完結しない場合"
+      "disconfirm": "SDK 2.20におけるAPI仕様変更が軽微で従来のセキュリティプロンプトと完全一致した場合",
+      "continue_if": "境界テストでAPI応答に明確な挙動差分または防御失敗パターンが観測された場合",
+      "stop": "クレジットを1500円分消費してもモデル応答に有為な境界挙動の差異が見出せない場合"
     },
     {
-      "t": "APIエラーログのマスク処理を書く",
-      "why": "バイオ・医療領域の監査基準厳格化を見据え、APIエラー時に機密情報がログ出力されるのを防ぐため。",
+      "t": "境界外アクセス監査チェック表をGist作成",
+      "why": "エージェントの境界外アクセス論文で示された脆弱性分類を実務で使える形に落とし込むため。",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
-      "success_p": 0.8,
-      "success_p_min": 0.7,
-      "success_p_max": 0.9,
-      "success_why": "例外ハンドラ内でスタックトレースや生リクエストを伏字化する処理は実装が容易なため。",
+      "success_p": 0.5,
+      "success_p_min": 0.4,
+      "success_p_max": 0.6,
+      "success_why": "ArXiv論文の学術的分類を現場向けチェックリスト化する一次要約は個人が即応できる隙であるため。",
       "value_score": 3,
       "learning_value": 3,
       "time_minutes": 20,
       "payback_days": 0,
-      "outcome": "例外発生時に個人情報やキー情報をマスクして記録するエラーハンドラコード",
-      "category": "build",
-      "terminal": false,
-      "impact_min": 0.03,
-      "impact_max": 0.12,
-      "impact_why": "ログ漏洩リスクをゼロにし将来的な外部監査基準への適合基盤を作るため。",
-      "evidence_ids": [
-        "2026-12-12-r01"
-      ],
-      "assumptions": [
-        "GitHubのWeb編集画面で対象のエラーハンドリング関数が特定できていること"
-      ],
-      "disconfirm": "既存フレームワークのログ機構が固定されており編集余地がない場合",
-      "continue_if": "エラー送出テストで機密文字列がマスクされていることを確認できた場合",
-      "stop": "フレームワーク仕様変更が必要で設定ファイル全体の再構築が必要と分かった場合"
-    },
-    {
-      "t": "APIレート制限防御を設定する",
-      "why": "監査コスト増とスパム攻撃の激化に備え、自作アプリのエンドポイントに流量制限を課すため。",
-      "cost_min": 500,
-      "cost_max": 3000,
-      "loss_max": 3000,
-      "success_p": 0.6,
-      "success_p_min": 0.45,
-      "success_p_max": 0.7,
-      "success_why": "Cloudflare等のダッシュボードからiPhone Safari経由でWAFルールを1件追加可能だから。",
-      "value_score": 4,
-      "learning_value": 3,
-      "time_minutes": 25,
-      "payback_days": 30,
-      "outcome": "同一IPからの連続呼び出しを制限するWAFレート制限ルール1件の有効化",
+      "outcome": "Gist上に保存されたLLMエージェント境界外アクセス監査チェックリストURL",
       "category": "build",
       "terminal": false,
       "impact_min": 0.05,
       "impact_max": 0.15,
-      "impact_why": "APIトークンの浪費攻撃をインフラ手前で遮断し予期せぬクラウド破産を防ぐため。",
+      "impact_why": "後続の監査ツールにおける仕様書代わりとして再利用できるため。",
       "evidence_ids": [
         "2026-10-12-r02"
       ],
       "assumptions": [
-        "DNSまたはCDNとしてCloudflare等が設定済みであること"
+        "論文に記載された境界外アクセスの攻撃ベクトル要約をChatGPTで抽出できること"
       ],
-      "disconfirm": "ルールの設定により正規ユーザーのSafariアクセスまで拒絶される場合",
-      "continue_if": "テストリクエストで意図した閾値超過時のみ429応答が返る場合",
-      "stop": "正規リクエストの誤遮断が解消できずサービス提供に支障をきたす場合"
+      "disconfirm": "既存のOWASP Top 10 for LLMと同一内容にとどまり差別化要素が抽出できない場合",
+      "continue_if": "Gistの閲覧数が伸びるか自分の診断フレームワーク構築に直結した場合",
+      "stop": "要約内容が既存の一般論から外に出せず独自項目が3つ以上作れなかった場合"
+    },
+    {
+      "t": "診断用LPの独自ドメイン取得と配備",
+      "why": "外資の直販が狙わない国内スモールB2B向けに、公式感のある監査入口を用意するため。",
+      "cost_min": 1500,
+      "cost_max": 3500,
+      "loss_max": 3500,
+      "success_p": 0.35,
+      "success_p_min": 0.25,
+      "success_p_max": 0.45,
+      "success_why": "GitHub Pagesと安価な独自ドメインの組み合わせはiPhoneのWeb画面だけで即日開設可能なため。",
+      "value_score": 4,
+      "learning_value": 3,
+      "time_minutes": 30,
+      "payback_days": 30,
+      "outcome": "セキュリティ簡易診断LPとして公開された独自ドメインのWebページ",
+      "category": "buy",
+      "terminal": false,
+      "impact_min": 0.1,
+      "impact_max": 0.25,
+      "impact_why": "法人層がURLを踏む際のドメイン信頼性を担保し離脱率を下げるため。",
+      "evidence_ids": [
+        "2026-12-07-r04"
+      ],
+      "assumptions": [
+        "DNS設定をiPhone Safari上のCloudflareやレジストラ画面から完了できること"
+      ],
+      "disconfirm": "ドメイン接続後もアクセス解析上で流入が1件も発生しない状態が1ヶ月続いた場合",
+      "continue_if": "公開初月で10ユニークユーザー以上のアクセスが確認できた場合",
+      "stop": "年間更新費用が発生する段階で診断依頼や反応が累計ゼロ件の場合"
+    },
+    {
+      "t": "GPTs形式で監査判定ボットを構築",
+      "why": "ChatGPT Plus環境を使い、ISO27001やSOC2の要求項目を判定するプロトタイプを即座に動かすため。",
+      "cost_min": 3000,
+      "cost_max": 3500,
+      "loss_max": 3500,
+      "success_p": 0.45,
+      "success_p_min": 0.35,
+      "success_p_max": 0.55,
+      "success_why": "ノーコードでiPhoneから即時デプロイでき、B2B実務者のフィードバックを即日得られるため。",
+      "value_score": 4,
+      "learning_value": 4,
+      "time_minutes": 25,
+      "payback_days": 20,
+      "outcome": "GPT Storeまたはリンク共有可能なLLMセキュリティ監査GPTsの公開リンク",
+      "category": "build",
+      "terminal": false,
+      "impact_min": 0.1,
+      "impact_max": 0.2,
+      "impact_why": "プロトタイプを触らせることで機能要望と検証データを高速回収できるため。",
+      "evidence_ids": [
+        "2026-12-12-r02"
+      ],
+      "assumptions": [
+        "ChatGPT Plusのアカウントを保有しCustom GPT作成権限があること"
+      ],
+      "disconfirm": "作成した判定ロジックの出力が一般論に終始しセキュリティ担当者の検証に耐えない場合",
+      "continue_if": "共有リンク経由で週に5セッション以上の利用が発生した場合",
+      "stop": "次月課金更新日までに実利用者が自身以外に現れなかった場合"
     }
   ],
-  "kan": "基準率としてフロンティアAI企業が専門求人開始から60日以内に当該インフラの研究報告を出す確率は20%未満だが、Anthropicは今後60日以内に自社設備を用いたバイオ脅威評価フレームワークを公表する確度は30%と見る。"
+  "kan": "Anthropic日本法人は今後60日以内に、国内メガバンクまたは通信キャリア1社との包括的セキュリティ共同検証を公式発表すると見る。外資テック日本法人の専門職求人公開から導入発表までの基準率は四半期に1件程度（約25%）だが、東京専任ポストの新設という強い先行指標を加味し、約35%の発生確率と見積もる。"
 }
