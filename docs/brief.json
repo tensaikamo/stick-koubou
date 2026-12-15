@@ -1,55 +1,48 @@
 {
-  "date": "2026-12-14",
-  "updated_at": "2026-12-14 19:03",
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16 00:57",
   "build_id": "truthful-ui-v1",
-  "omote": "Anthropicが東京拠点で「Cybersecurity Sales Specialist」の求人を開始した。OpenAIは「GPT-6.3 Astra」を展開し、Mozillaはセキュリティ特化モデルによる146件のFirefox脆弱性検出を報告している。",
-  "ura": "Anthropicが日本で専門営業を直雇用するのは、国内大手SIerの再販マージンと遅延を嫌い、金融・通信などの最上位エンタープライズへ直接セキュリティ監査要件を握り込みに行く動きだ。大資本が直接狙うのは年商数百億規模のアカウントであり、個人の隙はそこではない。大手SIerが外資製セキュリティ評価基準に追いつけず混乱する中小B2B事業者向けに、iPhoneからClaude APIを用いた『ローカル向けセキュリティ診断テンプレート』をGitHub Gist上に事前構築・無償公開し、検証実績の第一走者枠を奪うことにある。",
-  "ura_taikou": "単に国内SIer各社への技術支援窓口を拡充するための人員配置という仮説を立てたが、職務記述書がパートナー推進ではなく『直販パイプライン構築と防衛案件獲得』に特化しているため直販攻勢と判断した。",
-  "dousuru": "iPhoneのSafariでAnthropicの東京採用ページを開き、Cybersecurity営業の応募要件から要求されるセキュリティ規格（ISO27001、SOC2等）を抽出せよ。ChatGPTの画面にそれを貼り付け、国内SaaS向け『LLM入力監視チェックリスト（Webフォーム版）』のMarkdownプロトタイプを20分で生成させ、GitHubのWeb画面から新リポジトリとして即時コミットしURLを公開しろ。",
-  "kan": "Anthropic日本法人は今後60日以内に、国内メガバンクまたは通信キャリア1社との包括的セキュリティ共同検証を公式発表すると見る。外資テック日本法人の専門職求人公開から導入発表までの基準率は四半期に1件程度（約25%）だが、東京専任ポストの新設という強い先行指標を加味し、約35%の発生確率と見積もる。",
-  "kan_konkyo": "外資SaaS企業が専任業界スペシャリストを現地採用する場合、既に商談が進む特定エンタープライズ案件のクロージング目的である傾向が強く、基準率（25%）から10ポイント上方修正した。",
-  "kan_hantai": "外れるとすれば、日本市場固有の法規制対応やセキュリティ認証手続きが難航し、初弾の公式パイロット提携発表が来四半期以降にずれ込むことだ。",
-  "kan_conf": 0.35,
-  "ippan": "AIによる自動脆弱性診断が普及しても、エンドポイントの基本防御を怠れば侵入経路は残る。利用中の全WebブラウザとOSの自動更新を今夜中に有効化し、過去1か月使用していないブラウザ拡張機能を直ちに削除せよ。",
+  "omote": "GoogleがGemini 3.6および3.7のFlash系モデル群に対して2027年1月28日の退役日を静かに設定した。同時にNubankが金融エージェント向けのMCPサーバーを外部公開し、APIのインフラ層が急ピッチで再編されている。",
+  "ura": "旧世代の高速軽量モデルを強制終了させることで、ユーザーの移行先を最新の統一アーキテクチャへと強制的に誘導している。プラットフォーム側が囲い込みの主導権を握る中、個人の隙はAPIの直接叩き合いではなく、閉ざされた金融やローカルデータと外部エージェントを繋ぐ接続アダプターの構築側にある。",
+  "ura_taikou": "単なる定例のライフサイクル管理としてのモデル廃止であるという仮説は、退役日が複数のFlash系モデルで一斉に同期している事実と矛盾するため退けた。",
+  "dousuru": "iPhoneからOpenAIのPython SDKとAnthropicの継続スレッドを確認し、APIの最新バージョンへの追従を済ませておけ。既存のチャットボット利用から一歩進み、ブラウザ経由で外部MCPサーバーと連携するプロトタイプの挙動を検証しておけ。新しいネタに飛びつかず、これまで構築してきたAPI呼び出しの基盤を今日中にバージョンアップして固めろ。",
+  "kan": "五分に満たないがAnthropicの動向から見て、今後14日以内に公式ニュースルームにおいて特定の業界特化型プロトコルに関する新機能が追加される目がある。",
+  "kan_konkyo": "求人動向および直近のSDKアップデートの連続性から、プラットフォーム側が特定領域の統合を急いでいるシグナルが出ているため。",
+  "kan_hantai": "年末年始の休業期間に入るため、大手各社が新規の仕様変更や公式発表を意図的に見送る可能性が高いこと。",
+  "kan_conf": 0.12,
+  "ippan": "AIが勝手に有料プランへ切り替わったり、使っていない機能の月額サブスクが自動更新されたりしていないかを今すぐスマホの決済画面で確認せよ。無料を謳うツールや拡張機能が裏でトークンを大量消費するトラブルが増えているため、不要な権限や連携はすべて解除しておけ。",
   "votes": [
-    0.35,
-    0.35
+    0.12
   ],
-  "mijoriku": [
-    {
-      "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc. Notice of Filing of Proposed Rule Change",
-      "desc": "AIモデル運用および依存度に関する企業向け上場審査基準の変更申請文書",
-      "why": "AIガバナンスとセキュリティ監査が米金融規制レベルで資本調達の前提条件化しつつある兆候を示す一次資料だから"
-    }
-  ],
+  "mijoriku": [],
   "diffs": [
-    "[差分] 退役予定日が設定された: Z.ai: GLM 4.7 → 2026-12-31",
-    "[差分] 価格が動いた: MoonshotAI: Kimi Pro Latest 値下げ 13%",
-    "[差分] 価格が動いた: Thinking Machines: Inkling 2 Mini 値上げ 25%",
-    "[差分] 価格が動いた: MoonshotAI: Kimi K3.1 Pro 値下げ 17%",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1017 値上げ 100%",
-    "[差分] 価格が動いた: Reflection: Beam 1.0 501B A23B 値下げ 17%"
+    "[差分] 退役予定日が設定された: Google: Gemini 3.7 Flash → 2027-01-28",
+    "[差分] 退役予定日が設定された: Google: Gemini 3.7 Flash (batch) → 2027-01-28",
+    "[差分] 退役予定日が設定された: Google: Gemini 3.6 Flash → 2027-01-28",
+    "[差分] 退役予定日が設定された: Google: Gemini 3.6 Flash (batch) → 2027-01-28",
+    "[差分] 退役予定日が設定された: Google: Gemini 3.1 Flash Lite Preview → 2026-12-28",
+    "[差分] 退役予定日が設定された: Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview) → 2026-12-28"
   ],
   "evidence": [
     {
-      "claim": "Anthropicが東京拠点でサイバーセキュリティ専任の営業職採用を進めている",
-      "confidence": 0.9,
-      "disconfirm": "Anthropic公式サイト上の東京勤務Cybersecurity Sales Specialist求人が充足・取り下げなしに即座に凍結されること",
+      "claim": "Googleは複数モデルの退役日を設定し、最新体系への移行を進めている",
+      "confidence": 0.45,
+      "disconfirm": "退役予定日が撤回され、旧モデルのサポートが無期限で継続されること",
       "sources": [
         {
-          "title": "[新規求人] anthropic: Cybersecurity Sales Specialist (Tokyo, Japan)",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509432008"
+          "title": "[差分] 退役予定日が設定された: Google: Gemini 3.7 Flash → 2027-01-28",
+          "url": "https://openrouter.ai/models"
         }
       ]
     },
     {
-      "claim": "Anthropicは国内大手SIer経由ではなく最上位エンタープライズへの直接浸透を狙っている",
-      "confidence": 0.72,
-      "disconfirm": "日本市場での販売を国内大手代理店への独占委託とするパートナー契約が発表されること",
+      "claim": "Nubank等の金融インフラがMCPサーバーを公開し、エージェント連携の領域が実用化フェーズに入っている",
+      "confidence": 0.4,
+      "disconfirm": "金融機関がセキュリティ上の理由からMCP連携を全面凍結すること",
       "sources": [
         {
-          "title": "[新規求人] anthropic: Cybersecurity Sales Specialist (Tokyo, Japan)",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509432008"
+          "title": "Brazil's Nubank will provide an MCP server for AI agents",
+          "url": "https://nu-mcp.nubank.com.br/?lang=en"
         }
       ]
     }
