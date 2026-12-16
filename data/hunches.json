@@ -3609,14 +3609,15 @@
     "resolved_at": null,
     "result": null,
     "evidence": {
-      "summary": "判定先ページを開くことができず、必要な証拠が集められなかったため。",
-      "url": "https://x.ai/blog"
+      "summary": "判定先であるxAIの公式ブログページを確認できなかったため、発表の有無を判定する情報が不十分です。",
+      "url": ""
     },
     "rejected": [],
     "model": "gemini-3.5-flash-lite",
     "schema_version": "1",
     "generator_ver": "v1",
-    "judge_attempts": 2
+    "judge_attempts": 3,
+    "needs_review": true
   },
   {
     "id": "2026-12-07-h01",
