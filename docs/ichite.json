@@ -1,163 +1,164 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "Anthropicの日本直販から溢れる中小SaaSに対し何を最初に提示するか？",
-    "エージェントの境界外アクセスを防ぐ検証項目を今朝どの形式で公開するか？",
-    "iPhone上でClaude APIを叩き出す監査ツールの骨組みをどこに置くか？"
+    "推論卸が値上げした今、自作アプリの呼出先を何秒で切替可能にするか？",
+    "SDK更新が続くOpenAIとClaudeのどちらを主系統に固定するか？",
+    "APIエラー時に即時別経路へ逃がすコードを今夜何行書き換えるか？"
   ],
   "moves": [
     {
-      "t": "LLM入力監視シートをGitHubへ公開",
-      "why": "Anthropicのセキュリティ専任採用に伴い、国内SaaSで先行検証テンプレートの需要が立ち上がるため。",
+      "t": "API迂回呼出コードをWeb画面で書く",
+      "why": "推論モデルの卸値改定と障害に備え、一次呼出失敗時に副系統へ即時フォールバックするFetch関数を実装するため。",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
       "success_p": 0.45,
-      "success_p_min": 0.35,
-      "success_p_max": 0.55,
-      "success_why": "GitHub Web画面からのMarkdown作成はiPhoneで完結し、競合テンプレートが国内でまだ僅少であるため。",
+      "success_p_min": 0.3,
+      "success_p_max": 0.6,
+      "success_why": "Safari上のChatGPTでFetchラッパーを生成しGitHubのWebエディタで貼り付ける手順はiPhone単体で完結するため。",
       "value_score": 4,
       "learning_value": 4,
       "time_minutes": 25,
       "payback_days": 0,
-      "outcome": "GitHub上に公開された国内SaaS向けLLM入力監視チェックリストのリポジトリ",
-      "category": "publish",
+      "outcome": "フォールバック機能付きAPIクライアントコードのコミット完了",
+      "category": "build",
       "terminal": false,
       "impact_min": 0.1,
       "impact_max": 0.25,
-      "impact_why": "初期成果物としての公開実績が今後のツール展開の一次信用となるため。",
+      "impact_why": "推論仲介業者の価格急騰や遮断によるフロント機能停止を直接防げるため。",
       "evidence_ids": [
-        "2026-10-12-r02"
+        "2026-12-16-r01",
+        "2026-12-16-r02"
       ],
       "assumptions": [
-        "GitHubアカウントを保持しておりブラウザ上でリポジトリ作成が可能であること"
+        "GitHubリポジトリのWeb編集権限がありSafariから直接コミットできること"
       ],
-      "disconfirm": "公開後7日間でStarおよびCloneが全く発生せず国内SaaS層の検索流入皆無の場合",
-      "continue_if": "GitHub上でStarまたは閲覧反応が1件以上確認できた場合",
-      "stop": "公開後14日間でアクセス数がゼロかつ何の問い合わせも発生しない場合"
+      "disconfirm": "主要プロバイダ間でAPIインターフェースの互換性がなく単一ラッパーで吸収できない場合",
+      "continue_if": "フォールバック先への切り替えがテスト実行で正常疎通すること",
+      "stop": "副系統の呼び出し遅延が5秒を超えUXを著しく損なう場合"
     },
     {
-      "t": "SDK2.20差分検証プロンプトを実行",
-      "why": "Anthropic Python SDK v2.20.0リリースに伴い、最新の境界制御仕様に沿った検証入力を確定させるため。",
-      "cost_min": 500,
-      "cost_max": 1500,
-      "loss_max": 1500,
-      "success_p": 0.4,
-      "success_p_min": 0.3,
-      "success_p_max": 0.5,
-      "success_why": "公式SDK更新直後は境界防御プロンプトの抜け穴に関する技術的検証データの価値が跳ね上がるため。",
-      "value_score": 3,
-      "learning_value": 4,
-      "time_minutes": 20,
-      "payback_days": 14,
-      "outcome": "Claude APIのWebコンソール上で実行した境界テスト結果のログテキスト",
-      "category": "research",
-      "terminal": false,
-      "impact_min": 0.05,
-      "impact_max": 0.2,
-      "impact_why": "最新バージョンに対応した具体ログが診断ツールの中核ロジックになるため。",
-      "evidence_ids": [
-        "2026-12-12-r03",
-        "2026-10-12-r02"
-      ],
-      "assumptions": [
-        "Claude APIコンソールへのiPhoneからのアクセスとクレジット残高があること"
-      ],
-      "disconfirm": "SDK 2.20におけるAPI仕様変更が軽微で従来のセキュリティプロンプトと完全一致した場合",
-      "continue_if": "境界テストでAPI応答に明確な挙動差分または防御失敗パターンが観測された場合",
-      "stop": "クレジットを1500円分消費してもモデル応答に有為な境界挙動の差異が見出せない場合"
-    },
-    {
-      "t": "境界外アクセス監査チェック表をGist作成",
-      "why": "エージェントの境界外アクセス論文で示された脆弱性分類を実務で使える形に落とし込むため。",
+      "t": "Claude最新SDK仕様を差分検証する",
+      "why": "Python SDK v2.21.0で追加されたエンドポイント仕様を確認し自作アプリのヘッダー定義へ反映するため。",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
-      "success_p": 0.5,
-      "success_p_min": 0.4,
-      "success_p_max": 0.6,
-      "success_why": "ArXiv論文の学術的分類を現場向けチェックリスト化する一次要約は個人が即応できる隙であるため。",
+      "success_p": 0.4,
+      "success_p_min": 0.25,
+      "success_p_max": 0.55,
+      "success_why": "PyPIの更新ログとGitHubリリースページはSafariから直接テキスト抽出可能であるため。",
       "value_score": 3,
       "learning_value": 3,
       "time_minutes": 20,
       "payback_days": 0,
-      "outcome": "Gist上に保存されたLLMエージェント境界外アクセス監査チェックリストURL",
-      "category": "build",
+      "outcome": "最新SDK仕様に準拠したリクエストヘッダー設定メモの作成",
+      "category": "review",
       "terminal": false,
       "impact_min": 0.05,
       "impact_max": 0.15,
-      "impact_why": "後続の監査ツールにおける仕様書代わりとして再利用できるため。",
+      "impact_why": "古いSDK前提の直書きパラメータによる予期せぬAPIエラーを排除できるため。",
+      "evidence_ids": [
+        "2026-12-16-r02"
+      ],
+      "assumptions": [
+        "PyPI公開のリリースノートからHTTPリクエストヘッダー変更点が読み取れること"
+      ],
+      "disconfirm": "新SDKが内部バインディング変更のみで公開APIシグネチャに一切変更がない場合",
+      "continue_if": "変更点の中にトークン消費やリクエスト制限を緩和する設定が含まれていること",
+      "stop": "新仕様への対応がiPhone上のWebエディタで完結せずローカル環境ビルドを要する場合"
+    },
+    {
+      "t": "OpenAI従量枠へ5ドル課金チャージする",
+      "why": "SDK v3.69.1対応の直API枠を小額確保し、アグリゲータ値上げ時の即時切替先としてキープするため。",
+      "cost_min": 800,
+      "cost_max": 800,
+      "loss_max": 800,
+      "success_p": 0.48,
+      "success_p_min": 0.35,
+      "success_p_max": 0.65,
+      "success_why": "OpenAIプラットフォームのクレジット追加はブラウザの決済画面から即座に反映されるため。",
+      "value_score": 4,
+      "learning_value": 2,
+      "time_minutes": 10,
+      "payback_days": 14,
+      "outcome": "OpenAI直APIの有料クレジット残高5ドル反映と有効なAPIキー発行",
+      "category": "buy",
+      "terminal": false,
+      "impact_min": 0.08,
+      "impact_max": 0.2,
+      "impact_why": "アグリゲータ側の障害や急なレート制限時に即時切り替え可能なバックアップ回線が手に入るため。",
+      "evidence_ids": [
+        "2026-12-16-r01"
+      ],
+      "assumptions": [
+        "クレジットカードまたはデビットカードがSafariの自動入力で使用可能であること"
+      ],
+      "disconfirm": "OpenAI直APIの最低チャージ額が引き上げられ小額利用が不可になっている場合",
+      "continue_if": "直API呼び出しのレイテンシが仲介業者経由より30%以上高速であること",
+      "stop": "チャージしたクレジットが意図しない消費で3日以内に枯渇した場合"
+    },
+    {
+      "t": "境界外アクセス遮断テストを入力実行する",
+      "why": "最新論文で指摘されたエージェントの境界外アクセス挙動を踏まえ、自作プロンプトの逸脱防止ガードを試すため。",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.35,
+      "success_p_min": 0.2,
+      "success_p_max": 0.5,
+      "success_why": "iPhoneのSafariから自作アプリの入力欄へテスト文字列を流し込み、応答を観測できるため。",
+      "value_score": 3,
+      "learning_value": 4,
+      "time_minutes": 20,
+      "payback_days": 0,
+      "outcome": "境界外アクセス入力に対する拒絶レスポンスの記録と修正プロンプト1件",
+      "category": "research",
+      "terminal": false,
+      "impact_min": 0.05,
+      "impact_max": 0.15,
+      "impact_why": "他社モデルへの切り替え時に予期せぬプロンプトインジェクションを受ける脆弱性を未然に塞ぐため。",
       "evidence_ids": [
         "2026-10-12-r02"
       ],
       "assumptions": [
-        "論文に記載された境界外アクセスの攻撃ベクトル要約をChatGPTで抽出できること"
+        "自作アプリが外部入力を受け付けるUIを備えていること"
       ],
-      "disconfirm": "既存のOWASP Top 10 for LLMと同一内容にとどまり差別化要素が抽出できない場合",
-      "continue_if": "Gistの閲覧数が伸びるか自分の診断フレームワーク構築に直結した場合",
-      "stop": "要約内容が既存の一般論から外に出せず独自項目が3つ以上作れなかった場合"
+      "disconfirm": "モデル固有のガードレールだけで完全に悪意ある指示が遮断され個別対策が不要な場合",
+      "continue_if": "テスト入力で1件以上の境界逸脱応答が再現し修正ルールが有効に機能すること",
+      "stop": "プロンプト調整により通常用途の回答精度が顕著に劣化する場合"
     },
     {
-      "t": "診断用LPの独自ドメイン取得と配備",
-      "why": "外資の直販が狙わない国内スモールB2B向けに、公式感のある監査入口を用意するため。",
-      "cost_min": 1500,
-      "cost_max": 3500,
-      "loss_max": 3500,
-      "success_p": 0.35,
+      "t": "格安API検証枠に20ドルデポジットする",
+      "why": "DeepSeek直APIおよび格安プロバイダのデポジット枠を確保し、推論コスト比較のベンチマークを実行するため。",
+      "cost_min": 3000,
+      "cost_max": 3200,
+      "loss_max": 3200,
+      "success_p": 0.38,
       "success_p_min": 0.25,
-      "success_p_max": 0.45,
-      "success_why": "GitHub Pagesと安価な独自ドメインの組み合わせはiPhoneのWeb画面だけで即日開設可能なため。",
+      "success_p_max": 0.5,
+      "success_why": "Web管理画面からデポジットを完了させAPIキーを取得する作業はiPhone単体で実行可能なため。",
       "value_score": 4,
       "learning_value": 3,
-      "time_minutes": 30,
+      "time_minutes": 15,
       "payback_days": 30,
-      "outcome": "セキュリティ簡易診断LPとして公開された独自ドメインのWebページ",
+      "outcome": "格安プロバイダの有効なAPIキー取得と管理画面への残高反映",
       "category": "buy",
       "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.25,
-      "impact_why": "法人層がURLを踏む際のドメイン信頼性を担保し離脱率を下げるため。",
+      "impact_min": 0.08,
+      "impact_max": 0.22,
+      "impact_why": "卸値高騰の影響を受けない原価直接アクセスを確保し運用コストを半減できるため。",
       "evidence_ids": [
-        "2026-12-07-r04"
+        "2026-12-16-r01",
+        "2026-12-16-r02"
       ],
       "assumptions": [
-        "DNS設定をiPhone Safari上のCloudflareやレジストラ画面から完了できること"
+        "対象プロバイダが海外発行カードまたはPayPal決済に対応していること"
       ],
-      "disconfirm": "ドメイン接続後もアクセス解析上で流入が1件も発生しない状態が1ヶ月続いた場合",
-      "continue_if": "公開初月で10ユニークユーザー以上のアクセスが確認できた場合",
-      "stop": "年間更新費用が発生する段階で診断依頼や反応が累計ゼロ件の場合"
-    },
-    {
-      "t": "GPTs形式で監査判定ボットを構築",
-      "why": "ChatGPT Plus環境を使い、ISO27001やSOC2の要求項目を判定するプロトタイプを即座に動かすため。",
-      "cost_min": 3000,
-      "cost_max": 3500,
-      "loss_max": 3500,
-      "success_p": 0.45,
-      "success_p_min": 0.35,
-      "success_p_max": 0.55,
-      "success_why": "ノーコードでiPhoneから即時デプロイでき、B2B実務者のフィードバックを即日得られるため。",
-      "value_score": 4,
-      "learning_value": 4,
-      "time_minutes": 25,
-      "payback_days": 20,
-      "outcome": "GPT Storeまたはリンク共有可能なLLMセキュリティ監査GPTsの公開リンク",
-      "category": "build",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.2,
-      "impact_why": "プロトタイプを触らせることで機能要望と検証データを高速回収できるため。",
-      "evidence_ids": [
-        "2026-12-12-r02"
-      ],
-      "assumptions": [
-        "ChatGPT Plusのアカウントを保有しCustom GPT作成権限があること"
-      ],
-      "disconfirm": "作成した判定ロジックの出力が一般論に終始しセキュリティ担当者の検証に耐えない場合",
-      "continue_if": "共有リンク経由で週に5セッション以上の利用が発生した場合",
-      "stop": "次月課金更新日までに実利用者が自身以外に現れなかった場合"
+      "disconfirm": "直APIの利用規約改定により最低デポジット額が大幅に引き上げられた場合",
+      "continue_if": "直API利用時の1リクエストあたりのコストが仲介経由より40%以上安価であること",
+      "stop": "決済完了後もAPIキーの発行審査に数日以上の待機が要求される場合"
     }
   ],
-  "kan": "Anthropic日本法人は今後60日以内に、国内メガバンクまたは通信キャリア1社との包括的セキュリティ共同検証を公式発表すると見る。外資テック日本法人の専門職求人公開から導入発表までの基準率は四半期に1件程度（約25%）だが、東京専任ポストの新設という強い先行指標を加味し、約35%の発生確率と見積もる。"
+  "kan": "未上場AIユニコーンがSOX内部統制求人を出してからIRチーム組成を公表する基準率は年15%未満（平均所要期間6〜9ヶ月）と低いが、Anthropicは今後30日以内にSEC開示または投資家対応（IR）関連のシニア職募集を公式公開する公算が35%前後あると見る。"
 }
