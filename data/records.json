@@ -11704,5 +11704,133 @@
       "2026-12-07-r04",
       "2026-12-04-r08"
     ]
+  },
+  {
+    "id": "2026-12-17-r01",
+    "created_at": "2026-12-17T10:53:08.604381+09:00",
+    "headline": "AnthropicがSOX法対応および内部監査担当の企業会計ポジションを募集開始",
+    "what_happened": "Anthropicはサンフランシスコ拠点の「SOX and Internal Audit, Corporate Accounting」の求人を公開した。財務報告、税務、購買から給与支払い、トレジャリー、株式、M&A、のれん等の広範な統制サイクルの文書化と厳格なテスト、外部監査対応を担う。SOXディレクター直下で統制環境の成熟化を推進する実務責任者を求めている。",
+    "background": "SOX法（サーベンス・オクスリー法）は米国の公開企業に義務付けられる財務報告に係る内部統制の構築・運用・監査基準である。プレIPO段階のユニコーン企業がこの職種を外部採用することは、株式公開（IPO）に向けた実務体制整備に着手したシグナルとされる。",
+    "changed": "Anthropicの会計・財務組織が、単なる成長フェーズの管理会計から、公開企業水準のコンプライアンスおよび外部監査人受け入れ体制の構築フェーズへ移行した。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513054008",
+      "title": "[新規求人] anthropic: SOX and Internal Audit, Corporate Accounting (San Francisco, CA)",
+      "hn_score": 0,
+      "name": "求人:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": [
+      "2026-12-16-r04",
+      "2026-12-16-r02",
+      "2026-12-12-r03",
+      "2026-12-12-r01",
+      "2026-12-08-r07",
+      "2026-12-08-r02"
+    ]
+  },
+  {
+    "id": "2026-12-17-r02",
+    "created_at": "2026-12-17T10:53:08.604381+09:00",
+    "headline": "OpenAIが公式Python SDKバージョン3.72.0をPyPIで公開",
+    "what_happened": "OpenAIは公式Pythonクライアントライブラリ「openai」のバージョン3.72.0をPyPIにリリースした。Python 3.10以降をサポートし、HTTPXベースの非同期・同期クライアントおよびOpenAPI仕様から自動生成された型定義を提供する。前日公開のv3.69.1に続く短期間でのバージョンアップである。",
+    "background": "OpenAIの公式SDKは、OpenAPIスキーマの更新に合わせてCI/CDによって高頻度で自動リリースされる運用体制が採られている。",
+    "changed": "開発者は最新のエンドポイント仕様および型定義に対応したv3.72.0をpip経由で利用可能になった。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/openai/3.72.0/",
+      "title": "openai Python SDK v3.72.0 リリース",
+      "hn_score": 0,
+      "name": "PyPI:openai",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": [
+      "2026-12-16-r01",
+      "2026-12-12-r02",
+      "2026-12-08-r01",
+      "2026-12-06-r01",
+      "2026-12-04-r04",
+      "2026-12-03-r01"
+    ]
+  },
+  {
+    "id": "2026-12-17-r03",
+    "created_at": "2026-12-17T10:53:08.604381+09:00",
+    "headline": "Anthropicが公式Python SDKバージョン2.22.0をPyPIで公開",
+    "what_happened": "AnthropicはClaude API向け公式Pythonライブラリ「anthropic」のバージョン2.22.0をPyPIにリリースした。公式開発者ポータルプラットフォームと連携する型定義やクライアント接続機能が更新されている。12月16日公開のv2.21.0に続くマイナーアップデートである。",
+    "background": "AnthropicはClaude 3.5シリーズ等のAPI利用拡大に伴い、SDKの修正とクライアント機能追加を継続的に行っている。",
+    "changed": "Claude APIを利用するPython開発環境において、最新のマイナー修正が適用された環境が提供された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/anthropic/2.22.0/",
+      "title": "anthropic Python SDK v2.22.0 リリース",
+      "hn_score": 0,
+      "name": "PyPI:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": [
+      "2026-12-16-r04",
+      "2026-12-16-r02",
+      "2026-12-12-r03",
+      "2026-12-12-r01",
+      "2026-12-08-r07",
+      "2026-12-08-r02"
+    ]
+  },
+  {
+    "id": "2026-12-17-r04",
+    "created_at": "2026-12-17T10:53:08.604381+09:00",
+    "headline": "GoogleがGenAI Python SDKバージョン3.11.1を公開",
+    "what_happened": "GoogleはGemini Developer APIおよびVertex AI Gemini platformを統合操作するPython SDK「google-genai」のバージョン3.11.1をPyPIにリリースした。Interactions APIの推奨利用を含む最新のライブラリインターフェースが提供されている。",
+    "background": "Googleは旧来の分散していたGemini向けライブラリを統合した「google-genai」への移行と機能拡張を進めている。",
+    "changed": "Gemini APIを利用する開発者向けに最新パッチが適用されたSDKバイナリが配布された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/google-genai/3.11.1/",
+      "title": "google-genai Python SDK v3.11.1 リリース",
+      "hn_score": 0,
+      "name": "PyPI:google-genai",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": [
+      "2026-12-16-r03",
+      "2026-12-08-r03",
+      "2026-12-04-r06",
+      "2026-11-24-r03",
+      "2026-11-17-r04",
+      "2026-11-13-r02"
+    ]
+  },
+  {
+    "id": "2026-12-17-r05",
+    "created_at": "2026-12-17T10:53:08.604381+09:00",
+    "headline": "低コスト力覚プローブと単一スマホで物理シミュレーション資産を構築するPokeBotが発表",
+    "what_happened": "カーネギーメロン大学等の研究チームは、20ドルの市販力覚プローブによる人間の押し動作とLiDAR搭載スマートフォン動画から、摩擦や質量分布を含む相互作用物理特性を同定するフレームワーク「PokeBot」を発表した。高価なモーションキャプチャや多軸センサなしで、実物体からReal2Sim2Real操作に耐えるシミュレータ用デジタルツインを生成する。",
+    "background": "画像再構成手法（NeRFや3DGS等）は外観形状を再現できるが、摩擦係数や重心などの物理特性を同定できず、ロボットの把持・操作シミュレーションへの転用が困難だった。",
+    "changed": "高額なロボット実験装置を持たない個人や小規模ラボでも、安価なハードウェア構成で物理挙動が合致したシミュレータアセットを生成できる手法が提示された。",
+    "certainty": "reported",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.25144v1",
+      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": []
   }
 ]
