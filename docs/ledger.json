@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 18:38",
+  "updated_at": "2026-12-17 10:58",
   "score": {
     "hit": 27,
     "miss": 28,
@@ -16,7 +16,7 @@
   },
   "next_due": {
     "date": "2026-12-20",
-    "days": 4
+    "days": 3
   },
   "decided": [
     {
@@ -281,16 +281,6 @@
       "subject": "Anthropic",
       "events": [
         {
-          "date": "2026-12-12",
-          "headline": "AnthropicがPython SDKバージョン2.20.0を公開",
-          "url": "https://pypi.org/project/anthropic/2.20.0/"
-        },
-        {
-          "date": "2026-12-12",
-          "headline": "Anthropicがヘルスケア領域のポリシー設計を統括する専任医師の求人を開始",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506847008"
-        },
-        {
           "date": "2026-12-16",
           "headline": "anthropic Python SDK v2.21.0 リリース",
           "url": "https://pypi.org/project/anthropic/2.21.0/"
@@ -299,6 +289,16 @@
           "date": "2026-12-16",
           "headline": "anthropicがScaled Adoption Managerの求人を公開",
           "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510792008"
+        },
+        {
+          "date": "2026-12-17",
+          "headline": "AnthropicがSOX法対応および内部監査担当の企業会計ポジションを募集開始",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513054008"
+        },
+        {
+          "date": "2026-12-17",
+          "headline": "Anthropicが公式Python SDKバージョン2.22.0をPyPIで公開",
+          "url": "https://pypi.org/project/anthropic/2.22.0/"
         }
       ]
     },
@@ -331,11 +331,6 @@
       "subject": "OpenAI",
       "events": [
         {
-          "date": "2026-12-06",
-          "headline": "OpenAIがPython SDKバージョン3.65.0を公開",
-          "url": "https://pypi.org/project/openai/3.65.0/"
-        },
-        {
           "date": "2026-12-08",
           "headline": "openai Python SDK v3.66.0 リリース",
           "url": "https://pypi.org/project/openai/3.66.0/"
@@ -349,17 +344,17 @@
           "date": "2026-12-16",
           "headline": "openai Python SDK v3.69.1 リリース",
           "url": "https://pypi.org/project/openai/3.69.1/"
+        },
+        {
+          "date": "2026-12-17",
+          "headline": "OpenAIが公式Python SDKバージョン3.72.0をPyPIで公開",
+          "url": "https://pypi.org/project/openai/3.72.0/"
         }
       ]
     },
     {
       "subject": "Google",
       "events": [
-        {
-          "date": "2026-11-24",
-          "headline": "google-genai Python SDK v3.6.1 リリース",
-          "url": "https://pypi.org/project/google-genai/3.6.1/"
-        },
         {
           "date": "2026-12-04",
           "headline": "google-genai Python SDK v3.7.0のリリース",
@@ -374,11 +369,51 @@
           "date": "2026-12-16",
           "headline": "google-genai Python SDK v3.9.0 リリース",
           "url": "https://pypi.org/project/google-genai/3.9.0/"
+        },
+        {
+          "date": "2026-12-17",
+          "headline": "GoogleがGenAI Python SDKバージョン3.11.1を公開",
+          "url": "https://pypi.org/project/google-genai/3.11.1/"
         }
       ]
     }
   ],
   "records": [
+    {
+      "id": "2026-12-17-r05",
+      "date": "2026-12-17",
+      "headline": "低コスト力覚プローブと単一スマホで物理シミュレーション資産を構築するPokeBotが発表",
+      "certainty": "reported",
+      "url": "https://arxiv.org/abs/2612.25144v1"
+    },
+    {
+      "id": "2026-12-17-r04",
+      "date": "2026-12-17",
+      "headline": "GoogleがGenAI Python SDKバージョン3.11.1を公開",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/google-genai/3.11.1/"
+    },
+    {
+      "id": "2026-12-17-r03",
+      "date": "2026-12-17",
+      "headline": "Anthropicが公式Python SDKバージョン2.22.0をPyPIで公開",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/anthropic/2.22.0/"
+    },
+    {
+      "id": "2026-12-17-r02",
+      "date": "2026-12-17",
+      "headline": "OpenAIが公式Python SDKバージョン3.72.0をPyPIで公開",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/openai/3.72.0/"
+    },
+    {
+      "id": "2026-12-17-r01",
+      "date": "2026-12-17",
+      "headline": "AnthropicがSOX法対応および内部監査担当の企業会計ポジションを募集開始",
+      "certainty": "confirmed",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513054008"
+    },
     {
       "id": "2026-12-16-r04",
       "date": "2026-12-16",
@@ -427,42 +462,7 @@
       "headline": "AnthropicがPython SDKバージョン2.20.0を公開",
       "certainty": "confirmed",
       "url": "https://pypi.org/project/anthropic/2.20.0/"
-    },
-    {
-      "id": "2026-12-12-r02",
-      "date": "2026-12-12",
-      "headline": "OpenAIがPython SDKバージョン3.68.0を公開",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/openai/3.68.0/"
-    },
-    {
-      "id": "2026-12-12-r01",
-      "date": "2026-12-12",
-      "headline": "Anthropicがヘルスケア領域のポリシー設計を統括する専任医師の求人を開始",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506847008"
-    },
-    {
-      "id": "2026-12-08-r07",
-      "date": "2026-12-08",
-      "headline": "[新規求人] anthropic: Sales & Use Tax Lead, Infrastructure",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503134008"
-    },
-    {
-      "id": "2026-12-08-r06",
-      "date": "2026-12-08",
-      "headline": "一時的制約違反の探索による分散型計画調整の論文の公開 (arXiv)",
-      "certainty": "confirmed",
-      "url": "https://arxiv.org/abs/2612.11549v1"
-    },
-    {
-      "id": "2026-12-08-r05",
-      "date": "2026-12-08",
-      "headline": "モデル変更時の安全監視維持に関する論文の公開 (arXiv)",
-      "certainty": "confirmed",
-      "url": "https://arxiv.org/abs/2612.11554v1"
     }
   ],
-  "record_count": 440
+  "record_count": 445
 }
