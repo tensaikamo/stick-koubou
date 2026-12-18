@@ -3708,5 +3708,49 @@
     "schema_version": "1",
     "generator_ver": "v1",
     "initial_confidence": 0.92
+  },
+  {
+    "id": "2026-12-18-h01",
+    "created_at": "2026-12-18T09:56:03.724074+09:00",
+    "based_on": [
+      "2026-12-18-r01"
+    ],
+    "prose": "Anthropicがデータセンターの受電・空調設備や入退室システムといった運用技術（OT）専任のセキュリティエンジニア募集を開始した。これはインフラ防衛の実務レベルでの内製強化を示す動きだが、この種の防衛的オペレーションの整備が直ちに外部向けの広報発表へ結びつく公算は小さい。企業のインフラ求人開始から短期のうちに対外的なホワイトペーパー公表や専用プレスリリースへ発展しないとする見立てが妥当である。",
+    "claim": "Anthropicは今後21日以内に、公式ニュースルームにおいてデータセンターの物理セキュリティまたはOTセキュリティに関する公式発表を行わない。",
+    "subject": "Anthropic",
+    "resolution": {
+      "source": "https://www.anthropic.com/news",
+      "check_query": "physical security data center",
+      "decider": "2027年1月8日までにAnthropic公式ニュースルーム（https://www.anthropic.com/news）に公開された記事の見出しまたは本文において、データセンターの物理セキュリティ（physical security）、ビル設備（building systems）、またはOT（operational technology）セキュリティを主たる主題とする発表が1件も存在しない場合、的中と判定する。"
+    },
+    "deadline": "2027-01-08",
+    "confidence": 0.89,
+    "base_rate": 0.93,
+    "base_rate_class": "大手AI企業がインフラ保全の専門求人を公開した直後21日以内に、該当領域のセキュリティ仕様や体制を外部発表しない頻度",
+    "confidence_why": "基準率0.93に対し、年末年始の休暇期間に伴い対外広報が手控えられやすい環境はあるものの、政府機関案件の獲得に向けたデータセンター堅牢性の先行アピールというテールリスクを織り込み0.89に設定した",
+    "counter": "連邦政府や防衛産業向けの大口コンプライアンス要件を満たしたことを対外証明するため、求人開始と並行してデータセンター防衛体制に関する白書を急遽公開する場合。",
+    "indicators": [
+      {
+        "sign": "Anthropic公式ニュースルームにデータセンターのセキュリティ基準やインフラ防衛に関する記事が掲載される",
+        "dir": "kill"
+      },
+      {
+        "sign": "Greenhouse上のOT Security Engineer求人が取り下げられず掲載継続される",
+        "dir": "confirm"
+      },
+      {
+        "sign": "米連邦政府の調達基準（FedRAMP高レベル等）準拠に関する専用アナウンスが出る",
+        "dir": "kill"
+      }
+    ],
+    "signals": [],
+    "status": "pending",
+    "resolved_at": null,
+    "result": null,
+    "evidence": null,
+    "rejected": [],
+    "model": "gemini-3.8-flash",
+    "schema_version": "1",
+    "generator_ver": "v1"
   }
 ]

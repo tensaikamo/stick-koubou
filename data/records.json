@@ -11832,5 +11832,32 @@
     "body_fetched": true,
     "model": "gemini-3.8-flash",
     "related_ids": []
+  },
+  {
+    "id": "2026-12-18-r01",
+    "created_at": "2026-12-18T09:56:03.724074+09:00",
+    "headline": "AnthropicがデータセンターOTおよび物理セキュリティ担当エンジニアの求人を開始",
+    "what_happened": "Anthropicは求人サイトGreenhouseにおいて「OT Security Engineer, Physical Security and Building Systems」の募集を開始した。同社が運用またはパートナーが提供するデータセンター内の制御システム（OT）、入退室管理、空調・電力設備、監視カメラなどの物理インフラに対するサイバーセキュリティ設計および堅牢化を担当する専任職である。構成管理のコード化や機器導入前の検証プロセスの構築を担うとしている。",
+    "background": "最先端フロンティアモデルの学習および推論には膨大な計算資源と専用データセンターが必要とされており、近年ではサーバーソフトウェアだけでなく、受電設備や冷却水循環系といった運用技術（OT/ビル管理システム）を狙ったサイバー・物理的妨害工作への対策が安全保障上の焦点となっている。",
+    "changed": "Anthropicが外部クラウドベンダー任せではなく、自社利用データセンターの物理・ビル管理システム層まで踏み込んだサイバーセキュリティのガバナンスと検証を内製体制で強化し始めた。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008",
+      "title": "[新規求人] anthropic: OT Security Engineer, Physical Security and Building Systems (Remote-Friendly (Travel Required), United States)",
+      "hn_score": 0,
+      "name": "求人:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": [
+      "2026-12-17-r03",
+      "2026-12-17-r01",
+      "2026-12-16-r04",
+      "2026-12-16-r02",
+      "2026-12-12-r03",
+      "2026-12-12-r01"
+    ]
   }
 ]
