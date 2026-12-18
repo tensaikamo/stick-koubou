@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17 10:58",
+  "updated_at": "2026-12-18 09:57",
   "score": {
     "hit": 27,
     "miss": 28,
     "total": 55,
     "rate": 0.4909090909090909,
-    "pending": 4,
+    "pending": 5,
     "brier": 0.2907848181818183,
     "brier_n": 55,
     "brier_initial": 0.30271090909090914,
@@ -16,7 +16,7 @@
   },
   "next_due": {
     "date": "2026-12-20",
-    "days": 3
+    "days": 2
   },
   "decided": [
     {
@@ -274,17 +274,26 @@
           "why": "Anthropicの求人情報においてPolicy Design Lead, Healthの募集が確認されたため。"
         }
       ]
+    },
+    {
+      "id": "2026-12-18-h01",
+      "claim": "Anthropicは今後21日以内に、公式ニュースルームにおいてデータセンターの物理セキュリティまたはOTセキュリティに関する公式発表を行わない。",
+      "subject": "Anthropic",
+      "deadline": "2027-01-08",
+      "confidence": 0.89,
+      "initial_confidence": null,
+      "result": null,
+      "status": "pending",
+      "alert": false,
+      "counter": "連邦政府や防衛産業向けの大口コンプライアンス要件を満たしたことを対外証明するため、求人開始と並行してデータセンター防衛体制に関する白書を急遽公開する場合。",
+      "evidence": "",
+      "signals": []
     }
   ],
   "threads": [
     {
       "subject": "Anthropic",
       "events": [
-        {
-          "date": "2026-12-16",
-          "headline": "anthropic Python SDK v2.21.0 リリース",
-          "url": "https://pypi.org/project/anthropic/2.21.0/"
-        },
         {
           "date": "2026-12-16",
           "headline": "anthropicがScaled Adoption Managerの求人を公開",
@@ -299,6 +308,11 @@
           "date": "2026-12-17",
           "headline": "Anthropicが公式Python SDKバージョン2.22.0をPyPIで公開",
           "url": "https://pypi.org/project/anthropic/2.22.0/"
+        },
+        {
+          "date": "2026-12-18",
+          "headline": "AnthropicがデータセンターOTおよび物理セキュリティ担当エンジニアの求人を開始",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008"
         }
       ]
     },
@@ -380,6 +394,13 @@
   ],
   "records": [
     {
+      "id": "2026-12-18-r01",
+      "date": "2026-12-18",
+      "headline": "AnthropicがデータセンターOTおよび物理セキュリティ担当エンジニアの求人を開始",
+      "certainty": "confirmed",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008"
+    },
+    {
       "id": "2026-12-17-r05",
       "date": "2026-12-17",
       "headline": "低コスト力覚プローブと単一スマホで物理シミュレーション資産を構築するPokeBotが発表",
@@ -455,14 +476,7 @@
       "headline": "vLLMがv0.35.0を公開、次世代GPU対応とKimi K3.1 Pro推論を最適化",
       "certainty": "confirmed",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
-    },
-    {
-      "id": "2026-12-12-r03",
-      "date": "2026-12-12",
-      "headline": "AnthropicがPython SDKバージョン2.20.0を公開",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/anthropic/2.20.0/"
     }
   ],
-  "record_count": 445
+  "record_count": 446
 }
