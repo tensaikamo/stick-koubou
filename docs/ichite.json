@@ -1,165 +1,164 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "OpenAIの利用枠削減に対抗して、自作アプリのAPI呼び出し先をQwen等の格安エンドポイントに今夜切り替えるか？",
-    "SafariからGitHubを開き、APIフォールバック処理を実装して単一モデル依存のコードを排除するか？",
-    "Anthropicのインフラ採用の動きを前提に、インフラ連携機能を自分のWebアプリに先行して組み込むか？"
+    "APIの価格揺らぎに対応するため、接続先エンドポイントを切り替える定数定義を今夜GitHub上で書き換えたか？",
+    "ChatGPTのIntelligent UIに対抗するため、汎用テキスト表示を捨てて専用パラメータの組み立てロジックを1本追記したか？",
+    "Anthropicの財務ガバナンス求人公表データを踏まえ、自身のWebアプリに固定データの入力導線を固めたか？"
   ],
   "moves": [
     {
-      "t": "SafariでGitHubを開きQwenのAPIエンドポイントを1行追記する",
-      "why": "OpenAIの枠合算と実質値上げに対抗し、オープン系モデルの価格破壊を取り込むため",
+      "t": "GitHubのWeb画面でAPI接続先を定数定義化する",
+      "why": "Mistralの値下げとDeepSeekの値上げといったAPI市場の揺らぎが加速しているため、エンドポイントを1行で切り替えられる構造に改修しコスト急騰を防ぐと見る",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
-      "success_p": 0.45,
-      "success_p_min": 0.3,
-      "success_p_max": 0.6,
-      "success_why": "Qwen 3.8などのAPI価格引き下げ実績があり、コード上の置換自体は技術的に容易であるため",
+      "success_p": 0.85,
+      "success_p_min": 0.8,
+      "success_p_max": 0.9,
+      "success_why": "GitHubのWebエディタ上で直接定数を書き換える作業であり技術的障害が少ないため",
       "value_score": 4,
-      "learning_value": 4,
-      "time_minutes": 30,
+      "learning_value": 3,
+      "time_minutes": 15,
       "payback_days": 0,
-      "outcome": "自作WebアプリのAPI呼び出し部にQwenのフォールバック先が追加されたコード",
+      "outcome": "APIエンドポイントの切り替えが定数化されたソースコード",
       "category": "build",
       "terminal": false,
       "impact_min": 0.1,
       "impact_max": 0.2,
-      "impact_why": "単一のプラットフォーム依存度を下げ、リクエスト失敗時のリスクヘッジになるため",
+      "impact_why": "API価格の変動リスクを即座に和らげるため",
       "evidence_ids": [
-        "2026-07-28-r04"
+        "2026-12-19-r08"
       ],
       "assumptions": [
-        "QwenのAPIエンドポイントがiPhoneのSafari上のGitHubエディタから直接編集可能であること",
-        "既存のコード構造が別APIの追加を許容すること"
+        "リポジトリがGitHub上にあること",
+        "iPhoneのSafariからGitHub Web画面にアクセスできること"
       ],
-      "disconfirm": "QwenのAPI仕様がOpenAIの互換性を持たず、単純な1行追加では動作しないと判明した場合",
-      "continue_if": "エラーなくリクエストのフォールバックがテスト送信できた場合",
-      "stop": "APIの認証やルーティング構造の大幅な書き換えが必要で30分以内に終わらない場合"
+      "disconfirm": "ソースコードの構造が複雑で定数定義を先頭に置けないこと",
+      "continue_if": "エラーなくコミットが完了した場合",
+      "stop": "GitHub上の編集権限がない場合"
     },
     {
-      "t": "AnthropicのSDK最新版の変更履歴を確認して例外処理を追加する",
-      "why": "公式SDKの更新頻度が高く、仕様変更による突然のコード破損を防ぐため",
+      "t": "専用パラメータの組み立てロジックを1本追記する",
+      "why": "ChatGPTのIntelligent UIによる画面内完結の囲い込みが進む中、単純なAPIラッパーは即死するため、プラットフォームが代替できない固有の入力導線を実装して差別化すると見る",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
-      "success_p": 0.5,
-      "success_p_min": 0.35,
-      "success_p_max": 0.65,
-      "success_why": "Anthropicが頻繁にSDKをアップデートしている実績があるため",
-      "value_score": 3,
-      "learning_value": 3,
-      "time_minutes": 20,
-      "payback_days": 0,
-      "outcome": "最新SDKバージョンに対応した例外処理コードのコミット",
-      "category": "build",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.15,
-      "impact_why": "予期せぬAPIの仕様変更によるサービス停止を未然に防ぐため",
-      "evidence_ids": [
-        "2026-12-17-r03"
-      ],
-      "assumptions": [
-        "PyPIの変更履歴がiPhoneのブラウザで閲覧可能であること",
-        "既存のコードに適切なエラーハンドリングが不足していること"
-      ],
-      "disconfirm": "最新のSDK変更が自身のアプリ層に全く影響を与えない内容であると確認できた場合",
-      "continue_if": "変更履歴に破壊的変更の兆候が見つかった場合",
-      "stop": "コードベースにすでに十分なエラーハンドリングが実装されている場合"
-    },
-    {
-      "t": "Anthropicの求人情報を分析して次の技術動向をノートに書き出す",
-      "why": "物理セキュリティやOTセキュリティ分野への投資が次のプラットフォーム制約の隙を生むため",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.4,
-      "success_p_min": 0.25,
-      "success_p_max": 0.55,
-      "success_why": "実際の求人情報にデータセンター関連の役職が公開されているため",
-      "value_score": 3,
+      "success_p": 0.65,
+      "success_p_min": 0.55,
+      "success_p_max": 0.75,
+      "success_why": "既存のWebアプリのJavaScriptに数行追記するだけであるため",
+      "value_score": 4,
       "learning_value": 4,
       "time_minutes": 25,
       "payback_days": 0,
-      "outcome": "Anthropicのインフラ投資方向性をまとめたメモ",
-      "category": "research",
+      "outcome": "ローカル加工して送信する専用パラメータ生成ロジックの追加",
+      "category": "build",
       "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.15,
-      "impact_why": "大手企業が次に規制・囲い込みを行う領域を事前に察知できるため",
+      "impact_min": 0.2,
+      "impact_max": 0.3,
+      "impact_why": "プラットフォームの丸呑みから逃れるための固有入力導線になるため",
       "evidence_ids": [
-        "2026-12-18-r01"
+        "2026-10-12-r02"
       ],
       "assumptions": [
-        "Greenhouseの求人ページの内容が正確かつ最新であること",
-        "インフラ投資の方向性がAPI提供の制約に直結すること"
+        "JavaScriptの編集箇所が特定できていること"
       ],
-      "disconfirm": "求人が単なる一般的な管理部門のものであり、技術戦略に影響しないと判明した場合",
-      "continue_if": "インフラ・セキュリティに関する具体的な要件が読み取れた場合",
-      "stop": "募集要項がすでに削除されている場合"
+      "disconfirm": "フロントエンドのロジックが外部依存しすぎており単独でパラメータを追加できないこと",
+      "continue_if": "パラメータの組み立てが正常に動作すること",
+      "stop": "アプリの基盤構造自体を書き直す必要がある場合"
     },
     {
-      "t": "セキュリティ監査対応を想定したアプリの入力バリデーションを強化する",
-      "why": "大手企業が内部統制やSOX法対応の採用を始めているため、将来的な法人向け連携に備えるため",
+      "t": "Anthropicの求人動向データを基にアプリの依存先を点検する",
+      "why": "財務ガバナンスやデータセンターのセキュリティ強化を進めるAnthropicの動きから、SDKの仕様変更リスクに早めに対処すると見る",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
-      "success_p": 0.45,
-      "success_p_min": 0.3,
-      "success_p_max": 0.6,
-      "success_why": "企業側が内部統制や監査対応の体制を急ピッチで整えている動きが観測されているため",
+      "success_p": 0.8,
+      "success_p_min": 0.7,
+      "success_p_max": 0.9,
+      "success_why": "公式の求人およびSDKリリース情報という確度の高い公開データに基づいているため",
       "value_score": 3,
       "learning_value": 3,
-      "time_minutes": 30,
-      "payback_days": 0,
-      "outcome": "入力値の検証とログ記録を行うコードの追加",
-      "category": "build",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.15,
-      "impact_why": "将来的に厳格なセキュリティ要件を持つ環境への展開を容易にするため",
-      "evidence_ids": [
-        "2026-12-17-r01"
-      ],
-      "assumptions": [
-        "iPhoneのGitHub上のエディタで正規表現やバリデーション処理が追記できること"
-      ],
-      "disconfirm": "個人向けの軽量なツールとしては過剰な制限になると判明した場合",
-      "continue_if": "セキュリティ要件の基礎部分がコードに組み込めた場合",
-      "stop": "アプリの動作速度が著しく低下する場合"
-    },
-    {
-      "t": "クラウドインフラの有料プランの構成を再確認し無駄なコストを削る",
-      "why": "大手AI企業のコスト削減の動きに倣い、個人の開発費用の無駄を排除するため",
-      "cost_min": 0,
-      "cost_max": 1000,
-      "loss_max": 1000,
-      "success_p": 0.6,
-      "success_p_min": 0.45,
-      "success_p_max": 0.75,
-      "success_why": "利用していないクラウドサービスやAPIの契約状況を見直すことで確実にコストを削減できるため",
-      "value_score": 3,
-      "learning_value": 2,
       "time_minutes": 20,
-      "payback_days": 30,
-      "outcome": "不要なサブスクリプションや有料サービスの解約リスト",
-      "category": "review",
+      "payback_days": 0,
+      "outcome": "SDKバージョン依存部分の洗い出しメモ",
+      "category": "research",
       "terminal": false,
       "impact_min": 0.1,
       "impact_max": 0.2,
-      "impact_why": "限られた個人予算を効率的なAI実験に集中させられるため",
+      "impact_why": "予期せぬAPI仕様変更による停止を防ぐため",
       "evidence_ids": [
-        "2026-12-18-r01"
+        "2026-12-19-r08",
+        "2026-12-19-r04"
       ],
       "assumptions": [
-        "利用中のサービスの契約内容がスマートフォンから確認・解約可能であること"
+        "PyPI上の最新SDK仕様が確認できること"
       ],
-      "disconfirm": "現在契約している有料サービスがすべて開発に必須であると判明した場合",
-      "continue_if": "解約可能なサービスが見つかった場合",
-      "stop": "見直しの結果、削減できる項目が一切ない場合"
+      "disconfirm": "SDKのアップデートが当面予定されていないこと",
+      "continue_if": "依存関係の競合箇所が発見された場合",
+      "stop": "利用しているSDKに全く変更がない場合"
+    },
+    {
+      "t": "クラウド型テスト環境の月額プランを契約する",
+      "why": "iPhone単体での動作検証をブラウザ上で完結させるため、軽量なクラウドIDEの有料プランを導入して開発環境を強化すると見る",
+      "cost_min": 1000,
+      "cost_max": 3000,
+      "loss_max": 3000,
+      "success_p": 0.7,
+      "success_p_min": 0.6,
+      "success_p_max": 0.8,
+      "success_why": "ブラウザ完結型の開発サービスはモバイルSafariでの操作性が検証されているため",
+      "value_score": 4,
+      "learning_value": 4,
+      "time_minutes": 10,
+      "payback_days": 30,
+      "outcome": "スマホから操作可能なクラウド開発環境の確保",
+      "category": "buy",
+      "terminal": false,
+      "impact_min": 0.2,
+      "impact_max": 0.3,
+      "impact_why": "iPhone単体での開発・検証のボトルネックが解消されるため",
+      "evidence_ids": [
+        "2026-12-19-r08"
+      ],
+      "assumptions": [
+        "選定したサービスがモバイルSafariで正常に動作すること"
+      ],
+      "disconfirm": "モバイルブラウザからのコード編集に深刻な制約がある場合",
+      "continue_if": "月額費用に対して作業効率の向上が見込める場合",
+      "stop": "スマホからの操作に耐えないUIであることが判明した場合"
+    },
+    {
+      "t": "独自データ処理スクリプトのテスト実行をiPhoneで行う",
+      "why": "APIラッパーからの脱却として、ローカルで加工する専用パラメータ生成ロジックがスマホのブラウザ上で正しく動くか検証すると見る",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.75,
+      "success_p_min": 0.65,
+      "success_p_max": 0.85,
+      "success_why": "オンラインのJS実行環境を利用するため環境構築の必要がないため",
+      "value_score": 4,
+      "learning_value": 4,
+      "time_minutes": 20,
+      "payback_days": 0,
+      "outcome": "パラメータ生成スクリプトの実行成功ログ",
+      "category": "apply",
+      "terminal": false,
+      "impact_min": 0.2,
+      "impact_max": 0.3,
+      "impact_why": "実装した固有の入力導線が実際に機能する証明になるため",
+      "evidence_ids": [
+        "2026-10-12-r02"
+      ],
+      "assumptions": [
+        "オンラインのJSコンソールにアクセスできること"
+      ],
+      "disconfirm": "構文エラーによりテスト実行が通らないこと",
+      "continue_if": "意図したJSONパラメータが生成された場合",
+      "stop": "実行環境側でメモリ制限等のエラーが発生する場合"
     }
   ],
-  "kan": "Anthropicは今後21日以内に、公式ニュースルームにおいてデータセンターの物理セキュリティまたはOTセキュリティに関する公式発表を行わない。"
+  "kan": "Anthropicは今後14日以内に、公式ニュースルームにおいてSOX法対応や財務ガバナンスに関する新しい公式発表を行わない"
 }

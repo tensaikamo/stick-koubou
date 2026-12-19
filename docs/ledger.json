@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18 09:57",
+  "updated_at": "2026-12-19 09:53",
   "score": {
     "hit": 27,
     "miss": 28,
     "total": 55,
     "rate": 0.4909090909090909,
-    "pending": 5,
+    "pending": 6,
     "brier": 0.2907848181818183,
     "brier_n": 55,
     "brier_initial": 0.30271090909090914,
@@ -16,7 +16,7 @@
   },
   "next_due": {
     "date": "2026-12-20",
-    "days": 2
+    "days": 1
   },
   "decided": [
     {
@@ -276,6 +276,20 @@
       ]
     },
     {
+      "id": "2026-12-19-h01",
+      "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいてSOX法対応や財務ガバナンスに関する新しい公式発表を行わない",
+      "subject": "Anthropic",
+      "deadline": "2027-01-02",
+      "confidence": 0.7,
+      "initial_confidence": null,
+      "result": null,
+      "status": "pending",
+      "alert": false,
+      "counter": "採用の進捗が対外的なPRやセキュリティ・信頼性アピールの一環として前倒しでプレスリリースされる可能性",
+      "evidence": "",
+      "signals": []
+    },
+    {
       "id": "2026-12-18-h01",
       "claim": "Anthropicは今後21日以内に、公式ニュースルームにおいてデータセンターの物理セキュリティまたはOTセキュリティに関する公式発表を行わない。",
       "subject": "Anthropic",
@@ -295,24 +309,24 @@
       "subject": "Anthropic",
       "events": [
         {
-          "date": "2026-12-16",
-          "headline": "anthropicがScaled Adoption Managerの求人を公開",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510792008"
+          "date": "2026-12-19",
+          "headline": "AnthropicがFinancial Controls & Governanceの求人を公開",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514347008"
         },
         {
-          "date": "2026-12-17",
-          "headline": "AnthropicがSOX法対応および内部監査担当の企業会計ポジションを募集開始",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513054008"
+          "date": "2026-12-19",
+          "headline": "AnthropicがOrder Management Leadの求人を公開",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514362008"
         },
         {
-          "date": "2026-12-17",
-          "headline": "Anthropicが公式Python SDKバージョン2.22.0をPyPIで公開",
-          "url": "https://pypi.org/project/anthropic/2.22.0/"
+          "date": "2026-12-19",
+          "headline": "Anthropicがテキサス州ラボックのデータセンターセキュリティオペレーション求人を公開",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514023008"
         },
         {
-          "date": "2026-12-18",
-          "headline": "AnthropicがデータセンターOTおよび物理セキュリティ担当エンジニアの求人を開始",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008"
+          "date": "2026-12-19",
+          "headline": "anthropic Python SDK v2.23.0 リリース",
+          "url": "https://pypi.org/project/anthropic/2.23.0/"
         }
       ]
     },
@@ -345,11 +359,6 @@
       "subject": "OpenAI",
       "events": [
         {
-          "date": "2026-12-08",
-          "headline": "openai Python SDK v3.66.0 リリース",
-          "url": "https://pypi.org/project/openai/3.66.0/"
-        },
-        {
           "date": "2026-12-12",
           "headline": "OpenAIがPython SDKバージョン3.68.0を公開",
           "url": "https://pypi.org/project/openai/3.68.0/"
@@ -363,6 +372,11 @@
           "date": "2026-12-17",
           "headline": "OpenAIが公式Python SDKバージョン3.72.0をPyPIで公開",
           "url": "https://pypi.org/project/openai/3.72.0/"
+        },
+        {
+          "date": "2026-12-19",
+          "headline": "openai Python SDK v3.74.1 リリース",
+          "url": "https://pypi.org/project/openai/3.74.1/"
         }
       ]
     },
@@ -393,6 +407,41 @@
     }
   ],
   "records": [
+    {
+      "id": "2026-12-19-r08",
+      "date": "2026-12-19",
+      "headline": "anthropic Python SDK v2.23.0 リリース",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/anthropic/2.23.0/"
+    },
+    {
+      "id": "2026-12-19-r07",
+      "date": "2026-12-19",
+      "headline": "openai Python SDK v3.74.1 リリース",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/openai/3.74.1/"
+    },
+    {
+      "id": "2026-12-19-r06",
+      "date": "2026-12-19",
+      "headline": "Anthropicがテキサス州ラボックのデータセンターセキュリティオペレーション求人を公開",
+      "certainty": "confirmed",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514023008"
+    },
+    {
+      "id": "2026-12-19-r05",
+      "date": "2026-12-19",
+      "headline": "AnthropicがOrder Management Leadの求人を公開",
+      "certainty": "confirmed",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514362008"
+    },
+    {
+      "id": "2026-12-19-r04",
+      "date": "2026-12-19",
+      "headline": "AnthropicがFinancial Controls & Governanceの求人を公開",
+      "certainty": "confirmed",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514347008"
+    },
     {
       "id": "2026-12-18-r01",
       "date": "2026-12-18",
@@ -441,42 +490,7 @@
       "headline": "anthropicがScaled Adoption Managerの求人を公開",
       "certainty": "confirmed",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510792008"
-    },
-    {
-      "id": "2026-12-16-r03",
-      "date": "2026-12-16",
-      "headline": "google-genai Python SDK v3.9.0 リリース",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/google-genai/3.9.0/"
-    },
-    {
-      "id": "2026-12-16-r02",
-      "date": "2026-12-16",
-      "headline": "anthropic Python SDK v2.21.0 リリース",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/anthropic/2.21.0/"
-    },
-    {
-      "id": "2026-12-16-r01",
-      "date": "2026-12-16",
-      "headline": "openai Python SDK v3.69.1 リリース",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/openai/3.69.1/"
-    },
-    {
-      "id": "2026-12-13-r02",
-      "date": "2026-12-13",
-      "headline": "UCバークレー等の研究陣がAIモデル自己開発評価ベンチマークMini-Frontier-Labを発表",
-      "certainty": "confirmed",
-      "url": "https://arxiv.org/abs/2612.17333v1"
-    },
-    {
-      "id": "2026-12-13-r01",
-      "date": "2026-12-13",
-      "headline": "vLLMがv0.35.0を公開、次世代GPU対応とKimi K3.1 Pro推論を最適化",
-      "certainty": "confirmed",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
     }
   ],
-  "record_count": 446
+  "record_count": 451
 }
