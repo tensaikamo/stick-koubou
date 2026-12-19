@@ -11859,5 +11859,200 @@
       "2026-12-12-r03",
       "2026-12-12-r01"
     ]
+  },
+  {
+    "id": "2026-12-19-r01",
+    "created_at": "2026-12-19T09:50:06.633858+09:00",
+    "headline": "RadNet, Inc. SEC 8-K filing",
+    "what_happened": "RadNet, Inc.に関するSEC 8-Kの提出情報が公開された。body_fetched=falseのため、詳細はタイトルおよび検索メタデータのみに基づく。",
+    "background": "米国の上場企業が重要な決定や財務状況の変化をSECに報告するための8-K書類の検索結果。",
+    "changed": "RadNetに関する特定の適時開示情報がSECのシステム上に登録された。",
+    "certainty": "reported",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://www.sec.gov/edgar/search/#/q=artificial%20intelligence",
+      "title": "[SEC 8-K] RadNet, Inc.  (RDNT)  (CIK 0000790526)",
+      "hn_score": 0,
+      "name": "SEC",
+      "tier": 1
+    },
+    "body_fetched": false,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
+  },
+  {
+    "id": "2026-12-19-r02",
+    "created_at": "2026-12-19T09:50:06.633858+09:00",
+    "headline": "Artificial Intelligence Technology Solutions Inc. SEC 8-K filing",
+    "what_happened": "Artificial Intelligence Technology Solutions Inc.に関するSEC 8-K書類が公開された。body_fetched=falseのためタイトルのみに基づく。",
+    "background": "AITXによるSECへの定期あるいは臨時の適時開示情報の登録。",
+    "changed": "同社に関する新しい開示書類がSECデータベースにインデックスされた。",
+    "certainty": "reported",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://www.sec.gov/edgar/search/#/q=artificial%20intelligence",
+      "title": "[SEC 8-K] Artificial Intelligence Technology Solutions Inc.  (AITX, AITXD)  (CIK 0001498148)",
+      "hn_score": 0,
+      "name": "SEC",
+      "tier": 1
+    },
+    "body_fetched": false,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
+  },
+  {
+    "id": "2026-12-19-r03",
+    "created_at": "2026-12-19T09:50:06.633858+09:00",
+    "headline": "Artificial Intelligence Technology Solutions Inc. additional SEC filing",
+    "what_happened": "AITXに関する追加のSEC 8-K書類が公開された。body_fetched=falseのためタイトルのみに基づく。",
+    "background": "同社の継続的な適時開示の記録。",
+    "changed": "追加の開示データが記録された。",
+    "certainty": "reported",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://www.sec.gov/edgar/search/#/q=artificial%20intelligence",
+      "title": "[SEC 8-K] Artificial Intelligence Technology Solutions Inc.  (AITX)  (CIK 0001498148)",
+      "hn_score": 0,
+      "name": "SEC",
+      "tier": 1
+    },
+    "body_fetched": false,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
+  },
+  {
+    "id": "2026-12-19-r04",
+    "created_at": "2026-12-19T09:50:06.633858+09:00",
+    "headline": "AnthropicがFinancial Controls & Governanceの求人を公開",
+    "what_happened": "Anthropicは、コーポレートコントローラーシップ部門のFinancial Controls & Governanceリードの求人を公開した。記事本文によれば、SOX 404コンプライアンスの構築に向けて内部統制の設計やSOCレポートの取得、外部監査人対応を担う役割とされる。サンフランシスコおよびシアトル勤務のポジションである。",
+    "background": "急速に事業を拡大するAI企業が、上場準備や内部統制強化のためにコーポレートガバナンス人材を採用する動き。",
+    "changed": "SOX法対応や内部統制構築を主導する専任リーダーの採用活動が表面化した。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514347008",
+      "title": "[新規求人] anthropic: Financial Controls & Governance, Corporate Controllership (San Francisco, CA; Seattle, WA)",
+      "hn_score": 0,
+      "name": "求人:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-18-r01",
+      "2026-12-17-r03",
+      "2026-12-17-r01",
+      "2026-12-16-r04",
+      "2026-12-16-r02",
+      "2026-12-12-r03"
+    ]
+  },
+  {
+    "id": "2026-12-19-r05",
+    "created_at": "2026-12-19T09:50:06.633858+09:00",
+    "headline": "AnthropicがOrder Management Leadの求人を公開",
+    "what_happened": "Anthropicは、オーダーマネジメントチームのリード職の求人を公開した。直接販売およびAWS、GCP、Azureなどのクラウドマーケットプレイス経由の受注からプロビジョニング、正確な請求までのプロセスの自動化やプラットフォーム管理を担う。",
+    "background": "クラウドマーケットプレイスを通じた企業向け売上の急増に伴う、受注から請求までの業務フローの自動化と拡張。",
+    "changed": "契約管理やマーケットプレイス連携のオペレーションを統括する専門人材の募集が開始された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514362008",
+      "title": "[新規求人] anthropic: Order Management Lead (San Francisco, CA; Seattle, WA)",
+      "hn_score": 0,
+      "name": "求人:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-18-r01",
+      "2026-12-17-r03",
+      "2026-12-17-r01",
+      "2026-12-16-r04",
+      "2026-12-16-r02",
+      "2026-12-12-r03"
+    ]
+  },
+  {
+    "id": "2026-12-19-r06",
+    "created_at": "2026-12-19T09:50:06.633858+09:00",
+    "headline": "Anthropicがテキサス州ラボックのデータセンターセキュリティオペレーション求人を公開",
+    "what_happened": "Anthropicは、テキサス州ラボックの高セキュリティデータセンターキャンパスにおけるサイトリードの求人を公開した。常駐警備員の指揮やデータセンターチーム、建設パートナーとのセキュリティ計画の調整を単独担当者として遂行する。",
+    "background": "AIフロンティア企業による大規模インフラ投資と、それに伴う物理セキュリティ拠点の直接管理体制の構築。",
+    "changed": "テキサス州ラボックのデータセンター拠点における物理セキュリティの専任責任者の配置が決定した。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514023008",
+      "title": "[新規求人] anthropic: Site Lead, Data Center Security Operations (Lubbock, Texas)",
+      "hn_score": 0,
+      "name": "求人:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-18-r01",
+      "2026-12-17-r03",
+      "2026-12-17-r01",
+      "2026-12-16-r04",
+      "2026-12-16-r02",
+      "2026-12-12-r03"
+    ]
+  },
+  {
+    "id": "2026-12-19-r07",
+    "created_at": "2026-12-19T09:50:06.633858+09:00",
+    "headline": "openai Python SDK v3.74.1 リリース",
+    "what_happened": "PyPIにおいて、OpenAIの公式Pythonライブラリのバージョン3.74.1がリリースされた。Python 3.10以上を対象とし、HTTPXをベースにした同期・非同期クライアントを提供する。",
+    "background": "OpenAIのAPIを利用する開発者向け公式SDKの継続的なバージョンアップ。",
+    "changed": "Python SDKのバージョンが3.74.1に更新された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/openai/3.74.1/",
+      "title": "openai Python SDK v3.74.1 リリース",
+      "hn_score": 0,
+      "name": "PyPI:openai",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-17-r02",
+      "2026-12-16-r01",
+      "2026-12-12-r02",
+      "2026-12-08-r01",
+      "2026-12-06-r01",
+      "2026-12-04-r04"
+    ]
+  },
+  {
+    "id": "2026-12-19-r08",
+    "created_at": "2026-12-19T09:50:06.633858+09:00",
+    "headline": "anthropic Python SDK v2.23.0 リリース",
+    "what_happened": "PyPIにおいてAnthropicの公式Python SDK v2.23.0が登録されたが、本文の取得時にクライアントチャレンジエラーが発生し詳細の確認が制限されている。",
+    "background": "Anthropic APIを利用するための公式Pythonライブラリの更新。",
+    "changed": "SDKのバージョン番号が2.23.0としてPyPI上に登録された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/anthropic/2.23.0/",
+      "title": "anthropic Python SDK v2.23.0 リリース",
+      "hn_score": 0,
+      "name": "PyPI:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-18-r01",
+      "2026-12-17-r03",
+      "2026-12-17-r01",
+      "2026-12-16-r04",
+      "2026-12-16-r02",
+      "2026-12-12-r03"
+    ]
   }
 ]

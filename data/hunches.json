@@ -3752,5 +3752,45 @@
     "model": "gemini-3.8-flash",
     "schema_version": "1",
     "generator_ver": "v1"
+  },
+  {
+    "id": "2026-12-19-h01",
+    "created_at": "2026-12-19T09:50:06.633858+09:00",
+    "based_on": [
+      "2026-12-19-r04"
+    ],
+    "prose": "AnthropicがSOX法対応を見据えた財務ガバナンス人材の採用を始めた動きは、内部管理体制の構築が加速していることを示している。しかし短期的な14日という窓口において、公式ニュースルームがガバナンス体制や内部統制の進捗に関するプレスリリースを出す頻度は低い。過去の実績や基準率を考慮すると、この種の組織体制の変更に伴う発表は内部処理に留まりやすく、短期間で外部向けの大きな発表に直結しないケースが大半である。",
+    "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいてSOX法対応や財務ガバナンスに関する新しい公式発表を行わない",
+    "subject": "Anthropic",
+    "resolution": {
+      "source": "https://www.anthropic.com/news",
+      "check_query": "Anthropic news SOX financial controls governance",
+      "decider": "Anthropicの公式ニュースルームにおいて、SOX法対応、内部監査、または財務ガバナンスの体制構築に関する公式発表が掲載された場合を的中とする"
+    },
+    "deadline": "2027-01-02",
+    "confidence": 0.7,
+    "base_rate": 0.85,
+    "base_rate_class": "AI企業が採用活動の開始から14日以内に内部管理・SOX対応の進捗を公式ニュースで発表する頻度",
+    "confidence_why": "採用告知自体は確認されたが、管理部門の立ち上げ初期段階で外部発表を行う基準率は低いため、起きない方に寄せて確度を調整した",
+    "counter": "採用の進捗が対外的なPRやセキュリティ・信頼性アピールの一環として前倒しでプレスリリースされる可能性",
+    "indicators": [
+      {
+        "sign": "Anthropic公式ニュースルームに新たなプレスリリースが掲載される",
+        "dir": "kill"
+      },
+      {
+        "sign": "採用ページから該当の求人情報が削除され、募集が終了する",
+        "dir": "confirm"
+      }
+    ],
+    "signals": [],
+    "status": "pending",
+    "resolved_at": null,
+    "result": null,
+    "evidence": null,
+    "rejected": [],
+    "model": "gemini-3.5-flash-lite",
+    "schema_version": "1",
+    "generator_ver": "v1"
   }
 ]
