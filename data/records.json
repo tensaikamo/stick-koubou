@@ -12054,5 +12054,59 @@
       "2026-12-16-r02",
       "2026-12-12-r03"
     ]
+  },
+  {
+    "id": "2026-12-20-r01",
+    "created_at": "2026-12-20T08:58:04.010712+09:00",
+    "headline": "AnthropicがサプライチェーンとWorkdayを接続する財務システムエンジニアの採用を開始",
+    "what_happened": "Anthropicはサンフランシスコ本社向けに「Finance Systems Integration Engineer」の募集を開始した。サプライヤーや3PL、貨物フォワーダーとWorkday Financials間を接続するB2B統合基盤およびiPaaSの構築・運用を主務とする。募集要項ではSOX法準拠の監査性担保や、同社のAI開発ツール「Claude Code」を用いた開発が明記されている。",
+    "background": "AI企業が自前のハードウェア調達やデータセンターインフラの急速な拡張を進める際、発注書・出荷通知・請求書などのサプライチェーン調達フローをERP（Workday Financials等）と緊密に連携させ、財務統制を敷く体制構築が必要になる。",
+    "changed": "Anthropicが物理インフラ調達およびサプライチェーン管理を外部委託任せにせず、社内ERPとB2B直結させてSOX準拠の統制下へ組み込む段階に入ったことが募集要件から示された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008",
+      "title": "[新規求人] anthropic: Finance Systems Integration Engineer (San Francisco, CA)",
+      "hn_score": 0,
+      "name": "求人:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": [
+      "2026-12-19-r08",
+      "2026-12-19-r06",
+      "2026-12-19-r05",
+      "2026-12-19-r04",
+      "2026-12-18-r01",
+      "2026-12-17-r03"
+    ]
+  },
+  {
+    "id": "2026-12-20-r02",
+    "created_at": "2026-12-20T08:58:04.010712+09:00",
+    "headline": "GoogleがGenAI Python SDKのバージョン3.12.0をPyPIに公開",
+    "what_happened": "Googleは公式のGenAI Python SDK「google-genai」のバージョン3.12.0をPyPIで公開した。ドキュメント上ではGemini Developer APIおよびGemini Platform API双方へのインターフェースを提供し、新規コード向けにInteractions APIの利用を推奨している。",
+    "background": "GoogleはGemini向けのAPIクライアントを統合・刷新しており、従来のgoogle-generativeaiとは別に新設計のgoogle-genaiパッケージの更新を継続している。",
+    "changed": "Google GenAI Python SDKの公式最新版が3.12.0に更新された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/google-genai/3.12.0/",
+      "title": "google-genai Python SDK v3.12.0 リリース",
+      "hn_score": 0,
+      "name": "PyPI:google-genai",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": [
+      "2026-12-17-r04",
+      "2026-12-16-r03",
+      "2026-12-08-r03",
+      "2026-12-04-r06",
+      "2026-11-24-r03",
+      "2026-11-17-r04"
+    ]
   }
 ]
