@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 09:53",
+  "updated_at": "2026-12-20 09:02",
   "score": {
     "hit": 27,
     "miss": 28,
@@ -16,7 +16,7 @@
   },
   "next_due": {
     "date": "2026-12-20",
-    "days": 1
+    "days": 0
   },
   "decided": [
     {
@@ -238,7 +238,7 @@
       "status": "pending",
       "alert": false,
       "counter": "求人は運用拡大のための追加採用に過ぎず、主要機能の開発は既に水面下で完了しており、突発的に新機能ローンチが発表される展開。",
-      "evidence": "",
+      "evidence": "判定先の公式ブログにアクセスできず、該当する発表の有無を確認する十分な証拠が得られないため。",
       "signals": []
     },
     {
@@ -310,11 +310,6 @@
       "events": [
         {
           "date": "2026-12-19",
-          "headline": "AnthropicがFinancial Controls & Governanceの求人を公開",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514347008"
-        },
-        {
-          "date": "2026-12-19",
           "headline": "AnthropicがOrder Management Leadの求人を公開",
           "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514362008"
         },
@@ -327,6 +322,11 @@
           "date": "2026-12-19",
           "headline": "anthropic Python SDK v2.23.0 リリース",
           "url": "https://pypi.org/project/anthropic/2.23.0/"
+        },
+        {
+          "date": "2026-12-20",
+          "headline": "AnthropicがサプライチェーンとWorkdayを接続する財務システムエンジニアの採用を開始",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008"
         }
       ]
     },
@@ -384,11 +384,6 @@
       "subject": "Google",
       "events": [
         {
-          "date": "2026-12-04",
-          "headline": "google-genai Python SDK v3.7.0のリリース",
-          "url": "https://pypi.org/project/google-genai/3.7.0/"
-        },
-        {
           "date": "2026-12-08",
           "headline": "google-genai Python SDK v3.8.0 リリース",
           "url": "https://pypi.org/project/google-genai/3.8.0/"
@@ -402,11 +397,30 @@
           "date": "2026-12-17",
           "headline": "GoogleがGenAI Python SDKバージョン3.11.1を公開",
           "url": "https://pypi.org/project/google-genai/3.11.1/"
+        },
+        {
+          "date": "2026-12-20",
+          "headline": "GoogleがGenAI Python SDKのバージョン3.12.0をPyPIに公開",
+          "url": "https://pypi.org/project/google-genai/3.12.0/"
         }
       ]
     }
   ],
   "records": [
+    {
+      "id": "2026-12-20-r02",
+      "date": "2026-12-20",
+      "headline": "GoogleがGenAI Python SDKのバージョン3.12.0をPyPIに公開",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/google-genai/3.12.0/"
+    },
+    {
+      "id": "2026-12-20-r01",
+      "date": "2026-12-20",
+      "headline": "AnthropicがサプライチェーンとWorkdayを接続する財務システムエンジニアの採用を開始",
+      "certainty": "confirmed",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008"
+    },
     {
       "id": "2026-12-19-r08",
       "date": "2026-12-19",
@@ -476,21 +490,7 @@
       "headline": "OpenAIが公式Python SDKバージョン3.72.0をPyPIで公開",
       "certainty": "confirmed",
       "url": "https://pypi.org/project/openai/3.72.0/"
-    },
-    {
-      "id": "2026-12-17-r01",
-      "date": "2026-12-17",
-      "headline": "AnthropicがSOX法対応および内部監査担当の企業会計ポジションを募集開始",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513054008"
-    },
-    {
-      "id": "2026-12-16-r04",
-      "date": "2026-12-16",
-      "headline": "anthropicがScaled Adoption Managerの求人を公開",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510792008"
     }
   ],
-  "record_count": 451
+  "record_count": 453
 }
