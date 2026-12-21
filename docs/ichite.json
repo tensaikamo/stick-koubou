@@ -1,164 +1,162 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "OpenAI依存のAPI呼出をどの格安モデルへ逃がすか？",
-    "UI囲い込みに対抗し自前表示部品をどこに差し込むか？",
-    "推論費8割減で浮いた資金をどの機能強化に再投資するか？"
+    "外線APIを切断し自前の画面保存コードを今夜コミットするか？",
+    "OpenRouterのDeepSeekに780円投じバッチ化を試すか？",
+    "外部UI依存を捨て単一HTMLで完結する機能を何にするか？"
   ],
   "moves": [
     {
-      "t": "API呼出先を環境変数で切替可能に改修する",
-      "why": "MoonshotやGLM等のAPI値下げを即座に取り込み、推論コストを即日削減するため。",
+      "t": "Web保存JSをGitHubで即反映する",
+      "why": "UI環境囲い込みに対抗し通信不要なローカル動的描画を成立させるため",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.85,
+      "success_p_min": 0.7,
+      "success_p_max": 0.95,
+      "success_why": "SafariからGitHub編集画面を開き単一ファイル保存する作業はiPhone単体で再現性が確認済みのため",
+      "value_score": 4,
+      "learning_value": 3,
+      "time_minutes": 15,
+      "payback_days": 0,
+      "outcome": "localStorage保存機能を含むindex.htmlがGitHub Pagesに反映完了",
+      "category": "build",
+      "terminal": false,
+      "impact_min": 0.1,
+      "impact_max": 0.25,
+      "impact_why": "外部サーバー依存を断ち切る単一ファイル化の基盤となるため",
+      "evidence_ids": [
+        "2026-10-12-r02"
+      ],
+      "assumptions": [
+        "既存のGitHubリポジトリとGitHub Pagesが稼働していること"
+      ],
+      "disconfirm": "GitHub PagesでlocalStorageへの書き込みがブラウザ制約で遮断される場合",
+      "continue_if": "コミット後にSafariのリロードでデータ保持が確認できた場合",
+      "stop": "iOSのSafari設定起因でローカル保存APIが一切機能しない場合"
+    },
+    {
+      "t": "OpenRouterに小額課金しKey発行",
+      "why": "DeepSeekバッチAPI値下げの恩恵を受け夜間処理基盤を確保するため",
+      "cost_min": 780,
+      "cost_max": 1000,
+      "loss_max": 1000,
+      "success_p": 0.8,
+      "success_p_min": 0.65,
+      "success_p_max": 0.9,
+      "success_why": "Web画面からのクレジットカードチャージは5分以内で完了し即時反映されるため",
+      "value_score": 3,
+      "learning_value": 3,
+      "time_minutes": 10,
+      "payback_days": 14,
+      "outcome": "残高5ドル以上がチャージされたOpenRouterのAPIキー取得",
+      "category": "buy",
+      "terminal": false,
+      "impact_min": 0.05,
+      "impact_max": 0.15,
+      "impact_why": "外部生成コストを従来の5分の1に圧縮する前提条件となるため",
+      "evidence_ids": [
+        "2026-07-22-r01"
+      ],
+      "assumptions": [
+        "iPhoneのSafari上で決済認証が正常に通過すること"
+      ],
+      "disconfirm": "OpenRouterの最低チャージ額が10ドル以上に急遽引き上げられた場合",
+      "continue_if": "少額クレジットが反映されテストリクエストが通る場合",
+      "stop": "決済失敗または最低入金額が予算780円を大幅に超過する場合"
+    },
+    {
+      "t": "DeepSeek固定通信をアプリへ組み込む",
+      "why": "テキスト生成コストを極小化しローカルアプリから夜間バッチを叩くため",
+      "cost_min": 0,
+      "cost_max": 300,
+      "loss_max": 300,
+      "success_p": 0.6,
+      "success_p_min": 0.45,
+      "success_p_max": 0.75,
+      "success_why": "Fetch APIによるエンドポイント呼び出しは単一スクリプトで記述可能なため",
+      "value_score": 4,
+      "learning_value": 4,
+      "time_minutes": 25,
+      "payback_days": 7,
+      "outcome": "DeepSeek-V3を呼ぶFetchスクリプトが追加されたコミット",
+      "category": "build",
+      "terminal": false,
+      "impact_min": 0.1,
+      "impact_max": 0.2,
+      "impact_why": "自前ツール内で最安値推論を自動実行できるようになるため",
+      "evidence_ids": [
+        "2026-07-24-r01"
+      ],
+      "assumptions": [
+        "取得済みのAPIキーをフロントエンドから安全に扱えるプロキシまたは直打ち環境があること"
+      ],
+      "disconfirm": "CORS制約によりクライアント側Safariからの直接呼出が遮断される場合",
+      "continue_if": "テスト送信でステータスコード200が返りテキストが生成された場合",
+      "stop": "CORS回避のために別サーバー構築が必須となり静的環境で動かない場合"
+    },
+    {
+      "t": "UI生成プロンプトをアプリに事前登録",
+      "why": "OpenAIのサーバー囲い込みに頼らず手元で軽量UIコードを即時出力させるため",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
       "success_p": 0.75,
       "success_p_min": 0.6,
       "success_p_max": 0.85,
-      "success_why": "GitHubのWebエディタ上で環境変数読み出し処理を1ファイル書き換えるだけで完結するため。",
-      "value_score": 4,
-      "learning_value": 4,
+      "success_why": "プロンプトテンプレートを静的JS内に埋め込む作業はiPhoneテキスト編集で完結するため",
+      "value_score": 3,
+      "learning_value": 3,
       "time_minutes": 20,
       "payback_days": 0,
-      "outcome": "APIエンドポイントとキーを環境変数で切り替え可能なコードのGitHubコミット",
+      "outcome": "単機能UI生成用システムプロンプト定義を含むコードの保存",
       "category": "build",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.25,
-      "impact_why": "推論プロバイダのロックインを解除しコスト主導権を握る必須基盤となるため。",
-      "evidence_ids": [
-        "2026-12-19-r07",
-        "2026-12-13-r01"
-      ],
-      "assumptions": [
-        "既存のWebアプリがOpenAI互換のエンドポイント切替に対応可能な構成であること"
-      ],
-      "disconfirm": "主要格安モデルがOpenAI互換の入出力仕様をサポートしていない場合",
-      "continue_if": "コミット後にリポジトリのCIやプレビューデプロイが正常終了した場合",
-      "stop": "コード構文エラーが解消できず既存の呼び出し処理が壊れた場合"
-    },
-    {
-      "t": "OpenRouterの5ドル枠に課金しキー発行する",
-      "why": "値下げされたKimiやGLMへのルーティング導線を即座に確保するため。",
-      "cost_min": 800,
-      "cost_max": 1000,
-      "loss_max": 1000,
-      "success_p": 0.85,
-      "success_p_min": 0.7,
-      "success_p_max": 0.95,
-      "success_why": "Safari上で決済を完了しAPIキーを発行する定型手順であり技術的障壁が極めて低いため。",
-      "value_score": 4,
-      "learning_value": 3,
-      "time_minutes": 10,
-      "payback_days": 14,
-      "outcome": "OpenRouterの有効化されたAPIキーとクレジット残高",
-      "category": "buy",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.2,
-      "impact_why": "格安推論モデルへ即座にアクセス可能な実行権限を得られるため。",
-      "evidence_ids": [
-        "2026-12-13-r01"
-      ],
-      "assumptions": [
-        "対象モデルがOpenRouter経由で利用可能であること"
-      ],
-      "disconfirm": "目的の中国勢格安モデルがプラットフォーム側で提供終了している場合",
-      "continue_if": "残高反映後にテスト呼出が即時成功した場合",
-      "stop": "決済失敗またはサービス側のアカウント停止が発生した場合"
-    },
-    {
-      "t": "動的UI用の軽量JSON表示部品を作成する",
-      "why": "OpenAIのUI規格囲い込みを回避し、最安モデルのJSON出力を自前描画するため。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.7,
-      "success_p_min": 0.55,
-      "success_p_max": 0.8,
-      "success_why": "ChatGPTに単一のReact/HTMLコンポーネントを生成させGitHubに配置するだけで済むため。",
-      "value_score": 4,
-      "learning_value": 4,
-      "time_minutes": 25,
-      "payback_days": 0,
-      "outcome": "構造化JSONを解釈して即時描画するコンポーネントファイルのコミット",
-      "category": "build",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.25,
-      "impact_why": "特定プロバイダに依存しない独自の描画レイヤーを確立できるため。",
-      "evidence_ids": [
-        "2026-12-19-r07"
-      ],
-      "assumptions": [
-        "モデル側が指定スキーマに従ったJSONを安定して返却できること"
-      ],
-      "disconfirm": "描画処理が複雑化しiPhone単体での保守が困難と判明した場合",
-      "continue_if": "ダミーJSONを流し込んで画面崩れなく描画が成立した場合",
-      "stop": "コンポーネントの依存関係が肥大化しビルドエラーが解消しない場合"
-    },
-    {
-      "t": "格安モデル経由のJSON出力精度を実測する",
-      "why": "ダンピングモデルの実用性を確認し、本番投入できるか判断するため。",
-      "cost_min": 50,
-      "cost_max": 100,
-      "loss_max": 100,
-      "success_p": 0.65,
-      "success_p_min": 0.5,
-      "success_p_max": 0.75,
-      "success_why": "SafariからOpenRouter等のテスト画面で同一プロンプトを3回投げパース結果を確かめるだけだから。",
-      "value_score": 3,
-      "learning_value": 5,
-      "time_minutes": 15,
-      "payback_days": 7,
-      "outcome": "格安モデルのJSONパース成功率とレイテンシの記録ログ",
-      "category": "research",
       "terminal": false,
       "impact_min": 0.05,
       "impact_max": 0.15,
-      "impact_why": "推論品質の劣化リスクを最小損失で数値化できるため。",
+      "impact_why": "入力に対するUI構築の応答精度を直接安定させるため",
       "evidence_ids": [
-        "2026-12-13-r01"
+        "2026-10-12-r02"
       ],
       "assumptions": [
-        "格安モデルが指定した構造化フォーマットを理解できること"
+        "ChatGPT生成の単一コンポーネント用指示文が手元にあること"
       ],
-      "disconfirm": "指定スキーマの無視やJSON破損が50%以上の確率で発生する場合",
-      "continue_if": "3回中2回以上正常なJSONが返却され遅延が許容範囲内である場合",
-      "stop": "連続して文法崩れが発生しスキーマ強制が機能しない場合"
+      "disconfirm": "モデル出力がHTMLマークダウンの枠を出ず動的描画用DOMパースに失敗する場合",
+      "continue_if": "生成されたHTMLコード断片がinnerHTMLで正常にレンダリングされた場合",
+      "stop": "出力構文エラーが頻発し手動修正なしでは動作しない場合"
     },
     {
-      "t": "CloudflareWorkersでプロキシ層を作る",
-      "why": "APIキーを秘匿しつつ障害時に別プロバイダへ自動フォールバックさせるため。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.6,
-      "success_p_min": 0.45,
-      "success_p_max": 0.7,
-      "success_why": "Cloudflareダッシュボード上のWebエディタで軽量なルーティングJSを保存・デプロイできるため。",
-      "value_score": 4,
-      "learning_value": 5,
-      "time_minutes": 25,
-      "payback_days": 0,
-      "outcome": "リクエストを別モデルへ振り分けるルーティング用Workerエンドポイント",
-      "category": "build",
+      "t": "Claude有料版で過剰拒絶の挙動を計測",
+      "why": "Anthropicのフィルタ緩和予測に基づき手持ちアプリの特定スクリプトをテストするため",
+      "cost_min": 3000,
+      "cost_max": 3500,
+      "loss_max": 3500,
+      "success_p": 0.5,
+      "success_p_min": 0.35,
+      "success_p_max": 0.65,
+      "success_why": "月額サブスクリプションで公式Proプランの最新ガードレール挙動をSafariから直に比較できるため",
+      "value_score": 3,
+      "learning_value": 4,
+      "time_minutes": 20,
+      "payback_days": 30,
+      "outcome": "拒絶されたスクリプト5件のプロンプトと応答ログの保存",
+      "category": "review",
       "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.25,
-      "impact_why": "プロバイダ側の障害や価格変更に左右されない耐久性を獲得できるため。",
+      "impact_min": 0.05,
+      "impact_max": 0.1,
+      "impact_why": "将来の規制緩和時に投入するコード資産の選別ができるため",
       "evidence_ids": [
-        "2026-12-17-r02",
-        "2026-12-13-r01"
+        "2026-12-21-r01"
       ],
       "assumptions": [
-        "Cloudflare Workersの無料枠で十分なリクエスト数を処理できること"
+        "Proアカウントを契約可能なクレジットカード残枠があること"
       ],
-      "disconfirm": "ルーティング処理によるオーバーヘッドで許容遅延時間を超過する場合",
-      "continue_if": "テストリクエストが正常に指定プロバイダへ転送された場合",
-      "stop": "Workerの設定がSafari上で操作不能またはデプロイ失敗を繰り返す場合"
+      "disconfirm": "全テストプロンプトが警告なしで完全に通過しフィルタ検証にならない場合",
+      "continue_if": "境界線上のコード生成で拒絶レスポンスの明確なパターンが抽出できた場合",
+      "stop": "全プロンプトが無条件で拒絶され差分分析が不可能な場合"
     }
   ],
-  "kan": "OpenAIは今後60日以内に、Intelligent UIを支える動的コンポーネント生成用の標準スキーマ仕様をAPI開発者向けに公開すると見る。"
+  "kan": "Anthropicは今後45日以内に、特定専門コードに対する過剰拒絶フィルタのしきい値を引き下げるサイレント修正を適用すると見る。"
 }

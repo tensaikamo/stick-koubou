@@ -1,24 +1,38 @@
 {
-  "updated_at": "2026-12-20 09:02",
+  "updated_at": "2026-12-21 09:45",
   "score": {
-    "hit": 27,
+    "hit": 28,
     "miss": 28,
-    "total": 55,
-    "rate": 0.4909090909090909,
-    "pending": 6,
-    "brier": 0.2907848181818183,
-    "brier_n": 55,
-    "brier_initial": 0.30271090909090914,
+    "total": 56,
+    "rate": 0.5,
+    "pending": 5,
+    "brier": 0.2877797321428572,
+    "brier_n": 56,
+    "brier_initial": 0.29949285714285717,
     "baseline": {
       "always50": 0.25,
       "always50_note": "常に50%と答えた場合の値。問題セットに依らず一定なので直接比較できる"
     }
   },
   "next_due": {
-    "date": "2026-12-20",
-    "days": 0
+    "date": "2027-01-02",
+    "days": 12
   },
   "decided": [
+    {
+      "id": "2026-12-07-h01",
+      "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいてClaude Appsに関する新たな外部連携パートナープログラムのローンチを発表しない。",
+      "subject": "Anthropic",
+      "deadline": "2026-12-21",
+      "confidence": 0.65,
+      "initial_confidence": null,
+      "result": "hit",
+      "status": "resolved",
+      "alert": false,
+      "counter": "既に水面下で連携の準備が完了しており、採用と同時にプレスリリースが打たれるケースが存在すること。",
+      "evidence": "2026年12月7日から21日までのAnthropic公式ニュースルームには、Claude Appsに関する新パートナープログラム等の発表は掲載されていないため、的中条件を満たしている。",
+      "signals": []
+    },
     {
       "id": "2026-11-25-h01",
       "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいて新しいサイバーセキュリティ製品の提供開始を発表しない",
@@ -190,26 +204,6 @@
       "counter": "TSMC等の主要半導体企業との戦略的提携がすでに内定しており、営業求人の公開と連動して近日中に公式パートナーシップ発表が行われる可能性",
       "evidence": "2026年10月25日以降にAnthropic公式ニュースルームに公開された記事の一覧および要約内に「Taiwan」を含む記事は確認されず、的中条件を満たした。",
       "signals": []
-    },
-    {
-      "id": "2026-10-23-h01",
-      "claim": "Anthropicは今後21日以内に、公式ニュースルームにおいて、非営利組織向け支援プログラム『Claude for Nonprofits』の正式提供または一般受付の開始を発表しない。",
-      "subject": "Anthropic",
-      "deadline": "2026-11-13",
-      "confidence": 0.906,
-      "initial_confidence": 0.86,
-      "result": "hit",
-      "status": "resolved",
-      "alert": false,
-      "counter": "採用決定を待たず、既存のGTMチーム主導で事前登録やパートナー募集の告知をニュースルームで先行公開するケース",
-      "evidence": "期日(2026-11-13)までにAnthropic公式ニュースルーム(anthropic.com/news)を確認したところ、『Claude for Nonprofits』の正式提供や一般受付の開始を告げる記事は掲載されておらず、予測は的中した。",
-      "signals": [
-        {
-          "date": "2026-10-23",
-          "dir": "confirm",
-          "why": "Anthropicの採用情報に「Partner Enablement Lead, Beneficial Deployments」の募集が掲載されたことが確認されたため。"
-        }
-      ]
     }
   ],
   "pending": [
@@ -238,21 +232,7 @@
       "status": "pending",
       "alert": false,
       "counter": "求人は運用拡大のための追加採用に過ぎず、主要機能の開発は既に水面下で完了しており、突発的に新機能ローンチが発表される展開。",
-      "evidence": "判定先の公式ブログにアクセスできず、該当する発表の有無を確認する十分な証拠が得られないため。",
-      "signals": []
-    },
-    {
-      "id": "2026-12-07-h01",
-      "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいてClaude Appsに関する新たな外部連携パートナープログラムのローンチを発表しない。",
-      "subject": "Anthropic",
-      "deadline": "2026-12-21",
-      "confidence": 0.65,
-      "initial_confidence": null,
-      "result": null,
-      "status": "pending",
-      "alert": false,
-      "counter": "既に水面下で連携の準備が完了しており、採用と同時にプレスリリースが打たれるケースが存在すること。",
-      "evidence": "",
+      "evidence": "判定先である公式ブログのページにアクセスできず、当該記事の公開有無を確認するための十分な証拠が得られないため。",
       "signals": []
     },
     {
@@ -310,11 +290,6 @@
       "events": [
         {
           "date": "2026-12-19",
-          "headline": "AnthropicがOrder Management Leadの求人を公開",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514362008"
-        },
-        {
-          "date": "2026-12-19",
           "headline": "Anthropicがテキサス州ラボックのデータセンターセキュリティオペレーション求人を公開",
           "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514023008"
         },
@@ -327,6 +302,11 @@
           "date": "2026-12-20",
           "headline": "AnthropicがサプライチェーンとWorkdayを接続する財務システムエンジニアの採用を開始",
           "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008"
+        },
+        {
+          "date": "2026-12-21",
+          "headline": "Anthropicがモデル重み保護用マイクロハイパーバイザー開発のエンジニア求人を開始",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008"
         }
       ]
     },
@@ -408,6 +388,13 @@
   ],
   "records": [
     {
+      "id": "2026-12-21-r01",
+      "date": "2026-12-21",
+      "headline": "Anthropicがモデル重み保護用マイクロハイパーバイザー開発のエンジニア求人を開始",
+      "certainty": "confirmed",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008"
+    },
+    {
       "id": "2026-12-20-r02",
       "date": "2026-12-20",
       "headline": "GoogleがGenAI Python SDKのバージョン3.12.0をPyPIに公開",
@@ -483,14 +470,7 @@
       "headline": "Anthropicが公式Python SDKバージョン2.22.0をPyPIで公開",
       "certainty": "confirmed",
       "url": "https://pypi.org/project/anthropic/2.22.0/"
-    },
-    {
-      "id": "2026-12-17-r02",
-      "date": "2026-12-17",
-      "headline": "OpenAIが公式Python SDKバージョン3.72.0をPyPIで公開",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/openai/3.72.0/"
     }
   ],
-  "record_count": 453
+  "record_count": 454
 }
