@@ -12108,5 +12108,32 @@
       "2026-11-24-r03",
       "2026-11-17-r04"
     ]
+  },
+  {
+    "id": "2026-12-21-r01",
+    "created_at": "2026-12-21T09:38:26.030547+09:00",
+    "headline": "Anthropicがモデル重み保護用マイクロハイパーバイザー開発のエンジニア求人を開始",
+    "what_happened": "Anthropicは先端セキュリティ組織「Security Labs」において、フロンティアモデルの重みを保護するための「capability-based microhypervisor」を開発するStaff+ Hypervisor Engineerの募集を開始した。カーネルを最小限に保ち、マシン上で実行されるプロセスを暗号的・能力的に制限することで、最重要資産を外部の敵対者から防衛する基盤を構築する。この取り組みは高リスク・高期待値の研究プロジェクト群の一環と位置づけられている。",
+    "background": "フロンティアモデルの重み（モデルパラメータ）は知的財産および安全保障上のコア資産であり、従来のOSやクラウド環境の保護層を突破された場合のリスクが警戒されている。ハードウェアと最小限の仮想化基盤（ハイパーバイザー）に直接依拠するゼロトラスト防御アーキテクチャが求められている。",
+    "changed": "Anthropicがモデル重みの防衛策として、既存OS層への依存を廃した独自マイクロハイパーバイザーの内製開発に本格着手したことが確認された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008",
+      "title": "[新規求人] anthropic: Staff+ Hypervisor Engineer, Security Labs (San Francisco, CA)",
+      "hn_score": 0,
+      "name": "求人:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": [
+      "2026-12-20-r01",
+      "2026-12-19-r08",
+      "2026-12-19-r06",
+      "2026-12-19-r05",
+      "2026-12-19-r04",
+      "2026-12-18-r01"
+    ]
   }
 ]

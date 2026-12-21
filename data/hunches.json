@@ -3568,14 +3568,14 @@
     "resolved_at": null,
     "result": null,
     "evidence": {
-      "summary": "判定先の公式ブログにアクセスできず、該当する発表の有無を確認する十分な証拠が得られないため。",
+      "summary": "判定先である公式ブログのページにアクセスできず、当該記事の公開有無を確認するための十分な証拠が得られないため。",
       "url": ""
     },
     "rejected": [],
     "model": "gemini-3.8-flash",
     "schema_version": "1",
     "generator_ver": "v1",
-    "judge_attempts": 1
+    "judge_attempts": 2
   },
   {
     "id": "2026-11-30-h01",
@@ -3654,14 +3654,18 @@
       }
     ],
     "signals": [],
-    "status": "pending",
-    "resolved_at": null,
-    "result": null,
-    "evidence": null,
+    "status": "resolved",
+    "resolved_at": "2026-12-21T09:42:26.499569+09:00",
+    "result": "hit",
+    "evidence": {
+      "summary": "2026年12月7日から21日までのAnthropic公式ニュースルームには、Claude Appsに関する新パートナープログラム等の発表は掲載されていないため、的中条件を満たしている。",
+      "url": "https://www.anthropic.com/news"
+    },
     "rejected": [],
     "model": "gemini-3.5-flash-lite",
     "schema_version": "1",
-    "generator_ver": "v1"
+    "generator_ver": "v1",
+    "needs_review": false
   },
   {
     "id": "2026-12-12-h01",
