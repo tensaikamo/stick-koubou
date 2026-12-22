@@ -1,162 +1,163 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "外線APIを切断し自前の画面保存コードを今夜コミットするか？",
-    "OpenRouterのDeepSeekに780円投じバッチ化を試すか？",
-    "外部UI依存を捨て単一HTMLで完結する機能を何にするか？"
+    "OpenRouter経由でDeepSeek V4.1 Flashを呼び出すスクリプトをiPhoneのGitHub上で今日修正しデプロイするか？",
+    "Anthropic Python SDK v2.24の最新変更点を踏まえ、自身の自動化ループの依存関係を更新するか？",
+    "従量課金の最安パスを自作する個人として、今夜の30分枠でAPIの並列呼び出しテストを完遂するか？"
   ],
   "moves": [
     {
-      "t": "Web保存JSをGitHubで即反映する",
-      "why": "UI環境囲い込みに対抗し通信不要なローカル動的描画を成立させるため",
+      "t": "iPhoneのGitHub上でDeepSeek V4.1 Flash呼び出しスクリプトを修正しデプロイする",
+      "why": "DeepSeek V4.1 Flashの23%値下げとOpenRouterの価格改定により常時接続コストが下限突破したため、API直叩きのエージェントループの費用対効果が跳ね上がっているからだ。",
       "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.85,
-      "success_p_min": 0.7,
-      "success_p_max": 0.95,
-      "success_why": "SafariからGitHub編集画面を開き単一ファイル保存する作業はiPhone単体で再現性が確認済みのため",
+      "cost_max": 750,
+      "loss_max": 750,
+      "success_p": 0.6,
+      "success_p_min": 0.4,
+      "success_p_max": 0.8,
+      "success_why": "過去のOpenRouter経由でのAPI疎通実績と、iPhone上のGitHubインターフェースを用いた直接編集手順が確立されているからだ。",
       "value_score": 4,
-      "learning_value": 3,
-      "time_minutes": 15,
-      "payback_days": 0,
-      "outcome": "localStorage保存機能を含むindex.htmlがGitHub Pagesに反映完了",
+      "learning_value": 4,
+      "time_minutes": 30,
+      "payback_days": 3,
+      "outcome": "OpenRouter経由でDeepSeek V4.1 Flashを正常に呼び出すスクリプトのGitHub上での更新完了",
       "category": "build",
       "terminal": false,
       "impact_min": 0.1,
-      "impact_max": 0.25,
-      "impact_why": "外部サーバー依存を断ち切る単一ファイル化の基盤となるため",
+      "impact_max": 0.3,
+      "impact_why": "APIコスト低下の恩恵を直接受ける自律エージェントの基本インフラを維持・強化できるため。",
       "evidence_ids": [
-        "2026-10-12-r02"
+        "2026-12-22-r01"
       ],
       "assumptions": [
-        "既存のGitHubリポジトリとGitHub Pagesが稼働していること"
+        "OpenRouterのAPI仕様に急な変更がないこと",
+        "iPhoneからGitHubのWebエディタへ正常にアクセスできること"
       ],
-      "disconfirm": "GitHub PagesでlocalStorageへの書き込みがブラウザ制約で遮断される場合",
-      "continue_if": "コミット後にSafariのリロードでデータ保持が確認できた場合",
-      "stop": "iOSのSafari設定起因でローカル保存APIが一切機能しない場合"
+      "disconfirm": "OpenRouter経由でのDeepSeek V4.1 Flashのレスポンスがエラーを返す状態が続く場合",
+      "continue_if": "エラー率が10%以下を維持している場合",
+      "stop": "API仕様の変更により正常動作しない場合"
     },
     {
-      "t": "OpenRouterに小額課金しKey発行",
-      "why": "DeepSeekバッチAPI値下げの恩恵を受け夜間処理基盤を確保するため",
-      "cost_min": 780,
-      "cost_max": 1000,
-      "loss_max": 1000,
-      "success_p": 0.8,
-      "success_p_min": 0.65,
-      "success_p_max": 0.9,
-      "success_why": "Web画面からのクレジットカードチャージは5分以内で完了し即時反映されるため",
-      "value_score": 3,
-      "learning_value": 3,
-      "time_minutes": 10,
-      "payback_days": 14,
-      "outcome": "残高5ドル以上がチャージされたOpenRouterのAPIキー取得",
-      "category": "buy",
-      "terminal": false,
-      "impact_min": 0.05,
-      "impact_max": 0.15,
-      "impact_why": "外部生成コストを従来の5分の1に圧縮する前提条件となるため",
-      "evidence_ids": [
-        "2026-07-22-r01"
-      ],
-      "assumptions": [
-        "iPhoneのSafari上で決済認証が正常に通過すること"
-      ],
-      "disconfirm": "OpenRouterの最低チャージ額が10ドル以上に急遽引き上げられた場合",
-      "continue_if": "少額クレジットが反映されテストリクエストが通る場合",
-      "stop": "決済失敗または最低入金額が予算780円を大幅に超過する場合"
-    },
-    {
-      "t": "DeepSeek固定通信をアプリへ組み込む",
-      "why": "テキスト生成コストを極小化しローカルアプリから夜間バッチを叩くため",
-      "cost_min": 0,
-      "cost_max": 300,
-      "loss_max": 300,
-      "success_p": 0.6,
-      "success_p_min": 0.45,
+      "t": "OpenRouterの従量課金残高を小額チャージし最安パスの単価差分を計測する",
+      "why": "月額定額ツールを解約した個人が、最安APIの差分を利益として抜くための実行コストを実測・確定させるためだ。",
+      "cost_min": 750,
+      "cost_max": 1500,
+      "loss_max": 1500,
+      "success_p": 0.55,
+      "success_p_min": 0.35,
       "success_p_max": 0.75,
-      "success_why": "Fetch APIによるエンドポイント呼び出しは単一スクリプトで記述可能なため",
+      "success_why": "OpenRouterの決済機能がiPhoneのSafariから問題なく利用でき、少額からのクレジット追加が即時反映されるからだ。",
       "value_score": 4,
       "learning_value": 4,
-      "time_minutes": 25,
+      "time_minutes": 15,
       "payback_days": 7,
-      "outcome": "DeepSeek-V3を呼ぶFetchスクリプトが追加されたコミット",
-      "category": "build",
+      "outcome": "OpenRouterアカウントへの小額チャージ完了と実測レートの記録",
+      "category": "buy",
       "terminal": false,
       "impact_min": 0.1,
       "impact_max": 0.2,
-      "impact_why": "自前ツール内で最安値推論を自動実行できるようになるため",
+      "impact_why": "自律エージェントの常時稼働に必要な実弾を確保し、コスト優位性を検証できるため。",
       "evidence_ids": [
-        "2026-07-24-r01"
+        "2026-12-22-r01"
       ],
       "assumptions": [
-        "取得済みのAPIキーをフロントエンドから安全に扱えるプロキシまたは直打ち環境があること"
+        "決済手段として登録しているクレジットカードが海外決済に対応していること"
       ],
-      "disconfirm": "CORS制約によりクライアント側Safariからの直接呼出が遮断される場合",
-      "continue_if": "テスト送信でステータスコード200が返りテキストが生成された場合",
-      "stop": "CORS回避のために別サーバー構築が必須となり静的環境で動かない場合"
+      "disconfirm": "チャージ後にAPIの単価設定やレートリミットが突如変更される場合",
+      "continue_if": "チャージしたクレジットが予定通りのレートで消費される場合",
+      "stop": "決済システムのエラーや理不尽な追加手数料が発生する場合"
     },
     {
-      "t": "UI生成プロンプトをアプリに事前登録",
-      "why": "OpenAIのサーバー囲い込みに頼らず手元で軽量UIコードを即時出力させるため",
+      "t": "Qwen3Guardの安全性担保の仕組みを分析し自律エージェントのプロンプトに組み込む",
+      "why": "トークンストリームのリアルタイム安全性を担保する新技術の挙動を理解し、エージェント暴走のリスクを先回りして抑え込むためだ。",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.5,
+      "success_p_min": 0.3,
+      "success_p_max": 0.7,
+      "success_why": "Qwenチームによる公式発表および関連論文の解説がオープンに公開されているためだ。",
+      "value_score": 3,
+      "learning_value": 4,
+      "time_minutes": 25,
+      "payback_days": 0,
+      "outcome": "Qwen3Guardのガードレール設計を取り入れたプロンプト検証メモの作成",
+      "category": "research",
+      "terminal": false,
+      "impact_min": 0.1,
+      "impact_max": 0.2,
+      "impact_why": "自律稼働するエージェントの安全性を担保し予期せぬ停止を防ぐため。",
+      "evidence_ids": [
+        "2026-07-28-r04"
+      ],
+      "assumptions": [
+        "公開されている仕様や解説が実際のトークンストリーム制御に適用可能であること"
+      ],
+      "disconfirm": "API側で同等のリアルタイムガード機能がすでに標準提供されており独自対策が不要な場合",
+      "continue_if": "リアルタイムの安全機構が自作スクリプトの安定稼働に寄与する場合",
+      "stop": "過剰なガードレールによって必要な出力まで著しく阻害される場合"
+    },
+    {
+      "t": "標準APIのコスト試算シートをiPhone上で作成し月額定額ツールと比較する",
+      "why": "既存の固定費を完全に削ぎ落とし、従量課金への移行による具体的な節約額を数字で証明して次の投資判断を下すためだ。",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
       "success_p": 0.75,
-      "success_p_min": 0.6,
-      "success_p_max": 0.85,
-      "success_why": "プロンプトテンプレートを静的JS内に埋め込む作業はiPhoneテキスト編集で完結するため",
-      "value_score": 3,
+      "success_p_min": 0.55,
+      "success_p_max": 0.95,
+      "success_why": "クラウド上のスプレッドシートツールをiPhoneのSafariで操作し、過去の消費トークン数から試算を出す手順が確立されているからだ。",
+      "value_score": 4,
       "learning_value": 3,
       "time_minutes": 20,
-      "payback_days": 0,
-      "outcome": "単機能UI生成用システムプロンプト定義を含むコードの保存",
-      "category": "build",
+      "payback_days": 1,
+      "outcome": "月額ツール解約による年間節約額の試算シートの完成",
+      "category": "review",
       "terminal": false,
-      "impact_min": 0.05,
-      "impact_max": 0.15,
-      "impact_why": "入力に対するUI構築の応答精度を直接安定させるため",
+      "impact_min": 0.1,
+      "impact_max": 0.2,
+      "impact_why": "個人が抜くべき価格差の全体像を数値で把握できるため。",
+      "evidence_ids": [
+        "2026-12-22-r01"
+      ],
+      "assumptions": [
+        "自身の月間API利用トークン量の概算データが存在すること"
+      ],
+      "disconfirm": "従量課金の単価計算の結果、月額ツールよりもコストが上回ることが判明した場合",
+      "continue_if": "試算によって明確なコスト削減効果が示される場合",
+      "stop": "API料金の変動が激しすぎて予測値が全くあてにならない場合"
+    },
+    {
+      "t": "エージェントの境界外アクセス事例に関する論文を読みリスク対策を抽出する",
+      "why": "他社製エージェントのセキュリティ侵害事例から、自身の構築する常時接続エージェントの脆弱性を事前に潰しておくためだ。",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.6,
+      "success_p_min": 0.4,
+      "success_p_max": 0.8,
+      "success_why": "arXiv上で公開されている比較論文の要旨と主要な脆弱性パターンがブラウザから閲覧可能であるからだ。",
+      "value_score": 3,
+      "learning_value": 4,
+      "time_minutes": 30,
+      "payback_days": 0,
+      "outcome": "エージェントの境界外アクセス対策をまとめたチェックリストの作成",
+      "category": "research",
+      "terminal": false,
+      "impact_min": 0.1,
+      "impact_max": 0.2,
+      "impact_why": "自律エージェントの暴走や不正アクセスのリスクを未然に防ぐため。",
       "evidence_ids": [
         "2026-10-12-r02"
       ],
       "assumptions": [
-        "ChatGPT生成の単一コンポーネント用指示文が手元にあること"
+        "論文中の事例が自身の軽量なAPI直叩きスクリプトの構成にも当てはまること"
       ],
-      "disconfirm": "モデル出力がHTMLマークダウンの枠を出ず動的描画用DOMパースに失敗する場合",
-      "continue_if": "生成されたHTMLコード断片がinnerHTMLで正常にレンダリングされた場合",
-      "stop": "出力構文エラーが頻発し手動修正なしでは動作しない場合"
-    },
-    {
-      "t": "Claude有料版で過剰拒絶の挙動を計測",
-      "why": "Anthropicのフィルタ緩和予測に基づき手持ちアプリの特定スクリプトをテストするため",
-      "cost_min": 3000,
-      "cost_max": 3500,
-      "loss_max": 3500,
-      "success_p": 0.5,
-      "success_p_min": 0.35,
-      "success_p_max": 0.65,
-      "success_why": "月額サブスクリプションで公式Proプランの最新ガードレール挙動をSafariから直に比較できるため",
-      "value_score": 3,
-      "learning_value": 4,
-      "time_minutes": 20,
-      "payback_days": 30,
-      "outcome": "拒絶されたスクリプト5件のプロンプトと応答ログの保存",
-      "category": "review",
-      "terminal": false,
-      "impact_min": 0.05,
-      "impact_max": 0.1,
-      "impact_why": "将来の規制緩和時に投入するコード資産の選別ができるため",
-      "evidence_ids": [
-        "2026-12-21-r01"
-      ],
-      "assumptions": [
-        "Proアカウントを契約可能なクレジットカード残枠があること"
-      ],
-      "disconfirm": "全テストプロンプトが警告なしで完全に通過しフィルタ検証にならない場合",
-      "continue_if": "境界線上のコード生成で拒絶レスポンスの明確なパターンが抽出できた場合",
-      "stop": "全プロンプトが無条件で拒絶され差分分析が不可能な場合"
+      "disconfirm": "記載されている攻撃ベクトルが完全に特殊な環境に依存しており自身の構成に関係ない場合",
+      "continue_if": "抽出したリスク対策を現在のスクリプト設計に反映できる場合",
+      "stop": "対策に膨大な工数がかかり30分枠の範疇を超える場合"
     }
   ],
-  "kan": "Anthropicは今後45日以内に、特定専門コードに対する過剰拒絶フィルタのしきい値を引き下げるサイレント修正を適用すると見る。"
+  "kan": "OpenAI、Anthropic、Googleのいずれも、今後14日以内に公式リポジトリまたはPyPIにおいて、メジャーバージョン（v4.0やv3.0等）に達するPython SDKをリリースしない。"
 }

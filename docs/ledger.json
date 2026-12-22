@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-21 09:45",
+  "updated_at": "2026-12-22 11:57",
   "score": {
     "hit": 28,
     "miss": 28,
     "total": 56,
     "rate": 0.5,
-    "pending": 5,
+    "pending": 6,
     "brier": 0.2877797321428572,
     "brier_n": 56,
     "brier_initial": 0.29949285714285717,
@@ -16,7 +16,7 @@
   },
   "next_due": {
     "date": "2027-01-02",
-    "days": 12
+    "days": 11
   },
   "decided": [
     {
@@ -232,7 +232,7 @@
       "status": "pending",
       "alert": false,
       "counter": "求人は運用拡大のための追加採用に過ぎず、主要機能の開発は既に水面下で完了しており、突発的に新機能ローンチが発表される展開。",
-      "evidence": "判定先である公式ブログのページにアクセスできず、当該記事の公開有無を確認するための十分な証拠が得られないため。",
+      "evidence": "対象となる公式ブログのページを確認できなかったため、該当記事が公開されたか否かを判定できない。",
       "signals": []
     },
     {
@@ -270,6 +270,20 @@
       "signals": []
     },
     {
+      "id": "2026-12-22-h01",
+      "claim": "OpenAI、Anthropic、Googleのいずれも、今後14日以内に公式リポジトリまたはPyPIにおいて、メジャーバージョン（v4.0やv3.0等）に達するPython SDKをリリースしない。",
+      "subject": "各社公式Python SDK",
+      "deadline": "2027-01-05",
+      "confidence": 0.7,
+      "initial_confidence": null,
+      "result": null,
+      "status": "pending",
+      "alert": false,
+      "counter": "突発的なAPIの仕様変更に伴う緊急のメジャーバージョン引き上げが行われる可能性",
+      "evidence": "",
+      "signals": []
+    },
+    {
       "id": "2026-12-18-h01",
       "claim": "Anthropicは今後21日以内に、公式ニュースルームにおいてデータセンターの物理セキュリティまたはOTセキュリティに関する公式発表を行わない。",
       "subject": "Anthropic",
@@ -289,16 +303,6 @@
       "subject": "Anthropic",
       "events": [
         {
-          "date": "2026-12-19",
-          "headline": "Anthropicがテキサス州ラボックのデータセンターセキュリティオペレーション求人を公開",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514023008"
-        },
-        {
-          "date": "2026-12-19",
-          "headline": "anthropic Python SDK v2.23.0 リリース",
-          "url": "https://pypi.org/project/anthropic/2.23.0/"
-        },
-        {
           "date": "2026-12-20",
           "headline": "AnthropicがサプライチェーンとWorkdayを接続する財務システムエンジニアの採用を開始",
           "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008"
@@ -307,6 +311,16 @@
           "date": "2026-12-21",
           "headline": "Anthropicがモデル重み保護用マイクロハイパーバイザー開発のエンジニア求人を開始",
           "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008"
+        },
+        {
+          "date": "2026-12-22",
+          "headline": "Anthropicがシニア・プライバシー・カウンセル（EMEA）の求人を公開",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515865008"
+        },
+        {
+          "date": "2026-12-22",
+          "headline": "anthropic Python SDK v2.24.0 リリース",
+          "url": "https://pypi.org/project/anthropic/2.24.0/"
         }
       ]
     },
@@ -388,6 +402,20 @@
   ],
   "records": [
     {
+      "id": "2026-12-22-r02",
+      "date": "2026-12-22",
+      "headline": "Anthropicがシニア・プライバシー・カウンセル（EMEA）の求人を公開",
+      "certainty": "confirmed",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515865008"
+    },
+    {
+      "id": "2026-12-22-r01",
+      "date": "2026-12-22",
+      "headline": "anthropic Python SDK v2.24.0 リリース",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/anthropic/2.24.0/"
+    },
+    {
       "id": "2026-12-21-r01",
       "date": "2026-12-21",
       "headline": "Anthropicがモデル重み保護用マイクロハイパーバイザー開発のエンジニア求人を開始",
@@ -456,21 +484,7 @@
       "headline": "低コスト力覚プローブと単一スマホで物理シミュレーション資産を構築するPokeBotが発表",
       "certainty": "reported",
       "url": "https://arxiv.org/abs/2612.25144v1"
-    },
-    {
-      "id": "2026-12-17-r04",
-      "date": "2026-12-17",
-      "headline": "GoogleがGenAI Python SDKバージョン3.11.1を公開",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/google-genai/3.11.1/"
-    },
-    {
-      "id": "2026-12-17-r03",
-      "date": "2026-12-17",
-      "headline": "Anthropicが公式Python SDKバージョン2.22.0をPyPIで公開",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/anthropic/2.22.0/"
     }
   ],
-  "record_count": 454
+  "record_count": 456
 }
