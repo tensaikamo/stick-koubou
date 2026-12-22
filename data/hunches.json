@@ -3568,14 +3568,15 @@
     "resolved_at": null,
     "result": null,
     "evidence": {
-      "summary": "判定先である公式ブログのページにアクセスできず、当該記事の公開有無を確認するための十分な証拠が得られないため。",
+      "summary": "対象となる公式ブログのページを確認できなかったため、該当記事が公開されたか否かを判定できない。",
       "url": ""
     },
     "rejected": [],
     "model": "gemini-3.8-flash",
     "schema_version": "1",
     "generator_ver": "v1",
-    "judge_attempts": 2
+    "judge_attempts": 3,
+    "needs_review": true
   },
   {
     "id": "2026-11-30-h01",
@@ -3789,6 +3790,46 @@
       {
         "sign": "採用ページから該当の求人情報が削除され、募集が終了する",
         "dir": "confirm"
+      }
+    ],
+    "signals": [],
+    "status": "pending",
+    "resolved_at": null,
+    "result": null,
+    "evidence": null,
+    "rejected": [],
+    "model": "gemini-3.5-flash-lite",
+    "schema_version": "1",
+    "generator_ver": "v1"
+  },
+  {
+    "id": "2026-12-22-h01",
+    "created_at": "2026-12-22T11:49:42.565907+09:00",
+    "based_on": [
+      "2026-12-22-r02"
+    ],
+    "prose": "主要AI企業によるSDKの改定は定常的なメンテナンスの一環であり、短期的に重大な機能追加や仕様変更を伴うものではない。過去の観測では、SDKの連続的な更新の後に即座に大規模な商用機能の発表が続くケースは少ない。したがって、今後14日以内に各社が主要なPython SDKのメジャーアップデートや新基盤のGAを行う確率は低い。",
+    "claim": "OpenAI、Anthropic、Googleのいずれも、今後14日以内に公式リポジトリまたはPyPIにおいて、メジャーバージョン（v4.0やv3.0等）に達するPython SDKをリリースしない。",
+    "subject": "各社公式Python SDK",
+    "resolution": {
+      "source": "https://pypi.org/project/openai/",
+      "check_query": "openai python sdk version history",
+      "decider": "PyPI上の公開履歴において、openai、anthropic、google-genaiのいずれかが期日までにメジャーバージョンアップ（例: openai v4.0.0、anthropic v3.0.0、google-genai v4.0.0）を行わないこと"
+    },
+    "deadline": "2027-01-05",
+    "confidence": 0.7,
+    "base_rate": 0.85,
+    "base_rate_class": "主要AI企業のPython SDKリリースにおける14日窓でのメジャーバージョン維持率",
+    "confidence_why": "年末年始の時期に重なっており、開発サイクルの停滞を考慮して基準率からわずかに引き下げたが、依然としてマイナー修正の範囲に留まる公算が大きい。",
+    "counter": "突発的なAPIの仕様変更に伴う緊急のメジャーバージョン引き上げが行われる可能性",
+    "indicators": [
+      {
+        "sign": "PyPI上でプレリリース版（rc版など）が公開される",
+        "dir": "kill"
+      },
+      {
+        "sign": "各社のGitHubリポジトリでbreaking changeを伴うPRがマージされる",
+        "dir": "kill"
       }
     ],
     "signals": [],
