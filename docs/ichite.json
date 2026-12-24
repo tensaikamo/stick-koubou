@@ -1,163 +1,164 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-24",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "OpenRouter経由でDeepSeek V4.1 Flashを呼び出すスクリプトをiPhoneのGitHub上で今日修正しデプロイするか？",
-    "Anthropic Python SDK v2.24の最新変更点を踏まえ、自身の自動化ループの依存関係を更新するか？",
-    "従量課金の最安パスを自作する個人として、今夜の30分枠でAPIの並列呼び出しテストを完遂するか？"
+    "推論単価96%減のDeepSeekへ今夜Webアプリを切り替えるか？",
+    "値上げされたKimi Proを外し低単価モデルへ誘導できているか？",
+    "OpenRouterのクレジット残高を今月分いくらチャージするか？"
   ],
   "moves": [
     {
-      "t": "iPhoneのGitHub上でDeepSeek V4.1 Flash呼び出しスクリプトを修正しデプロイする",
-      "why": "DeepSeek V4.1 Flashの23%値下げとOpenRouterの価格改定により常時接続コストが下限突破したため、API直叩きのエージェントループの費用対効果が跳ね上がっているからだ。",
-      "cost_min": 0,
-      "cost_max": 750,
-      "loss_max": 750,
-      "success_p": 0.6,
-      "success_p_min": 0.4,
-      "success_p_max": 0.8,
-      "success_why": "過去のOpenRouter経由でのAPI疎通実績と、iPhone上のGitHubインターフェースを用いた直接編集手順が確立されているからだ。",
+      "t": "OpenRouter標準クレジット枠を購入する",
+      "why": "月間30万リクエスト以上のトラフィックを受け止める安定稼働環境を固定するため。",
+      "cost_min": 3000,
+      "cost_max": 4500,
+      "loss_max": 4500,
+      "success_p": 0.85,
+      "success_p_min": 0.75,
+      "success_p_max": 0.95,
+      "success_why": "20ドルチャージ枠がプラットフォーム上で常時決済受付されているため。",
       "value_score": 4,
-      "learning_value": 4,
-      "time_minutes": 30,
-      "payback_days": 3,
-      "outcome": "OpenRouter経由でDeepSeek V4.1 Flashを正常に呼び出すスクリプトのGitHub上での更新完了",
-      "category": "build",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.3,
-      "impact_why": "APIコスト低下の恩恵を直接受ける自律エージェントの基本インフラを維持・強化できるため。",
-      "evidence_ids": [
-        "2026-12-22-r01"
-      ],
-      "assumptions": [
-        "OpenRouterのAPI仕様に急な変更がないこと",
-        "iPhoneからGitHubのWebエディタへ正常にアクセスできること"
-      ],
-      "disconfirm": "OpenRouter経由でのDeepSeek V4.1 Flashのレスポンスがエラーを返す状態が続く場合",
-      "continue_if": "エラー率が10%以下を維持している場合",
-      "stop": "API仕様の変更により正常動作しない場合"
-    },
-    {
-      "t": "OpenRouterの従量課金残高を小額チャージし最安パスの単価差分を計測する",
-      "why": "月額定額ツールを解約した個人が、最安APIの差分を利益として抜くための実行コストを実測・確定させるためだ。",
-      "cost_min": 750,
-      "cost_max": 1500,
-      "loss_max": 1500,
-      "success_p": 0.55,
-      "success_p_min": 0.35,
-      "success_p_max": 0.75,
-      "success_why": "OpenRouterの決済機能がiPhoneのSafariから問題なく利用でき、少額からのクレジット追加が即時反映されるからだ。",
-      "value_score": 4,
-      "learning_value": 4,
-      "time_minutes": 15,
-      "payback_days": 7,
-      "outcome": "OpenRouterアカウントへの小額チャージ完了と実測レートの記録",
+      "learning_value": 3,
+      "time_minutes": 5,
+      "payback_days": 30,
+      "outcome": "OpenRouterアカウントに20〜30ドルの使用枠が追加された状態",
       "category": "buy",
       "terminal": false,
       "impact_min": 0.1,
-      "impact_max": 0.2,
-      "impact_why": "自律エージェントの常時稼働に必要な実弾を確保し、コスト優位性を検証できるため。",
+      "impact_max": 0.25,
+      "impact_why": "トラフィック急増時にもトークン枯渇によるサービス断絶を完全に回避できるため。",
       "evidence_ids": [
-        "2026-12-22-r01"
+        "2026-07-22-r02"
       ],
       "assumptions": [
-        "決済手段として登録しているクレジットカードが海外決済に対応していること"
+        "Webアプリの公開URLに初期トラフィックが流入し始めていること"
       ],
-      "disconfirm": "チャージ後にAPIの単価設定やレートリミットが突如変更される場合",
-      "continue_if": "チャージしたクレジットが予定通りのレートで消費される場合",
-      "stop": "決済システムのエラーや理不尽な追加手数料が発生する場合"
+      "disconfirm": "チャージ後48時間でリクエスト数が0件のまま推移すること",
+      "continue_if": "1リクエストあたりのコストが旧環境比90%以上削減されていること",
+      "stop": "1週間で消費率が1%未満にとどまる場合は追加課金を完全停止する"
     },
     {
-      "t": "Qwen3Guardの安全性担保の仕組みを分析し自律エージェントのプロンプトに組み込む",
-      "why": "トークンストリームのリアルタイム安全性を担保する新技術の挙動を理解し、エージェント暴走のリスクを先回りして抑え込むためだ。",
+      "t": "長文処理のフォールバック条件を記述する",
+      "why": "31%値上げされたMoonshot系モデルをバイパスし無料枠モデルへ逃がすため。",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
-      "success_p": 0.5,
-      "success_p_min": 0.3,
-      "success_p_max": 0.7,
-      "success_why": "Qwenチームによる公式発表および関連論文の解説がオープンに公開されているためだ。",
-      "value_score": 3,
-      "learning_value": 4,
-      "time_minutes": 25,
-      "payback_days": 0,
-      "outcome": "Qwen3Guardのガードレール設計を取り入れたプロンプト検証メモの作成",
-      "category": "research",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.2,
-      "impact_why": "自律稼働するエージェントの安全性を担保し予期せぬ停止を防ぐため。",
-      "evidence_ids": [
-        "2026-07-28-r04"
-      ],
-      "assumptions": [
-        "公開されている仕様や解説が実際のトークンストリーム制御に適用可能であること"
-      ],
-      "disconfirm": "API側で同等のリアルタイムガード機能がすでに標準提供されており独自対策が不要な場合",
-      "continue_if": "リアルタイムの安全機構が自作スクリプトの安定稼働に寄与する場合",
-      "stop": "過剰なガードレールによって必要な出力まで著しく阻害される場合"
-    },
-    {
-      "t": "標準APIのコスト試算シートをiPhone上で作成し月額定額ツールと比較する",
-      "why": "既存の固定費を完全に削ぎ落とし、従量課金への移行による具体的な節約額を数字で証明して次の投資判断を下すためだ。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.75,
+      "success_p": 0.7,
       "success_p_min": 0.55,
-      "success_p_max": 0.95,
-      "success_why": "クラウド上のスプレッドシートツールをiPhoneのSafariで操作し、過去の消費トークン数から試算を出す手順が確立されているからだ。",
+      "success_p_max": 0.8,
+      "success_why": "文字数判定のif文を1ブロックAPI呼び出し前段に挿入する平易な実装なため。",
       "value_score": 4,
-      "learning_value": 3,
+      "learning_value": 4,
       "time_minutes": 20,
-      "payback_days": 1,
-      "outcome": "月額ツール解約による年間節約額の試算シートの完成",
-      "category": "review",
+      "payback_days": 0,
+      "outcome": "コンテキスト長超過時に安価モデルへ分岐させるルーティング関数の追加",
+      "category": "build",
       "terminal": false,
       "impact_min": 0.1,
       "impact_max": 0.2,
-      "impact_why": "個人が抜くべき価格差の全体像を数値で把握できるため。",
+      "impact_why": "高額化した長文処理モデルの偶発的呼び出しによる残高急減を封殺できるため。",
       "evidence_ids": [
-        "2026-12-22-r01"
+        "2026-07-22-r02"
       ],
       "assumptions": [
-        "自身の月間API利用トークン量の概算データが存在すること"
+        "分岐先のオープンウェイトモデル名が特定されていること"
       ],
-      "disconfirm": "従量課金の単価計算の結果、月額ツールよりもコストが上回ることが判明した場合",
-      "continue_if": "試算によって明確なコスト削減効果が示される場合",
-      "stop": "API料金の変動が激しすぎて予測値が全くあてにならない場合"
+      "disconfirm": "分岐先モデルが長文コンテキストで500エラーを多発させること",
+      "continue_if": "分岐後の長文リクエストがエラーなく完了すること",
+      "stop": "フォールバック失敗率が10%を超えた場合は長文受付自体を停止する"
     },
     {
-      "t": "エージェントの境界外アクセス事例に関する論文を読みリスク対策を抽出する",
-      "why": "他社製エージェントのセキュリティ侵害事例から、自身の構築する常時接続エージェントの脆弱性を事前に潰しておくためだ。",
+      "t": "推論最適化プロバイダ有料枠を契約する",
+      "why": "Fireworks等の専用ルーティング基盤を確保しモデル間自動切替を安定運用するため。",
+      "cost_min": 7500,
+      "cost_max": 15000,
+      "loss_max": 15000,
+      "success_p": 0.6,
+      "success_p_min": 0.45,
+      "success_p_max": 0.75,
+      "success_why": "Fireworks.ai等の実績ある高速推論プロバイダが有料プランで安定SLAを提示しているため。",
+      "value_score": 4,
+      "learning_value": 5,
+      "time_minutes": 25,
+      "payback_days": 45,
+      "outcome": "専用APIキーの発行およびWebアプリ環境変数への連携完了",
+      "category": "buy",
+      "terminal": false,
+      "impact_min": 0.15,
+      "impact_max": 0.3,
+      "impact_why": "モデル価格変動リスクを基盤側ルーティングで自動吸収可能になるため。",
+      "evidence_ids": [
+        "2026-07-22-r02"
+      ],
+      "assumptions": [
+        "複数プロバイダ連携を吸収できるバックエンド設計になっていること"
+      ],
+      "disconfirm": "自社Webアプリの月間リクエスト数が1000件未満にとどまること",
+      "continue_if": "月間コスト削減額が月額基本料を上回る推移を見せること",
+      "stop": "月間利用料が旧単一モデル運用のコストを超過した場合は即時解約する"
+    },
+    {
+      "t": "更新版アプリをXで告知投稿する",
+      "why": "爆速化した即時対話フロントエンドの実動デモを公開し初期ユーザーを刈り取るため。",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
-      "success_p": 0.6,
-      "success_p_min": 0.4,
+      "success_p": 0.65,
+      "success_p_min": 0.5,
       "success_p_max": 0.8,
-      "success_why": "arXiv上で公開されている比較論文の要旨と主要な脆弱性パターンがブラウザから閲覧可能であるからだ。",
+      "success_why": "iPhoneのSafariから完成URLとレスポンス動画を添付してポストできるため。",
       "value_score": 3,
-      "learning_value": 4,
-      "time_minutes": 30,
+      "learning_value": 3,
+      "time_minutes": 10,
       "payback_days": 0,
-      "outcome": "エージェントの境界外アクセス対策をまとめたチェックリストの作成",
-      "category": "research",
+      "outcome": "実動WebツールのURLと速度比較数値を記載したX投稿の公開",
+      "category": "publish",
       "terminal": false,
-      "impact_min": 0.1,
+      "impact_min": 0.05,
       "impact_max": 0.2,
-      "impact_why": "自律エージェントの暴走や不正アクセスのリスクを未然に防ぐため。",
+      "impact_why": "外部流入を獲得してリアルタイム負荷時のエラー率を検証できるため。",
       "evidence_ids": [
-        "2026-10-12-r02"
+        "2026-08-01-r02"
       ],
       "assumptions": [
-        "論文中の事例が自身の軽量なAPI直叩きスクリプトの構成にも当てはまること"
+        "Webアプリがパブリックアクセス可能な状態でホストされていること"
       ],
-      "disconfirm": "記載されている攻撃ベクトルが完全に特殊な環境に依存しており自身の構成に関係ない場合",
-      "continue_if": "抽出したリスク対策を現在のスクリプト設計に反映できる場合",
-      "stop": "対策に膨大な工数がかかり30分枠の範疇を超える場合"
+      "disconfirm": "投稿のリンククリック数が24時間でゼロであること",
+      "continue_if": "投稿経由でWebアプリへの新規セッションが確認できること",
+      "stop": "アプリが外部負荷で完全停止した場合は投稿を非公開にし修復へ戻る"
+    },
+    {
+      "t": "GitHubの改善候補を1件Issueに書く",
+      "why": "iPhoneだけで次の実装内容を固定し、思いつきで終わらせないため。",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.8,
+      "success_p_min": 0.7,
+      "success_p_max": 0.9,
+      "success_why": "作成画面までiPhoneだけで完結し、成果物が明確",
+      "value_score": 3,
+      "learning_value": 2,
+      "time_minutes": 15,
+      "payback_days": 0,
+      "outcome": "次に直す内容がIssueとして1件残る",
+      "category": "build",
+      "terminal": false,
+      "impact_min": 0.01,
+      "impact_max": 0.04,
+      "impact_why": "次の実装を固定して停滞を減らす",
+      "evidence_ids": [
+        "user-goal",
+        "action-history"
+      ],
+      "assumptions": [
+        "Issueが次の実装に使われる"
+      ],
+      "disconfirm": "Issueを作っても7日以内に実装へ進まない",
+      "continue_if": "実装対象と完了条件を1文で書けた",
+      "stop": "Issueを1件作成したら終了",
+      "fallback": true
     }
   ],
-  "kan": "OpenAI、Anthropic、Googleのいずれも、今後14日以内に公式リポジトリまたはPyPIにおいて、メジャーバージョン（v4.0やv3.0等）に達するPython SDKをリリースしない。"
+  "kan": "OpenRouter上でDeepSeek以外の競合プロバイダ（Mistral系またはLlama系ホスティング業者）が、対抗措置として軽量モデルのリアルタイム推論価格を今後14日以内に50%以上引き下げる動きは五分に満たないと見る。"
 }

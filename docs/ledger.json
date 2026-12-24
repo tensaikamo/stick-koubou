@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 10:44",
+  "updated_at": "2026-12-24 10:49",
   "score": {
     "hit": 28,
     "miss": 28,
@@ -16,7 +16,7 @@
   },
   "next_due": {
     "date": "2027-01-02",
-    "days": 10
+    "days": 9
   },
   "decided": [
     {
@@ -303,11 +303,6 @@
       "subject": "Anthropic",
       "events": [
         {
-          "date": "2026-12-20",
-          "headline": "AnthropicがサプライチェーンとWorkdayを接続する財務システムエンジニアの採用を開始",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008"
-        },
-        {
           "date": "2026-12-21",
           "headline": "Anthropicがモデル重み保護用マイクロハイパーバイザー開発のエンジニア求人を開始",
           "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008"
@@ -321,6 +316,11 @@
           "date": "2026-12-22",
           "headline": "anthropic Python SDK v2.24.0 リリース",
           "url": "https://pypi.org/project/anthropic/2.24.0/"
+        },
+        {
+          "date": "2026-12-24",
+          "headline": "anthropic Python SDK v2.25.0 リリース",
+          "url": "https://pypi.org/project/anthropic/2.25.0/"
         }
       ]
     },
@@ -353,11 +353,6 @@
       "subject": "OpenAI",
       "events": [
         {
-          "date": "2026-12-12",
-          "headline": "OpenAIがPython SDKバージョン3.68.0を公開",
-          "url": "https://pypi.org/project/openai/3.68.0/"
-        },
-        {
           "date": "2026-12-16",
           "headline": "openai Python SDK v3.69.1 リリース",
           "url": "https://pypi.org/project/openai/3.69.1/"
@@ -371,6 +366,11 @@
           "date": "2026-12-19",
           "headline": "openai Python SDK v3.74.1 リリース",
           "url": "https://pypi.org/project/openai/3.74.1/"
+        },
+        {
+          "date": "2026-12-24",
+          "headline": "openai Python SDK v3.76.1 リリース",
+          "url": "https://pypi.org/project/openai/3.76.1/"
         }
       ]
     },
@@ -401,6 +401,41 @@
     }
   ],
   "records": [
+    {
+      "id": "2026-12-24-r05",
+      "date": "2026-12-24",
+      "headline": "Is Holm Correction the New 'Delve'? Tracing AI Influence on Research Design in ICLR Submissions",
+      "certainty": "confirmed",
+      "url": "https://arxiv.org/abs/2612.37726v1"
+    },
+    {
+      "id": "2026-12-24-r04",
+      "date": "2026-12-24",
+      "headline": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "certainty": "confirmed",
+      "url": "https://arxiv.org/abs/2612.37731v1"
+    },
+    {
+      "id": "2026-12-24-r03",
+      "date": "2026-12-24",
+      "headline": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strate",
+      "certainty": "confirmed",
+      "url": "https://arxiv.org/abs/2612.37735v1"
+    },
+    {
+      "id": "2026-12-24-r02",
+      "date": "2026-12-24",
+      "headline": "anthropic Python SDK v2.25.0 リリース",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/anthropic/2.25.0/"
+    },
+    {
+      "id": "2026-12-24-r01",
+      "date": "2026-12-24",
+      "headline": "openai Python SDK v3.76.1 リリース",
+      "certainty": "confirmed",
+      "url": "https://pypi.org/project/openai/3.76.1/"
+    },
     {
       "id": "2026-12-22-r02",
       "date": "2026-12-22",
@@ -449,42 +484,7 @@
       "headline": "openai Python SDK v3.74.1 リリース",
       "certainty": "confirmed",
       "url": "https://pypi.org/project/openai/3.74.1/"
-    },
-    {
-      "id": "2026-12-19-r06",
-      "date": "2026-12-19",
-      "headline": "Anthropicがテキサス州ラボックのデータセンターセキュリティオペレーション求人を公開",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514023008"
-    },
-    {
-      "id": "2026-12-19-r05",
-      "date": "2026-12-19",
-      "headline": "AnthropicがOrder Management Leadの求人を公開",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514362008"
-    },
-    {
-      "id": "2026-12-19-r04",
-      "date": "2026-12-19",
-      "headline": "AnthropicがFinancial Controls & Governanceの求人を公開",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514347008"
-    },
-    {
-      "id": "2026-12-18-r01",
-      "date": "2026-12-18",
-      "headline": "AnthropicがデータセンターOTおよび物理セキュリティ担当エンジニアの求人を開始",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008"
-    },
-    {
-      "id": "2026-12-17-r05",
-      "date": "2026-12-17",
-      "headline": "低コスト力覚プローブと単一スマホで物理シミュレーション資産を構築するPokeBotが発表",
-      "certainty": "reported",
-      "url": "https://arxiv.org/abs/2612.25144v1"
     }
   ],
-  "record_count": 456
+  "record_count": 461
 }
