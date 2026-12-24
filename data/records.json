@@ -12189,5 +12189,119 @@
       "2026-12-19-r05",
       "2026-12-19-r04"
     ]
+  },
+  {
+    "id": "2026-12-24-r01",
+    "created_at": "2026-12-24T10:44:41.055951+09:00",
+    "headline": "openai Python SDK v3.76.1 リリース",
+    "what_happened": "OpenAIはPython SDKのバージョン3.76.1をPyPIにリリースした。本文によれば、このライブラリはPython 3.10+アプリケーションからOpenAI REST APIへの接続を提供する。同期および非同期のクライアントを内蔵している。",
+    "background": "OpenAIの公式Pythonライブラリは、API呼び出しのための型定義やHTTPXベースのクライアントを内包しており、定期的にマイナーバージョンが更新される。",
+    "changed": "openai Python SDKのバージョンが3.76.1へ更新された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/openai/3.76.1/",
+      "title": "openai Python SDK v3.76.1 リリース",
+      "hn_score": 0,
+      "name": "PyPI:openai",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-19-r07",
+      "2026-12-17-r02",
+      "2026-12-16-r01",
+      "2026-12-12-r02",
+      "2026-12-08-r01",
+      "2026-12-06-r01"
+    ]
+  },
+  {
+    "id": "2026-12-24-r02",
+    "created_at": "2026-12-24T10:44:41.055951+09:00",
+    "headline": "anthropic Python SDK v2.25.0 リリース",
+    "what_happened": "AnthropicはPython SDKのバージョン2.25.0をPyPIにリリースした。本文によれば、このSDKはPythonアプリケーションからClaude APIへのアクセスを提供する。公式ドキュメントへのリンクやv1からの移行ガイドが含まれている。",
+    "background": "Anthropicの公式PythonライブラリはClaude APIを利用するための標準的なインターフェースであり、機能追加や修正に伴い継続的に更新されている。",
+    "changed": "anthropic Python SDKのバージョンが2.25.0へ更新された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/anthropic/2.25.0/",
+      "title": "anthropic Python SDK v2.25.0 リリース",
+      "hn_score": 0,
+      "name": "PyPI:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-22-r02",
+      "2026-12-22-r01",
+      "2026-12-21-r01",
+      "2026-12-20-r01",
+      "2026-12-19-r08",
+      "2026-12-19-r06"
+    ]
+  },
+  {
+    "id": "2026-12-24-r03",
+    "created_at": "2026-12-24T10:44:41.055951+09:00",
+    "headline": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+    "what_happened": "Adnan Faisalらは、テキストから画像を生成するモデルにおける職業ステレオタイプとデモグラフィックバイアスに関する論文をarXivに投稿した。4つのT2Iモデルと420の職業プロンプトを用いて84,000枚の画像を生成し、ジェンダー、年齢、人種に関するバイアス評価と緩和策のフレームワークを提示している。",
+    "background": "生成AIモデルにおける偏見やステレオタイプの定量評価は、AIの社会的影響を測る研究領域の主要なテーマである。",
+    "changed": "T2Iモデルのデモグラフィックバイアス評価に関する新しい研究論文が公開された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.37735v1",
+      "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
+  },
+  {
+    "id": "2026-12-24-r04",
+    "created_at": "2026-12-24T10:44:41.055951+09:00",
+    "headline": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+    "what_happened": "Zhiyang Chenらは、LLMコーディングエージェントを用いたコンパイラバグ検出の効率化に関する論文をarXivに投稿した。CPUオフロード時のスループット低下と有効性低下のパラドックスに対処するため、FARMという二レベルオーケストレーションフレームワークを提案している。",
+    "background": "LLMを用いたコード生成やテスト自動化において、コストと精度のトレードオフを解消するためのアーキテクチャ研究が進められている。",
+    "changed": "コンパイラバグ検出におけるLLMエージェントの効率化手法を提案する論文が公開された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.37731v1",
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
+  },
+  {
+    "id": "2026-12-24-r05",
+    "created_at": "2026-12-24T10:44:41.055951+09:00",
+    "headline": "Is Holm Correction the New 'Delve'? Tracing AI Influence on Research Design in ICLR Submissions",
+    "what_happened": "Mona Schirmerらは、ICLRへの投稿論文10万件を分析し、研究デザインにおけるAIの影響を追跡した論文をarXivに投稿した。ホルム補正などの古い統計的手法が2027年に急増したことなどを取り上げ、LLMが研究者の選択に与える影響を考察している。",
+    "background": "AI学会への大量の投稿データから、LLMが研究者のアイデア創出や統計的手法の選択にどう関与しているかを分析する研究分野が存在する。",
+    "changed": "ICLR投稿論文を通じたLLMの研究デザインへの影響分析に関する論文が公開された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.37726v1",
+      "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
   }
 ]
