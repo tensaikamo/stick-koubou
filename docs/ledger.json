@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 10:49",
+  "updated_at": "2026-12-25 10:41",
   "score": {
     "hit": 28,
     "miss": 28,
@@ -16,7 +16,7 @@
   },
   "next_due": {
     "date": "2027-01-02",
-    "days": 9
+    "days": 8
   },
   "decided": [
     {
@@ -303,16 +303,6 @@
       "subject": "Anthropic",
       "events": [
         {
-          "date": "2026-12-21",
-          "headline": "Anthropicがモデル重み保護用マイクロハイパーバイザー開発のエンジニア求人を開始",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008"
-        },
-        {
-          "date": "2026-12-22",
-          "headline": "Anthropicがシニア・プライバシー・カウンセル（EMEA）の求人を公開",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515865008"
-        },
-        {
           "date": "2026-12-22",
           "headline": "anthropic Python SDK v2.24.0 リリース",
           "url": "https://pypi.org/project/anthropic/2.24.0/"
@@ -321,6 +311,16 @@
           "date": "2026-12-24",
           "headline": "anthropic Python SDK v2.25.0 リリース",
           "url": "https://pypi.org/project/anthropic/2.25.0/"
+        },
+        {
+          "date": "2026-12-25",
+          "headline": "AnthropicがR&Dハードウェア調達のオペレーション責任者を募集",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519125008"
+        },
+        {
+          "date": "2026-12-25",
+          "headline": "Anthropicがライフサイエンス実験室向けの調達オペレーション担当者を新規募集",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519123008"
         }
       ]
     },
@@ -353,11 +353,6 @@
       "subject": "OpenAI",
       "events": [
         {
-          "date": "2026-12-16",
-          "headline": "openai Python SDK v3.69.1 リリース",
-          "url": "https://pypi.org/project/openai/3.69.1/"
-        },
-        {
           "date": "2026-12-17",
           "headline": "OpenAIが公式Python SDKバージョン3.72.0をPyPIで公開",
           "url": "https://pypi.org/project/openai/3.72.0/"
@@ -371,6 +366,11 @@
           "date": "2026-12-24",
           "headline": "openai Python SDK v3.76.1 リリース",
           "url": "https://pypi.org/project/openai/3.76.1/"
+        },
+        {
+          "date": "2026-12-25",
+          "headline": "OpenAIがクリエイター向け先行アクセス制度Voyagerと3Dアニメーション生成モデルGPT-Adaを発表",
+          "url": "https://openai.com/index/animating-worlds"
         }
       ]
     },
@@ -401,6 +401,27 @@
     }
   ],
   "records": [
+    {
+      "id": "2026-12-25-r03",
+      "date": "2026-12-25",
+      "headline": "AnthropicがR&Dハードウェア調達のオペレーション責任者を募集",
+      "certainty": "confirmed",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519125008"
+    },
+    {
+      "id": "2026-12-25-r02",
+      "date": "2026-12-25",
+      "headline": "Anthropicがライフサイエンス実験室向けの調達オペレーション担当者を新規募集",
+      "certainty": "confirmed",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519123008"
+    },
+    {
+      "id": "2026-12-25-r01",
+      "date": "2026-12-25",
+      "headline": "OpenAIがクリエイター向け先行アクセス制度Voyagerと3Dアニメーション生成モデルGPT-Adaを発表",
+      "certainty": "confirmed",
+      "url": "https://openai.com/index/animating-worlds"
+    },
     {
       "id": "2026-12-24-r05",
       "date": "2026-12-24",
@@ -463,28 +484,7 @@
       "headline": "GoogleがGenAI Python SDKのバージョン3.12.0をPyPIに公開",
       "certainty": "confirmed",
       "url": "https://pypi.org/project/google-genai/3.12.0/"
-    },
-    {
-      "id": "2026-12-20-r01",
-      "date": "2026-12-20",
-      "headline": "AnthropicがサプライチェーンとWorkdayを接続する財務システムエンジニアの採用を開始",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008"
-    },
-    {
-      "id": "2026-12-19-r08",
-      "date": "2026-12-19",
-      "headline": "anthropic Python SDK v2.23.0 リリース",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/anthropic/2.23.0/"
-    },
-    {
-      "id": "2026-12-19-r07",
-      "date": "2026-12-19",
-      "headline": "openai Python SDK v3.74.1 リリース",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/openai/3.74.1/"
     }
   ],
-  "record_count": 461
+  "record_count": 464
 }

@@ -1,131 +1,131 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "推論単価96%減のDeepSeekへ今夜Webアプリを切り替えるか？",
-    "値上げされたKimi Proを外し低単価モデルへ誘導できているか？",
-    "OpenRouterのクレジット残高を今月分いくらチャージするか？"
+    "Hugging FaceのLFM3用DFlash2仕様をSafariから開き、APIキー不要の軽量デモを探して動かしたか？",
+    "OpenAIの音楽・コード制限の隙を突くスマホ完結型の自動化ルートへ切り替える準備をしたか？",
+    "オープンソースの軽量ローカルエージェントの非公式実装を追うための検索条件を絞り込んだか？"
   ],
   "moves": [
     {
-      "t": "OpenRouter標準クレジット枠を購入する",
-      "why": "月間30万リクエスト以上のトラフィックを受け止める安定稼働環境を固定するため。",
-      "cost_min": 3000,
-      "cost_max": 4500,
-      "loss_max": 4500,
-      "success_p": 0.85,
-      "success_p_min": 0.75,
-      "success_p_max": 0.95,
-      "success_why": "20ドルチャージ枠がプラットフォーム上で常時決済受付されているため。",
-      "value_score": 4,
-      "learning_value": 3,
-      "time_minutes": 5,
-      "payback_days": 30,
-      "outcome": "OpenRouterアカウントに20〜30ドルの使用枠が追加された状態",
-      "category": "buy",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.25,
-      "impact_why": "トラフィック急増時にもトークン枯渇によるサービス断絶を完全に回避できるため。",
-      "evidence_ids": [
-        "2026-07-22-r02"
-      ],
-      "assumptions": [
-        "Webアプリの公開URLに初期トラフィックが流入し始めていること"
-      ],
-      "disconfirm": "チャージ後48時間でリクエスト数が0件のまま推移すること",
-      "continue_if": "1リクエストあたりのコストが旧環境比90%以上削減されていること",
-      "stop": "1週間で消費率が1%未満にとどまる場合は追加課金を完全停止する"
-    },
-    {
-      "t": "長文処理のフォールバック条件を記述する",
-      "why": "31%値上げされたMoonshot系モデルをバイパスし無料枠モデルへ逃がすため。",
+      "t": "APIキー不要のブラウザ実行型軽量モデルデモをスマホで探す",
+      "why": "クラウドAPIの検閲やコストから独立した個人専用の自動化ルートを構築するため",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
-      "success_p": 0.7,
-      "success_p_min": 0.55,
-      "success_p_max": 0.8,
-      "success_why": "文字数判定のif文を1ブロックAPI呼び出し前段に挿入する平易な実装なため。",
+      "success_p": 0.35,
+      "success_p_min": 0.2,
+      "success_p_max": 0.5,
+      "success_why": "軽量モデルのブラウザデモは一般公開されているケースがあるがスマホ対応は限定的なため",
       "value_score": 4,
       "learning_value": 4,
-      "time_minutes": 20,
+      "time_minutes": 25,
       "payback_days": 0,
-      "outcome": "コンテキスト長超過時に安価モデルへ分岐させるルーティング関数の追加",
+      "outcome": "iPhoneのSafariで動作する推論デモのURLリストと挙動検証メモ",
       "category": "build",
       "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.2,
-      "impact_why": "高額化した長文処理モデルの偶発的呼び出しによる残高急減を封殺できるため。",
+      "impact_min": 0.15,
+      "impact_max": 0.25,
+      "impact_why": "ローカル自動化の実現性に直結する検証のため",
       "evidence_ids": [
-        "2026-07-22-r02"
+        "2026-12-25-r01"
       ],
       "assumptions": [
-        "分岐先のオープンウェイトモデル名が特定されていること"
+        "モバイルブラウザでWASM等を用いたモデル実行が可能なデモが存在すること"
       ],
-      "disconfirm": "分岐先モデルが長文コンテキストで500エラーを多発させること",
-      "continue_if": "分岐後の長文リクエストがエラーなく完了すること",
-      "stop": "フォールバック失敗率が10%を超えた場合は長文受付自体を停止する"
+      "disconfirm": "すべてのデモがPC向けの重い環境を要求する場合",
+      "continue_if": "スマホのSafari上で文字入力や簡単な処理が応答した場合",
+      "stop": "メモリ不足でブラウザがクラッシュし続ける場合"
     },
     {
-      "t": "推論最適化プロバイダ有料枠を契約する",
-      "why": "Fireworks等の専用ルーティング基盤を確保しモデル間自動切替を安定運用するため。",
-      "cost_min": 7500,
-      "cost_max": 15000,
-      "loss_max": 15000,
+      "t": "有料のクラウドAI推論プランを比較検討し試用枠に申し込む",
+      "why": "価格競争が進むAPI市場でコストパフォーマンスの高いルートを確保するため",
+      "cost_min": 1000,
+      "cost_max": 3000,
+      "loss_max": 3000,
+      "success_p": 0.4,
+      "success_p_min": 0.25,
+      "success_p_max": 0.55,
+      "success_why": "主要プロバイダの価格改定により小額から高機能モデルを試せるため",
+      "value_score": 3,
+      "learning_value": 3,
+      "time_minutes": 20,
+      "payback_days": 14,
+      "outcome": "商用APIの有料枠アカウント設定と初期クレジットの確保",
+      "category": "apply",
+      "terminal": false,
+      "impact_min": 0.2,
+      "impact_max": 0.3,
+      "impact_why": "自動化パイプラインの実行基盤を安定させるため",
+      "evidence_ids": [
+        "2026-12-19-r07"
+      ],
+      "assumptions": [
+        "クレジットカード等の決済手段がiPhoneから利用できること"
+      ],
+      "disconfirm": "APIの価格改定が個人向けプランに適用されない場合",
+      "continue_if": "低コストで十分な応答速度と精度が得られた場合",
+      "stop": "予期せぬ追加課金やレートリミットの厳しさが判明した場合"
+    },
+    {
+      "t": "スマホから実行可能な軽量AI自動化スクリプトのテンプレートを作成する",
+      "why": "クラウドの検閲やコストから独立した独自の自動化ルートを構築するため",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.3,
+      "success_p_min": 0.15,
+      "success_p_max": 0.45,
+      "success_why": "iPhone単体でのコード編集・実行環境には制約があるため",
+      "value_score": 4,
+      "learning_value": 4,
+      "time_minutes": 30,
+      "payback_days": 0,
+      "outcome": "GitHub Gist等に保存されたスマホ編集可能な自動化テンプレート",
+      "category": "build",
+      "terminal": true,
+      "impact_min": 0.2,
+      "impact_max": 0.35,
+      "impact_why": "個人専用の自動化パイプラインの核となる成果物となるため",
+      "evidence_ids": [
+        "2026-12-24-r01"
+      ],
+      "assumptions": [
+        "GitHubのWebエディタでスクリプトの作成と保存が完結すること"
+      ],
+      "disconfirm": "スマホのブラウザ上だけでスクリプトを完結させる手段がない場合",
+      "continue_if": "ブラウザ経由でスクリプトの構文チェックや保存ができた場合",
+      "stop": "PC環境でのローカル実行が必須条件であると判明した場合"
+    },
+    {
+      "t": "モデル評価時のセキュリティインシデント事例を振り返り対策をまとめる",
+      "why": "サンドボックス脱出等の過去事例から、個人が自動化を行う際のリスクをあらかじめ把握するため",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
       "success_p": 0.6,
       "success_p_min": 0.45,
       "success_p_max": 0.75,
-      "success_why": "Fireworks.ai等の実績ある高速推論プロバイダが有料プランで安定SLAを提示しているため。",
-      "value_score": 4,
-      "learning_value": 5,
-      "time_minutes": 25,
-      "payback_days": 45,
-      "outcome": "専用APIキーの発行およびWebアプリ環境変数への連携完了",
-      "category": "buy",
-      "terminal": false,
-      "impact_min": 0.15,
-      "impact_max": 0.3,
-      "impact_why": "モデル価格変動リスクを基盤側ルーティングで自動吸収可能になるため。",
-      "evidence_ids": [
-        "2026-07-22-r02"
-      ],
-      "assumptions": [
-        "複数プロバイダ連携を吸収できるバックエンド設計になっていること"
-      ],
-      "disconfirm": "自社Webアプリの月間リクエスト数が1000件未満にとどまること",
-      "continue_if": "月間コスト削減額が月額基本料を上回る推移を見せること",
-      "stop": "月間利用料が旧単一モデル運用のコストを超過した場合は即時解約する"
-    },
-    {
-      "t": "更新版アプリをXで告知投稿する",
-      "why": "爆速化した即時対話フロントエンドの実動デモを公開し初期ユーザーを刈り取るため。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.65,
-      "success_p_min": 0.5,
-      "success_p_max": 0.8,
-      "success_why": "iPhoneのSafariから完成URLとレスポンス動画を添付してポストできるため。",
+      "success_why": "セキュリティインシデントの分析記事や公式レポートが既に公開されているため",
       "value_score": 3,
       "learning_value": 3,
-      "time_minutes": 10,
+      "time_minutes": 15,
       "payback_days": 0,
-      "outcome": "実動WebツールのURLと速度比較数値を記載したX投稿の公開",
-      "category": "publish",
+      "outcome": "セキュリティリスクに関する学びと個人運用の安全策メモ",
+      "category": "research",
       "terminal": false,
-      "impact_min": 0.05,
+      "impact_min": 0.1,
       "impact_max": 0.2,
-      "impact_why": "外部流入を獲得してリアルタイム負荷時のエラー率を検証できるため。",
+      "impact_why": "安全な自動化運用のための基礎知識を固めるため",
       "evidence_ids": [
-        "2026-08-01-r02"
+        "2026-07-24-r01"
       ],
       "assumptions": [
-        "Webアプリがパブリックアクセス可能な状態でホストされていること"
+        "公開されたセキュリティインシデントの解説記事にアクセスできること"
       ],
-      "disconfirm": "投稿のリンククリック数が24時間でゼロであること",
-      "continue_if": "投稿経由でWebアプリへの新規セッションが確認できること",
-      "stop": "アプリが外部負荷で完全停止した場合は投稿を非公開にし修復へ戻る"
+      "disconfirm": "詳細な技術的背景が非公開のままである場合",
+      "continue_if": "個人環境でのセキュリティ対策の示唆が得られた場合",
+      "stop": "大規模企業固有のインシデントであり個人に関係がないと分かった場合"
     },
     {
       "t": "GitHubの改善候補を1件Issueに書く",
@@ -160,5 +160,5 @@
       "fallback": true
     }
   ],
-  "kan": "OpenRouter上でDeepSeek以外の競合プロバイダ（Mistral系またはLlama系ホスティング業者）が、対抗措置として軽量モデルのリアルタイム推論価格を今後14日以内に50%以上引き下げる動きは五分に満たないと見る。"
+  "kan": "今後14日以内に、オープンソースコミュニティ発で大手の規制を回避する音楽・コード特化型の軽量ローカルエージェントの非公式実装が浮上してくると見る。基準率としてこの種のOSSの突発的リリースは週に2〜3件の頻度で起きるが、大手の機能制限直後に特化型が露出する確率は過去の傾向から見て五分を超える。"
 }

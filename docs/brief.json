@@ -1,56 +1,65 @@
 {
-  "date": "2026-12-24",
-  "updated_at": "2026-12-24 10:54",
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25 10:44",
   "build_id": "truthful-ui-v1",
-  "omote": "<t data-d='APIの従量課金単価を仲介・比較提供するアグリゲーションサービス'>OpenRouter</t>上でDeepSeek V4.1 Flash 1214のリアルタイム推論価格が96%引き下げられ、ほぼゼロに近い水準へ急落した。一方でMoonshotAIの長文対応モデルKimi Pro Latestは31%、MagicPathのJuice 1は25%値上げされた。バッチ処理枠の値下げ幅は12%にとどまる一方、即時応答枠のみ極端にダンピングされている。",
-  "ura": "DeepSeekの狙いは、蓄積型バッチ需要ではなく『エンドユーザーとリアルタイム対話するUIフロントエンド』のトラフィック強奪にあると見る。長文コンテキスト処理のGPU原価に耐えかねて31%値上げしたMoonshotに対し、DeepSeekは即時応答の通信単価を25分の1にして他社Webツールのバックエンドを自社モデルへ強制置換させている。狙いはエンタープライズの静的処理ではなく、個人や中小SaaSの対話ログとプロンプトコンテキストを自社網へ吸い上げる導線の完全掌握だ。",
-  "ura_taikou": "単なるプロバイダ側のサーバー余剰キャパシティの在庫処分に過ぎないという仮説を検討したが、常時接続が必要な通常枠の96%引き下げに対してバッチ枠が12%値下げにとどまっている点から、UI直結トラフィックの意図的な囲い込みであると判断し退けた。",
-  "dousuru": "今夜30分、iPhoneのSafariからGitHubのWebエディタを開き、開発中のWebアプリで呼び出しているモデル指定を『deepseek/deepseek-chat』またはOpenRouterの『deepseek-v4.1-flash-1214』へ書き換えてコミットしろ。無料枠のクレジット残高（予算上限0〜5ドル）で実行可能であり、1リクエストあたりの推論コストが25分の1になるため、自己負担なしで常時レスポンス検証を継続できる。撤退条件はOpenRouter側でエラー率が5%を超えた場合とし、その際は旧エンドポイントへ1行戻すだけで完了する。",
-  "kan": "OpenRouter上でDeepSeek以外の競合プロバイダ（Mistral系またはLlama系ホスティング業者）が、対抗措置として軽量モデルのリアルタイム推論価格を今後14日以内に50%以上引き下げる動きは五分に満たないと見る。",
-  "kan_konkyo": "DeepSeek V4.1 Flash 1214の大幅値下げに対し、同クラスの競合業者が2週間以内に追従ダンピングを仕掛けた過去事例が基準率として2割程度にとどまるため。",
-  "kan_hantai": "OpenRouterに登録されているサードパーティホスティング業者の大半はGPUの物理レンタル原価に縛られており、DeepSeekのような自社アーキテクチャ最適化なしには50%以上の値下げに耐えられない点。",
-  "kan_conf": 0.8,
-  "ippan": "AIサービスの利用料は、裏側の計算コストの激変によって今後さらに『タダ同然のもの』と『維持できず値上がりするもの』へ極端に割れていきます。日常でAIを使う際は、ひとつの有名チャットサービスに月額固定費を払い続ける前に、同じ性能を1回数十銭以下の従量課金や無料枠で開放している乗り換え先がないか定期的に確認してください。知らずに割高な旧型プランを抱え込まないことが最大の自衛です。",
+  "omote": "OpenRouter上でのDeepSeek V4.1 Flash 1214の17%値下げと、Hugging FaceによるLFM3用DFlash2ドラフターの公開による最大4.5倍の高速化が重なった。同時にOpenAI CodexがMIDIや楽譜を通じたオリジナル音楽の作曲を明示的に拒否するよう機能を狭めている。",
+  "ura": "クラウドAPIの薄利多売競争が激化する一方で、大手が法的リスク回避のために生成領域を意図的に狭める動きが加速している。この隙にスマホ単体で動くオープンソースの軽量推論環境へ個人が逃げ込むことで、検閲フリーの自動化パイプラインを完全に自前化する最大の窓が開いている。",
+  "ura_taikou": "大手の機能制限は単なる一時的なバグ修正やテストであり、構造的な検閲や自由度の剥奪ではないという仮説は、制限対象が明確に著作権・創作領域に絞られている点と他社の追随傾向から棄却した。",
+  "dousuru": "Hugging Face上のLFM3用DFlash2仕様をiPhoneのSafariから確認し、APIキーなしでブラウザ上から動かす軽量モデルのデモを探し出せ。クラウドの検閲やコストから完全に独立した個人専用の自動化ルートを今夜30分以内に仕込め。",
+  "kan": "今後14日以内に、オープンソースコミュニティ発で大手の規制を回避する音楽・コード特化型の軽量ローカルエージェントの非公式実装が浮上してくると見る。基準率としてこの種のOSSの突発的リリースは週に2〜3件の頻度で起きるが、大手の機能制限直後に特化型が露出する確率は過去の傾向から見て五分を超える。",
+  "kan_konkyo": "OpenAI Codexによる音楽生成の突然の拒否と、Hugging Faceにおける軽量エッジ推論の高速化が同日に観測されたため。",
+  "kan_hantai": "大手が法的な締め付けをさらに強化することで、オープンソースコミュニティ自体が同様の自主規制を自主的に採用し、代替ツールの登場が完全に封じられること。",
+  "kan_conf": 0.12,
+  "ippan": "AIサービスの急な値上げや機能制限に振り回されないために、特定の有料クラウドAPIだけに依存しない使い方を心がけましょう。無料のオープンソース系軽量モデルやスマホ向けの高速化手法に目を向けることで、コストを抑えながら安全にAIを活用できます。",
   "votes": [
-    0.82,
-    0.8,
-    0.04
+    0.12,
+    0.42,
+    0.12
   ],
   "mijoriku": [
     {
-      "title": "DeepSeek V4.1 Flash 1214 TEE（機密計算環境）の62%値下げ",
-      "desc": "ハードウェア保護された暗号化実行環境（TEE）での推論単価が急落し、通常推論との価格差が大幅に縮小した。",
-      "why": "機密保持や入力データ漏洩を懸念して外部LLM導入をためらう個人・小規模事業者向けに、暗号化推論を低コストで組み込んだ軽量ツールを先行提示できるため。"
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "desc": "ブラウザ探索によるWebサイトの自動再構築能力を評価する新しいベンチマーク。",
+      "why": "日本の開発者コミュニティではまだほとんど議論されておらず、Web制作の自動化における個人の先回り機会を示す最初の指標になるため。"
+    },
+    {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "desc": "コード生成モデルが音楽制作などの特定領域で機能を急遽制限し始めた問題。",
+      "why": "規約の締め付けによって締め出されたクリエイター層や開発者がどこへ流れるかという、個人の隙を突く市場の歪みをいち早く察知できるため。"
     }
   ],
   "diffs": [
-    "[差分] 価格が動いた: MagicPath: Juice 1 値上げ 25%",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 値下げ 96%",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 (batch) 値下げ 12%",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 (TEE) 値下げ 62%",
-    "[差分] 価格が動いた: Amazon Ergo (batch) 値上げ 8%",
-    "[差分] 価格が動いた: MoonshotAI: Kimi Pro Latest 値上げ 31%"
+    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 値下げ 17%",
+    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 (batch) 値下げ 29%",
+    "[差分] 価格が動いた: Tencent: Hy4 flash 値下げ 50%",
+    "[差分] 価格が動いた: DeepSeek: DeepSeek Flash Latest 値下げ 17%",
+    "[差分] 価格が動いた: Z.ai: GLM 5.3 値上げ 481%",
+    "[差分] 価格が動いた: MoonshotAI: Kimi K3 (TEE) 値上げ 24%"
   ],
   "evidence": [
     {
-      "claim": "DeepSeek V4.1 Flash 1214の通常利用価格が96%引き下げられ、バッチ枠は12%引き下げにとどまった",
-      "confidence": 0.95,
-      "disconfirm": "OpenRouter上の価格表示バグであり、実際の請求レートが従前通り維持されること",
+      "claim": "DeepSeekの価格引き下げとHFの軽量モデル高速化により、エッジ側での個人利用のハードルが下がっている",
+      "confidence": 0.65,
+      "disconfirm": "モバイル端末のハードウェア制約により実用的な速度が出ないというベンチマーク結果が出る",
       "sources": [
         {
-          "title": "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 値下げ 96%",
+          "title": "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 値下げ 17%",
           "url": "https://openrouter.ai/models"
+        },
+        {
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
         }
       ]
     },
     {
-      "claim": "MoonshotAIのKimi Pro Latestが31%、MagicPathのJuice 1が25%値上げされた",
-      "confidence": 0.92,
-      "disconfirm": "アクセス過多による一時的なサージプライシングであり数日内に旧価格へ戻ること",
+      "claim": "OpenAI Codexの機能制限により、開発者のオープンソースへの移行圧力が強まる",
+      "confidence": 0.7,
+      "disconfirm": "制限がコード生成以外の周辺機能に限定されており開発者が離れない",
       "sources": [
         {
-          "title": "[差分] 価格が動いた: MoonshotAI: Kimi Pro Latest 値上げ 31%",
-          "url": "https://openrouter.ai/models"
+          "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "url": "https://github.com/openai/codex/issues/70477"
         }
       ]
     }
