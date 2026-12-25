@@ -12303,5 +12303,86 @@
     "body_fetched": true,
     "model": "gemini-3.5-flash-lite",
     "related_ids": []
+  },
+  {
+    "id": "2026-12-25-r01",
+    "created_at": "2026-12-25T10:38:54.752166+09:00",
+    "headline": "OpenAIがクリエイター向け先行アクセス制度Voyagerと3Dアニメーション生成モデルGPT-Adaを発表",
+    "what_happened": "OpenAIは2026年12月24日、公式ブログ「Animating worlds」を公開し、一部の選定企業や研究機関に先行アクセスを提供するプログラム「OpenAI Voyager」を立ち上げたと発表した。その最初のモデルとして、コード記述と3Dツール操作を行い編集可能なアニメーションを生成する「GPT-Ada」を公開した。一般開発者向けAPI提供ではなく、映像制作スタジオ等との限定プレビューとして運用される。",
+    "background": "OpenAIはこれまでSoraなど動画生成技術を提示してきたが、商用映像制作現場ではレンダリング後の修正が困難なピクセル動画ではなく、カメラワークやライティングを個別に調整できる3Dシーン・アセット形式のデータ制御が強く求められていた。",
+    "changed": "プロ向け3Dオーサリングツールを操作可能な専用モデル（GPT-Ada）の実在が公式に確認され、制作スタジオ向け限定プログラムの枠組みが新設された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://openai.com/index/animating-worlds",
+      "title": "Animating worlds",
+      "hn_score": 0,
+      "name": "OpenAI公式",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": [
+      "2026-12-24-r01",
+      "2026-12-19-r07",
+      "2026-12-17-r02",
+      "2026-12-16-r01",
+      "2026-12-12-r02",
+      "2026-12-08-r01"
+    ]
+  },
+  {
+    "id": "2026-12-25-r02",
+    "created_at": "2026-12-25T10:38:54.752166+09:00",
+    "headline": "Anthropicがライフサイエンス実験室向けの調達オペレーション担当者を新規募集",
+    "what_happened": "Anthropicは2026年12月24日、採用ページにおいて「Procurement Operations Business Partner, Life Sciences」の募集を開始した。募集要項では、同社のライフサイエンス実験室（laboratories）向けに長納期計測機器のデポジット管理から研究資材の発注フローの構築・執行を担当することが明記されている。",
+    "background": "AIフロンティア企業は生物学・創薬研究の安全性評価（CBRNリスクの検証）および独自バイオモデルの検証のため、自社または提携ウェットラボ環境の整備を進めている。",
+    "changed": "Anthropicがソフトウェア開発に留まらず、物理的なライフサイエンス実験室の資材・機器調達ラインを自前で運用し始めたことが判明した。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519123008",
+      "title": "[新規求人] anthropic: Procurement Operations Business Partner, Life Sciences  (San Francisco, CA; Seattle, WA)",
+      "hn_score": 0,
+      "name": "求人:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": [
+      "2026-12-24-r02",
+      "2026-12-22-r02",
+      "2026-12-22-r01",
+      "2026-12-21-r01",
+      "2026-12-20-r01",
+      "2026-12-19-r08"
+    ]
+  },
+  {
+    "id": "2026-12-25-r03",
+    "created_at": "2026-12-25T10:38:54.752166+09:00",
+    "headline": "AnthropicがR&Dハードウェア調達のオペレーション責任者を募集",
+    "what_happened": "Anthropicは2026年12月24日、採用ページにて「Procurement Operations Business Partner, R&D Hardware」の求人を掲載した。同社のハードウェア研究開発チーム向けに、リードタイムの長い専用機器の契約締結や部品調達プロセスの構築を担う人材を求めている。",
+    "background": "大規模AIインフラの運用には、クラウドプロバイダからの計算資源調達だけでなく、専用クラスタやネットワーク、特殊ハードウェア試験環境の調達管理が不可欠となっている。",
+    "changed": "Anthropicの調達機能が細分化され、研究開発向け物理ハードウェアの調達専門職が新設された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519125008",
+      "title": "[新規求人] anthropic: Procurement Operations Business Partner, R&D Hardware  (San Francisco, CA; Seattle, WA)",
+      "hn_score": 0,
+      "name": "求人:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": [
+      "2026-12-24-r02",
+      "2026-12-22-r02",
+      "2026-12-22-r01",
+      "2026-12-21-r01",
+      "2026-12-20-r01",
+      "2026-12-19-r08"
+    ]
   }
 ]
