@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 10:41",
+  "updated_at": "2026-12-26 10:38",
   "score": {
     "hit": 28,
     "miss": 28,
@@ -16,7 +16,7 @@
   },
   "next_due": {
     "date": "2027-01-02",
-    "days": 8
+    "days": 7
   },
   "decided": [
     {
@@ -402,6 +402,27 @@
   ],
   "records": [
     {
+      "id": "2026-12-26-r03",
+      "date": "2026-12-26",
+      "headline": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "certainty": "confirmed",
+      "url": "https://arxiv.org/abs/2612.41450v1"
+    },
+    {
+      "id": "2026-12-26-r02",
+      "date": "2026-12-26",
+      "headline": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "certainty": "confirmed",
+      "url": "https://arxiv.org/abs/2612.41454v1"
+    },
+    {
+      "id": "2026-12-26-r01",
+      "date": "2026-12-26",
+      "headline": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "certainty": "confirmed",
+      "url": "https://arxiv.org/abs/2612.41455v1"
+    },
+    {
       "id": "2026-12-25-r03",
       "date": "2026-12-25",
       "headline": "AnthropicがR&Dハードウェア調達のオペレーション責任者を募集",
@@ -463,28 +484,7 @@
       "headline": "Anthropicがシニア・プライバシー・カウンセル（EMEA）の求人を公開",
       "certainty": "confirmed",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515865008"
-    },
-    {
-      "id": "2026-12-22-r01",
-      "date": "2026-12-22",
-      "headline": "anthropic Python SDK v2.24.0 リリース",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/anthropic/2.24.0/"
-    },
-    {
-      "id": "2026-12-21-r01",
-      "date": "2026-12-21",
-      "headline": "Anthropicがモデル重み保護用マイクロハイパーバイザー開発のエンジニア求人を開始",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008"
-    },
-    {
-      "id": "2026-12-20-r02",
-      "date": "2026-12-20",
-      "headline": "GoogleがGenAI Python SDKのバージョン3.12.0をPyPIに公開",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/google-genai/3.12.0/"
     }
   ],
-  "record_count": 464
+  "record_count": 467
 }

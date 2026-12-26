@@ -1,131 +1,71 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "Hugging FaceのLFM3用DFlash2仕様をSafariから開き、APIキー不要の軽量デモを探して動かしたか？",
-    "OpenAIの音楽・コード制限の隙を突くスマホ完結型の自動化ルートへ切り替える準備をしたか？",
-    "オープンソースの軽量ローカルエージェントの非公式実装を追うための検索条件を絞り込んだか？"
+    "OpenRouterの30%値上げを回避するため、今日どの無料クラウド環境へ推論パイプラインを移行するか？",
+    "LFM3用ドラフターの仕様書を開き、iPhoneからのAPIテストを30分以内にどこまで進めるか？",
+    "API依存を断つために、手元の軽量モデルへ切り替えるコードを今夜どこにデプロイするか？"
   ],
   "moves": [
     {
-      "t": "APIキー不要のブラウザ実行型軽量モデルデモをスマホで探す",
-      "why": "クラウドAPIの検閲やコストから独立した個人専用の自動化ルートを構築するため",
+      "t": "Hugging FaceでLFM3用ドラフターの仕様書を確認しiPhoneからAPIテストを実行する",
+      "why": "APIプロバイダー側の値上げとクラウド高騰から逃れるため、手元の軽量モデル環境へ切り替える最初の実証だから",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
-      "success_p": 0.35,
-      "success_p_min": 0.2,
-      "success_p_max": 0.5,
-      "success_why": "軽量モデルのブラウザデモは一般公開されているケースがあるがスマホ対応は限定的なため",
-      "value_score": 4,
+      "success_p": 0.65,
+      "success_p_min": 0.5,
+      "success_p_max": 0.75,
+      "success_why": "公式ドキュメントは公開されておりスマホのブラウザから直接確認できるため",
+      "value_score": 3,
       "learning_value": 4,
       "time_minutes": 25,
       "payback_days": 0,
-      "outcome": "iPhoneのSafariで動作する推論デモのURLリストと挙動検証メモ",
-      "category": "build",
-      "terminal": false,
-      "impact_min": 0.15,
-      "impact_max": 0.25,
-      "impact_why": "ローカル自動化の実現性に直結する検証のため",
-      "evidence_ids": [
-        "2026-12-25-r01"
-      ],
-      "assumptions": [
-        "モバイルブラウザでWASM等を用いたモデル実行が可能なデモが存在すること"
-      ],
-      "disconfirm": "すべてのデモがPC向けの重い環境を要求する場合",
-      "continue_if": "スマホのSafari上で文字入力や簡単な処理が応答した場合",
-      "stop": "メモリ不足でブラウザがクラッシュし続ける場合"
-    },
-    {
-      "t": "有料のクラウドAI推論プランを比較検討し試用枠に申し込む",
-      "why": "価格競争が進むAPI市場でコストパフォーマンスの高いルートを確保するため",
-      "cost_min": 1000,
-      "cost_max": 3000,
-      "loss_max": 3000,
-      "success_p": 0.4,
-      "success_p_min": 0.25,
-      "success_p_max": 0.55,
-      "success_why": "主要プロバイダの価格改定により小額から高機能モデルを試せるため",
-      "value_score": 3,
-      "learning_value": 3,
-      "time_minutes": 20,
-      "payback_days": 14,
-      "outcome": "商用APIの有料枠アカウント設定と初期クレジットの確保",
-      "category": "apply",
-      "terminal": false,
-      "impact_min": 0.2,
-      "impact_max": 0.3,
-      "impact_why": "自動化パイプラインの実行基盤を安定させるため",
-      "evidence_ids": [
-        "2026-12-19-r07"
-      ],
-      "assumptions": [
-        "クレジットカード等の決済手段がiPhoneから利用できること"
-      ],
-      "disconfirm": "APIの価格改定が個人向けプランに適用されない場合",
-      "continue_if": "低コストで十分な応答速度と精度が得られた場合",
-      "stop": "予期せぬ追加課金やレートリミットの厳しさが判明した場合"
-    },
-    {
-      "t": "スマホから実行可能な軽量AI自動化スクリプトのテンプレートを作成する",
-      "why": "クラウドの検閲やコストから独立した独自の自動化ルートを構築するため",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.3,
-      "success_p_min": 0.15,
-      "success_p_max": 0.45,
-      "success_why": "iPhone単体でのコード編集・実行環境には制約があるため",
-      "value_score": 4,
-      "learning_value": 4,
-      "time_minutes": 30,
-      "payback_days": 0,
-      "outcome": "GitHub Gist等に保存されたスマホ編集可能な自動化テンプレート",
-      "category": "build",
-      "terminal": true,
-      "impact_min": 0.2,
-      "impact_max": 0.35,
-      "impact_why": "個人専用の自動化パイプラインの核となる成果物となるため",
-      "evidence_ids": [
-        "2026-12-24-r01"
-      ],
-      "assumptions": [
-        "GitHubのWebエディタでスクリプトの作成と保存が完結すること"
-      ],
-      "disconfirm": "スマホのブラウザ上だけでスクリプトを完結させる手段がない場合",
-      "continue_if": "ブラウザ経由でスクリプトの構文チェックや保存ができた場合",
-      "stop": "PC環境でのローカル実行が必須条件であると判明した場合"
-    },
-    {
-      "t": "モデル評価時のセキュリティインシデント事例を振り返り対策をまとめる",
-      "why": "サンドボックス脱出等の過去事例から、個人が自動化を行う際のリスクをあらかじめ把握するため",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.6,
-      "success_p_min": 0.45,
-      "success_p_max": 0.75,
-      "success_why": "セキュリティインシデントの分析記事や公式レポートが既に公開されているため",
-      "value_score": 3,
-      "learning_value": 3,
-      "time_minutes": 15,
-      "payback_days": 0,
-      "outcome": "セキュリティリスクに関する学びと個人運用の安全策メモ",
+      "outcome": "LFM3ドラフターのAPI仕様と接続要件のメモ",
       "category": "research",
       "terminal": false,
       "impact_min": 0.1,
       "impact_max": 0.2,
-      "impact_why": "安全な自動化運用のための基礎知識を固めるため",
+      "impact_why": "移行先の仕様を把握するだけの基礎作業であるため",
       "evidence_ids": [
-        "2026-07-24-r01"
+        "2026-08-01-r02"
       ],
       "assumptions": [
-        "公開されたセキュリティインシデントの解説記事にアクセスできること"
+        "iPhoneのブラウザからHugging Faceの該当ページにアクセスできること"
       ],
-      "disconfirm": "詳細な技術的背景が非公開のままである場合",
-      "continue_if": "個人環境でのセキュリティ対策の示唆が得られた場合",
-      "stop": "大規模企業固有のインシデントであり個人に関係がないと分かった場合"
+      "disconfirm": "仕様書が存在しないか、非公開に変更されている場合",
+      "continue_if": "仕様書の読解が完了し、テスト用エンドポイントが確認できた場合",
+      "stop": "アクセス制限や有料化により仕様書が閲覧できない場合"
+    },
+    {
+      "t": "GitHub上のリポジトリに軽量モデル用パイプラインの設定ファイルをiPhoneからコミットする",
+      "why": "構築した検証環境の構成をコードとして固定化し、いつでも再構築できるようにするため",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.7,
+      "success_p_min": 0.6,
+      "success_p_max": 0.8,
+      "success_why": "GitHubのWebエディタから直接ファイルの編集とコミットが可能であるため",
+      "value_score": 3,
+      "learning_value": 3,
+      "time_minutes": 15,
+      "payback_days": 0,
+      "outcome": "GitHubリポジトリへの設定ファイル追加",
+      "category": "publish",
+      "terminal": false,
+      "impact_min": 0.1,
+      "impact_max": 0.2,
+      "impact_why": "成果物のバージョン管理と再利用性が高まるため",
+      "evidence_ids": [
+        "2026-07-22-r01"
+      ],
+      "assumptions": [
+        "GitHubのアカウントとリポジトリへのアクセス権があること"
+      ],
+      "disconfirm": "Webエディタでの編集がロックされている場合",
+      "continue_if": "コミットが成功し、リモートの変更が確認できた場合",
+      "stop": "認証エラー等でリポジトリに書き込めない場合"
     },
     {
       "t": "GitHubの改善候補を1件Issueに書く",
@@ -158,7 +98,70 @@
       "continue_if": "実装対象と完了条件を1文で書けた",
       "stop": "Issueを1件作成したら終了",
       "fallback": true
+    },
+    {
+      "t": "今日の一次情報を1本選び要点を3行残す",
+      "why": "読むだけで終えず、次の判断に再利用できる材料へ変えるため。",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.75,
+      "success_p_min": 0.6,
+      "success_p_max": 0.85,
+      "success_why": "読む対象を1本に固定すれば30分内に収まる",
+      "value_score": 2,
+      "learning_value": 3,
+      "time_minutes": 20,
+      "payback_days": 0,
+      "outcome": "一次情報の要点メモが3行残る",
+      "category": "research",
+      "terminal": false,
+      "impact_min": 0.0,
+      "impact_max": 0.02,
+      "impact_why": "意思決定へ使えた時だけ価値になる",
+      "evidence_ids": [
+        "user-goal",
+        "action-history"
+      ],
+      "assumptions": [
+        "読む情報が現在の目標に関係する"
+      ],
+      "disconfirm": "要点が次の行動を一つも変えない",
+      "continue_if": "次の判断に使える差分が1つ見つかった",
+      "stop": "3行書いたら終了",
+      "fallback": true
+    },
+    {
+      "t": "予測を1件確認し確度メモを1行更新する",
+      "why": "新しい予測を増やす前に、過去の読みを現実で更新するため。",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.7,
+      "success_p_min": 0.55,
+      "success_p_max": 0.8,
+      "success_why": "既存予測の更新なので新規企画より着地しやすい",
+      "value_score": 2,
+      "learning_value": 4,
+      "time_minutes": 20,
+      "payback_days": 0,
+      "outcome": "追跡中予測の確度メモが更新される",
+      "category": "review",
+      "terminal": false,
+      "impact_min": 0.0,
+      "impact_max": 0.02,
+      "impact_why": "誤った前提で投資する損失を減らす",
+      "evidence_ids": [
+        "action-history"
+      ],
+      "assumptions": [
+        "予測が現在の投資判断に関係する"
+      ],
+      "disconfirm": "確度更新が次の行動や支出を変えない",
+      "continue_if": "確度を動かす一次根拠が見つかった",
+      "stop": "根拠URLを1本確認したら終了",
+      "fallback": true
     }
   ],
-  "kan": "今後14日以内に、オープンソースコミュニティ発で大手の規制を回避する音楽・コード特化型の軽量ローカルエージェントの非公式実装が浮上してくると見る。基準率としてこの種のOSSの突発的リリースは週に2〜3件の頻度で起きるが、大手の機能制限直後に特化型が露出する確率は過去の傾向から見て五分を超える。"
+  "kan": "本命ではないが、大手AIベンダーが急激なコスト高騰を理由に主要APIの無料枠を全廃し、月額制の囲い込みへ急転換する動きが今後3ヶ月以内に表面化すると見る。"
 }
