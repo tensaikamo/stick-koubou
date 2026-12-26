@@ -12384,5 +12384,65 @@
       "2026-12-20-r01",
       "2026-12-19-r08"
     ]
+  },
+  {
+    "id": "2026-12-26-r01",
+    "created_at": "2026-12-26T10:32:23.894962+09:00",
+    "headline": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "what_happened": "arXivにて、インタラクティブなワールドモデル向けにトレーニング不要のシーン編集を実現するフレームワーク「WorldShop」に関する論文が公開された。既存の編集手法が持つ専門トレーニングやオフライン処理の課題に対し、モデルのコンテキストメモリを編集インターフェースとして活用するアプローチを提案している。複数のメモリ観測を統合パノラマに投影し、変更を同期させる手法について解説されている。(本文取得済み)",
+    "background": "インタラクティブなワールドモデルにおけるリアルタイム環境修正や生成制御に関する研究領域。",
+    "changed": "トレーニング不要でインタラクティブなワールドモデルのメモリ内編集を行う手法が学術的に提案された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.41455v1",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
+  },
+  {
+    "id": "2026-12-26-r02",
+    "created_at": "2026-12-26T10:32:23.894962+09:00",
+    "headline": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "what_happened": "arXivにて、ビジョン・言語・行動モデル(VLA)とワールド・行動モデル(WAM)の制御された比較実験に関する論文が公開された。同等スケールの事前学習済みバックボーンを使用し、共通のロボットデモで訓練した結果、WAMベースのポリシーが多くのタスクでVLAを上回ったことが報告されている。(本文取得済み)",
+    "background": "ロボット制御やエージェント学習におけるVLAとWAMの性能比較とアーキテクチャの検証に関する研究領域。",
+    "changed": "共通条件下での比較により、特定のタスク群においてワールド・行動モデルがビジョン・言語・行動モデルを上回る実績が示された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.41454v1",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
+  },
+  {
+    "id": "2026-12-26-r03",
+    "created_at": "2026-12-26T10:32:23.894962+09:00",
+    "headline": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "what_happened": "arXivにて、AIエージェントによる再帰的自己改善(RSI)とエージェントハーネスの改善能力を評価するベンチマーク「RSIBench」に関する論文が公開された。多数の著者による共同研究として、自己改善ループの検証基盤が提示されている。(本文取得済み)",
+    "background": "AIエージェントの自律的な改善能力や、それを測定するベンチマーク設計に関する研究領域。",
+    "changed": "AIエージェントの自己改善能力を評価するための新たなベンチマークが公開された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.41450v1",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
   }
 ]
