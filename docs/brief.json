@@ -1,61 +1,68 @@
 {
-  "date": "2026-12-26",
-  "updated_at": "2026-12-26 10:42",
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27 10:10",
   "build_id": "truthful-ui-v1",
-  "omote": "OpenRouter上のDeepSeek V4.1 Flashが30%の値上げを実施した。Hugging FaceはLFM3用ドラフターDFlash2を公開した。",
-  "ura": "APIプロバイダー側が低価格競争の消耗戦から脱却し利益率の確保へ舵を切った。クラウドのコスト圧迫が強まる中、手元で動く軽量モデルの高速化は、大手プラットフォーマーのサーバー代を迂回する個人にとって好機となるはずだ。",
-  "ura_taikou": "値上げは単なる一時的なサーバー負荷調整であり、インフラの効率化に伴いすぐに価格は元に戻るという仮説は、競合他社の価格動向と照らして持続的なトレンドではないため退けた。",
-  "dousuru": "Hugging Faceで公開されたLFM3用ドラフターの仕様を確認し、iPhoneからアクセス可能なWeb環境やクラウド上の無料GPUノート環境に組み込んで推論速度を検証しろ。安価なAPIへの依存を捨て、手元の軽量モデルで完結するパイプラインを今日中に1つ組み立てておけ。クラウド代の高騰から逃れる個人向けの隙を突け。",
-  "kan": "本命ではないが、大手AIベンダーが急激なコスト高騰を理由に主要APIの無料枠を全廃し、月額制の囲い込みへ急転換する動きが今後3ヶ月以内に表面化すると見る。",
-  "kan_konkyo": "DeepSeekを含む複数のモデルで値上げの差分が連続して検出された事実から判断した。",
-  "kan_hantai": "APIプロバイダー間のシェア争いが激化し、むしろ価格破壊と無料化の競争がさらに加速する可能性が十分にある。",
-  "kan_conf": 0.12,
-  "ippan": "AIサービスの価格改定や値上げのニュースを見ても、焦って高額な年間プランに飛びつかないこと。まずは手元の無料ツールやオープンソースの軽量モデルで十分なタスクがないか試し、無駄なサブスク費用を払わないよう自衛せよ。",
+  "omote": "OpenRouter上のDeepSeek V4.1 Flashが54%の値上げとなる一方、MoonshotAIのKimi Proは50%の値下げに踏み切った。同時にAnthropicがハードウェア基盤と日本市場向けの商用法務顧問の求人を同時に立てている。",
+  "ura": "安価な推論モデルのダンピング合戦が終息し、資本力による生存競争へ突入したと見る。API利用料の急変は個人開発者の収益構造を直撃し、大手プロバイダの価格支配力が強まった証拠だ。",
+  "ura_taikou": "Anthropicの日本法務採用は単なる形骸化した組織拡大であり、実際の日本展開には影響しないという仮説は、求人の重要度とコストから除外した。",
+  "dousuru": "iPhoneからOpenRouterのAPI利用料金のダッシュボードを開き、使っているモデルの単価変動を確認しろ。DeepSeekの値上げ分が自作ボットの運用コストを圧迫していないか直ちに計算し、必要なら競合の低価格モデルへルーティングを切り替えろ。",
+  "kan": "Anthropicは今後14日以内に、公式ニュースルームにおいて日本市場向け商用展開の具体的な提携かローカルデータ処理に関する発表を行うと見る。基準率として主要AI企業が海外拠点向け法務を採用した後に現地展開を発表する確率は70%程度だが、今回は求人の急ぎ具合から12日以内の発表に上方修正する。",
+  "kan_konkyo": "Anthropicが東京拠点のCommercial Counsel, Japanの新規求人を公開したという事実から。",
+  "kan_hantai": "日本国内の法務・規制対応のハードルが高すぎり、Anthropicが日本市場での展開を大幅に延期または縮小する場合、14日以内の発表は起きない。",
+  "kan_conf": 0.32,
+  "ippan": "AIサービスの価格が裏で勝手に値上がりしたり値下がりしたりしているので、月額サブスクやAPIを使う時は定期的に料金表を確認しろ。宣伝文句に惑わされず、自分が使っている機能に対して実際にいくら払っているかを把握することが損を防ぐ唯一の方法だ。",
   "votes": [
-    0.08,
-    0.12,
-    0.12
+    0.42,
+    0.22
   ],
   "mijoriku": [
     {
-      "title": "On AI Reverse Engineering",
-      "desc": "AIを活用したリバースエンジニアリングとオープンソースでの再構築の動向",
-      "why": "既存の商用ソフトウェアの壁を突破し、個人が短期間で代替ツールを構築する手法に直結するため"
+      "title": "Compute & Infrastructure Counsel, Hardware",
+      "desc": "Anthropicがハードウェアとインフラ調達を固めるための法務顧問を募集",
+      "why": "AIのボトルネックが完全に物理ハードウェアの調達戦に移行したことを示す動かぬ証拠であり、個人の先回りの起点になるため"
     },
     {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "desc": "ノートPCやスマホでの推論を最大4.5倍高速化する手法の公開",
-      "why": "クラウド依存を絶ち、手元で高度な処理を完結させるための具体的な技術基盤になるため"
+      "title": "Kimi Pro Latest (TEE) 50% Price Reduction",
+      "desc": "MoonshotAIがTEE環境のモデルを半額に値下げ",
+      "why": "価格改定の裏でどのようなインフラ効率化や資本投下が行われているかを読むことで、大手以外の生存隙間が見えるため"
     }
   ],
   "diffs": [
-    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 値上げ 30%",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 (batch) 値上げ 4%",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1017 値下げ 54%",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek Flash Latest 値上げ 30%",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 値下げ 62%",
-    "[差分] 価格が動いた: Google: Gemma 4 26B A4B  値下げ 12%"
+    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 値上げ 54%",
+    "[差分] 価格が動いた: MoonshotAI: Kimi Pro Latest (TEE) 値下げ 50%",
+    "[差分] 価格が動いた: MoonshotAI: Kimi K3.1 Pro (TEE) 値下げ 50%",
+    "[差分] 価格が動いた: MiniMax: MiniMax M3.1 Flash 値下げ 50%",
+    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1017 値下げ 11%",
+    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1017 (TEE) 値上げ 43%"
   ],
   "evidence": [
     {
-      "claim": "DeepSeek V4.1 Flashの値上げとクラウドAPIのコスト圧迫",
-      "confidence": 0.85,
-      "disconfirm": "主要APIプロバイダーが一斉に大幅な値下げや無料化を再開する",
+      "claim": "DeepSeek V4.1 Flashが54%値上げされ、MoonshotAIが50%値下げされたのは、推論モデルの収益化フェーズとシェア争いの二極化を示している",
+      "confidence": 0.75,
+      "disconfirm": "オープンソースの競合がさらに圧倒的な低価格モデルを投入し、全プロバイダが値下げ競争へ引き戻される事実",
       "sources": [
         {
-          "title": "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 値上げ 30%",
+          "title": "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 値上げ 54%",
+          "url": "https://openrouter.ai/models"
+        },
+        {
+          "title": "[差分] 価格が動いた: MoonshotAI: Kimi Pro Latest (TEE) 値下げ 50%",
           "url": "https://openrouter.ai/models"
         }
       ]
     },
     {
-      "claim": "LFM3用ドラフターによるエッジ端末での推論高速化",
-      "confidence": 0.8,
-      "disconfirm": "モバイル端末やノートPCでの実用的な処理速度がベンチマーク値に届かない",
+      "claim": "Anthropicがハードウェア法務と日本向け商用法務を同時募集しているのは、物理インフラの調達と日本市場での直接展開を法務から固めるためである",
+      "confidence": 0.82,
+      "disconfirm": "採用活動が単なる欠員補充であり、実際の事業展開に数年以上の遅れが生じるという内部リーク",
       "sources": [
         {
-          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+          "title": "[新規求人] anthropic: Compute & Infrastructure Counsel, Hardware (San Francisco, CA | New York City, NY; Seattle, WA)",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519901008"
+        },
+        {
+          "title": "[新規求人] anthropic: Commercial Counsel, Japan (Tokyo, Japan)",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519906008"
         }
       ]
     }
