@@ -1,68 +1,49 @@
 {
-  "date": "2026-12-27",
-  "updated_at": "2026-12-27 10:10",
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28 10:45",
   "build_id": "truthful-ui-v1",
-  "omote": "OpenRouter上のDeepSeek V4.1 Flashが54%の値上げとなる一方、MoonshotAIのKimi Proは50%の値下げに踏み切った。同時にAnthropicがハードウェア基盤と日本市場向けの商用法務顧問の求人を同時に立てている。",
-  "ura": "安価な推論モデルのダンピング合戦が終息し、資本力による生存競争へ突入したと見る。API利用料の急変は個人開発者の収益構造を直撃し、大手プロバイダの価格支配力が強まった証拠だ。",
-  "ura_taikou": "Anthropicの日本法務採用は単なる形骸化した組織拡大であり、実際の日本展開には影響しないという仮説は、求人の重要度とコストから除外した。",
-  "dousuru": "iPhoneからOpenRouterのAPI利用料金のダッシュボードを開き、使っているモデルの単価変動を確認しろ。DeepSeekの値上げ分が自作ボットの運用コストを圧迫していないか直ちに計算し、必要なら競合の低価格モデルへルーティングを切り替えろ。",
-  "kan": "Anthropicは今後14日以内に、公式ニュースルームにおいて日本市場向け商用展開の具体的な提携かローカルデータ処理に関する発表を行うと見る。基準率として主要AI企業が海外拠点向け法務を採用した後に現地展開を発表する確率は70%程度だが、今回は求人の急ぎ具合から12日以内の発表に上方修正する。",
-  "kan_konkyo": "Anthropicが東京拠点のCommercial Counsel, Japanの新規求人を公開したという事実から。",
-  "kan_hantai": "日本国内の法務・規制対応のハードルが高すぎり、Anthropicが日本市場での展開を大幅に延期または縮小する場合、14日以内の発表は起きない。",
-  "kan_conf": 0.32,
-  "ippan": "AIサービスの価格が裏で勝手に値上がりしたり値下がりしたりしているので、月額サブスクやAPIを使う時は定期的に料金表を確認しろ。宣伝文句に惑わされず、自分が使っている機能に対して実際にいくら払っているかを把握することが損を防ぐ唯一の方法だ。",
+  "omote": "前回のSDKの動きに続き、今回はTencentやAmazonなどのTEEモデルが急激な値上げを行っている。一方でDeepSeekはバッチ処理を値下げしており、プラットフォームごとのコスト構造が二極化している。",
+  "ura": "TEE対応モデルの急激な値上げは、セキュリティ機能を盾にした既存APIプロバイダによる利幅の確保であり、個人の薄利多売なAPI依存アプリを干上がらせる狙いがある。ローコストなバッチ処理への逃げ道があるため、資本力のない個人は即座にコスト最適化レイヤーへ潜り込む必要がある。",
+  "ura_taikou": "単なる一時的なサーバー保守費用の転嫁に過ぎないという仮説は、複数の主要プレイヤーで同時に大幅な値上げが起きている点と矛盾するため退けた。",
+  "dousuru": "iPhoneのSafariからOpenRouterの管理画面を開き、現在使っているモデルの単価変動履歴を確認しろ。今日中に、コストが数分の一に収まるバッチ処理系モデルへのルーティング切り替え設定をAPI側で一箇所完了させ、無駄な自動課金を断て。",
+  "kan": "五分に満たないが、主要プラットフォームが今後14日以内にさらなるTEE強制と非TEEモデルの廃止を相次いでアナウンスする目がある。",
+  "kan_konkyo": "Tencentの特定モデルやAmazon系サービスでのピンポイントの値上げ幅が過去の年次改定頻度を上回るペースで観測されているため。",
+  "kan_hantai": "クラウド各社が価格競争の激化により、むしろセキュリティ関連の追加費用を無料化する方向へ転換すること。",
+  "kan_conf": 0.12,
+  "ippan": "AIのAPI価格が裏で急激に変わっているため、個人向けアプリやサービスを開発・利用している人は、気づかないうちにランニングコストが跳ね上がっている危険がある。使っているツールの裏側の価格改定情報をこまめにチェックし、無駄な課金が発生していないか今すぐ確認せよ。",
   "votes": [
-    0.42,
-    0.22
+    0.08,
+    0.12,
+    0.12
   ],
   "mijoriku": [
     {
-      "title": "Compute & Infrastructure Counsel, Hardware",
-      "desc": "Anthropicがハードウェアとインフラ調達を固めるための法務顧問を募集",
-      "why": "AIのボトルネックが完全に物理ハードウェアの調達戦に移行したことを示す動かぬ証拠であり、個人の先回りの起点になるため"
-    },
-    {
-      "title": "Kimi Pro Latest (TEE) 50% Price Reduction",
-      "desc": "MoonshotAIがTEE環境のモデルを半額に値下げ",
-      "why": "価格改定の裏でどのようなインフラ効率化や資本投下が行われているかを読むことで、大手以外の生存隙間が見えるため"
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "desc": "インタラクティブワールドモデル向けの学習不要のシーン編集手法",
+      "why": "日本国内の個人開発者ではまだほとんど検証されておらず、次世代の映像・空間系AIへの先回りの隙になるため"
     }
   ],
   "diffs": [
-    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 値上げ 54%",
-    "[差分] 価格が動いた: MoonshotAI: Kimi Pro Latest (TEE) 値下げ 50%",
-    "[差分] 価格が動いた: MoonshotAI: Kimi K3.1 Pro (TEE) 値下げ 50%",
-    "[差分] 価格が動いた: MiniMax: MiniMax M3.1 Flash 値下げ 50%",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1017 値下げ 11%",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1017 (TEE) 値上げ 43%"
+    "[差分] 価格が動いた: Tencent: Hy4.1 flash (TEE) 値上げ 300%",
+    "[差分] 価格が動いた: Meta: Muse Glimmer 1.5 値下げ 3%",
+    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 (batch) 値下げ 12%",
+    "[差分] 価格が動いた: Amazon Ergo (batch) 値上げ 3%",
+    "[差分] 価格が動いた: Amazon Ergo (TEE) 値上げ 88%",
+    "[差分] 価格が動いた: MoonshotAI: Kimi Pro Latest (TEE) 値上げ 35%"
   ],
   "evidence": [
     {
-      "claim": "DeepSeek V4.1 Flashが54%値上げされ、MoonshotAIが50%値下げされたのは、推論モデルの収益化フェーズとシェア争いの二極化を示している",
-      "confidence": 0.75,
-      "disconfirm": "オープンソースの競合がさらに圧倒的な低価格モデルを投入し、全プロバイダが値下げ競争へ引き戻される事実",
+      "claim": "TencentやAmazonのTEEモデルが急激に値上げされ、インフラ層のコスト構造が変化している",
+      "confidence": 0.45,
+      "disconfirm": "主要各社がTEE環境の価格を据え置きまたは大幅な値下げに舵を切る観測事実",
       "sources": [
         {
-          "title": "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 値上げ 54%",
+          "title": "[差分] 価格が動いた: Tencent: Hy4.1 flash (TEE) 値上げ 300%",
           "url": "https://openrouter.ai/models"
         },
         {
-          "title": "[差分] 価格が動いた: MoonshotAI: Kimi Pro Latest (TEE) 値下げ 50%",
+          "title": "[差分] 価格が動いた: Amazon Ergo (TEE) 値上げ 88%",
           "url": "https://openrouter.ai/models"
-        }
-      ]
-    },
-    {
-      "claim": "Anthropicがハードウェア法務と日本向け商用法務を同時募集しているのは、物理インフラの調達と日本市場での直接展開を法務から固めるためである",
-      "confidence": 0.82,
-      "disconfirm": "採用活動が単なる欠員補充であり、実際の事業展開に数年以上の遅れが生じるという内部リーク",
-      "sources": [
-        {
-          "title": "[新規求人] anthropic: Compute & Infrastructure Counsel, Hardware (San Francisco, CA | New York City, NY; Seattle, WA)",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519901008"
-        },
-        {
-          "title": "[新規求人] anthropic: Commercial Counsel, Japan (Tokyo, Japan)",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519906008"
         }
       ]
     }

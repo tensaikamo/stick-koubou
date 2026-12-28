@@ -1,162 +1,171 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "OpenRouterのダッシュボードを開き、APIの直近1週間の利用単価変動額を円単位で割り出せば何が分かるか？",
-    "Anthropicのハードウェア・実験室調達の求人から、個人開発者が狙うべき次の調達空白地帯はどこか？",
-    "既存のボット運用コストが値上げで月額数千円増えた時、直ちに切り替えるべき代替モデルの条件を3つ挙げよ。"
+    "OpenRouterの管理画面で今すぐバッチ処理系モデルへの切り替えを完了させたか？",
+    "値上げモデルを使い続ける自動課金を停止する設定はどこで行うか？",
+    "APIキーのルーティング変更に要する時間は何分か？"
   ],
   "moves": [
     {
-      "t": "OpenRouterのダッシュボードを開き、過去7日間のAPI利用単価の変動とコスト増加分を円単位で算出せよ",
-      "why": "DeepSeek V4.1 Flashの値上げが自作ボットの運用に与える実害を直ちに数字で直視するためだ。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.85,
-      "success_p_min": 0.75,
-      "success_p_max": 0.95,
-      "success_why": "ブラウザからログインするだけで既存データが即座に確認できるため。",
-      "value_score": 3,
-      "learning_value": 3,
-      "time_minutes": 15,
-      "payback_days": 0,
-      "outcome": "OpenRouter上の実質コスト変動額の算出結果メモ",
-      "category": "research",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.2,
-      "impact_why": "正確なコスト把握が次のルーティング変更の判断基準になるため。",
-      "evidence_ids": [
-        "2026-12-25-r03"
-      ],
-      "assumptions": [
-        "OpenRouterアカウントにログイン可能な状態であること"
-      ],
-      "disconfirm": "直近でAPIを全く利用しておらず変動が発生していない場合",
-      "continue_if": "コスト増加分が月額の許容範囲を超えている場合",
-      "stop": "既にAPIコストが最適化されており変動がない場合"
-    },
-    {
-      "t": "OpenRouter上で値上げされたDeepSeekからMoonshotのKimi ProへAPIのエンドポイント設定を書き換えよ",
-      "why": "50%値下げに動いたKimi Proへルーティングを即座に寄せることで、運用コストの圧迫を防ぐためだ。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 100,
-      "success_p": 0.65,
-      "success_p_min": 0.5,
-      "success_p_max": 0.75,
-      "success_why": "OpenRouterのルーティング変更機能は数クリックで即時反映されるため。",
-      "value_score": 4,
-      "learning_value": 3,
-      "time_minutes": 20,
-      "payback_days": 0,
-      "outcome": "Kimi Proへ切り替えたAPIクライアントの設定完了",
-      "category": "build",
-      "terminal": false,
-      "impact_min": 0.15,
-      "impact_max": 0.25,
-      "impact_why": "ダンピング合戦の勝者側モデルへ乗り換えることで直接的に支出を削れるため。",
-      "evidence_ids": [
-        "2026-07-28-r04"
-      ],
-      "assumptions": [
-        "OpenRouter上でKimi Proが正常に呼び出し可能であること"
-      ],
-      "disconfirm": "切り替え後のモデルで出力品質が著しく低下する場合",
-      "continue_if": "コスト削減効果が出力の許容範囲内で維持されている場合",
-      "stop": "切り替え先モデルのレスポンスが遅すぎて実用に耐えない場合"
-    },
-    {
-      "t": "Anthropicの最新SDK v2.25.0の変更履歴をiPhoneのブラウザで開き、新規追加されたパラメータを確認せよ",
-      "why": "ハードウェア調達や法務・プライバシーの動きと連動するSDK側の拡張仕様を先回りして把握するためだ。",
+      "t": "GitHubの改善候補を1件Issueに書く",
+      "why": "iPhoneだけで次の実装内容を固定し、思いつきで終わらせないため。",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
       "success_p": 0.8,
       "success_p_min": 0.7,
       "success_p_max": 0.9,
-      "success_why": "PyPIの公式ページと変更ログは誰でも即座に閲覧できるため。",
+      "success_why": "作成画面までiPhoneだけで完結し、成果物が明確",
       "value_score": 3,
-      "learning_value": 4,
-      "time_minutes": 10,
+      "learning_value": 2,
+      "time_minutes": 15,
       "payback_days": 0,
-      "outcome": "v2.25.0の追加機能リストのメモ",
-      "category": "research",
-      "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.15,
-      "impact_why": "API仕様の変更点を知ることが次のアプリ実装の優位性に直結するため。",
-      "evidence_ids": [
-        "2026-12-24-r02"
-      ],
-      "assumptions": [
-        "PyPI上のAnthropic SDK変更ログにアクセスできること"
-      ],
-      "disconfirm": "前バージョンから仕様変更が実質的に存在しない場合",
-      "continue_if": "新規パラメータが自身のボットに活用できる内容である場合",
-      "stop": "単なるバグ修正のみで応用価値がない場合"
-    },
-    {
-      "t": "月額1500円のクラウド開発補助ツールを契約し、iPhoneからのコードプッシュ検証環境を強化せよ",
-      "why": "大手プロバイダの価格変動やインフラ強化の波に乗るため、モバイルからのビルド体制を一段引き上げるためだ。",
-      "cost_min": 1500,
-      "cost_max": 2000,
-      "loss_max": 2000,
-      "success_p": 0.55,
-      "success_p_min": 0.4,
-      "success_p_max": 0.65,
-      "success_why": "標準的なモバイル対応CI/CDサービスの月額相場に基づくため。",
-      "value_score": 4,
-      "learning_value": 4,
-      "time_minutes": 25,
-      "payback_days": 30,
-      "outcome": "スマホ完結型の自動ビルド・デプロイ環境の構築完了",
+      "outcome": "次に直す内容がIssueとして1件残る",
       "category": "build",
       "terminal": false,
-      "impact_min": 0.2,
-      "impact_max": 0.3,
-      "impact_why": "手動運用の手間を削り、モデル変更への追従スピードを上げるため。",
+      "impact_min": 0.01,
+      "impact_max": 0.04,
+      "impact_why": "次の実装を固定して停滞を減らす",
       "evidence_ids": [
-        "2026-12-24-r02"
+        "user-goal",
+        "action-history"
       ],
       "assumptions": [
-        "iPhoneのSafariから決済および設定画面の操作が完結すること"
+        "Issueが次の実装に使われる"
       ],
-      "disconfirm": "スマホのブラウザ環境では設定項目が正しく動作しない場合",
-      "continue_if": "デプロイ時間が短縮され運用負荷が下がっている場合",
-      "stop": "課金エラーやUI上の制約で実用的な自動化が組めない場合"
+      "disconfirm": "Issueを作っても7日以内に実装へ進まない",
+      "continue_if": "実装対象と完了条件を1文で書けた",
+      "stop": "Issueを1件作成したら終了",
+      "fallback": true
     },
     {
-      "t": "Anthropicの求人ページに記載されたEMEAプライバシー・カウンセルの要件を読み込み、個人開発への影響を抽出せよ",
-      "why": "法務・コンプライアンスの強化が日本の商用展開やデータ処理方針にどう飛び火するかを逆算するためだ。",
+      "t": "今日の一次情報を1本選び要点を3行残す",
+      "why": "読むだけで終えず、次の判断に再利用できる材料へ変えるため。",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
-      "success_p": 0.85,
-      "success_p_min": 0.75,
-      "success_p_max": 0.95,
-      "success_why": "Greenhouse上の公式求人テキストは誰でも全文閲覧できるため。",
-      "value_score": 3,
-      "learning_value": 4,
-      "time_minutes": 15,
+      "success_p": 0.75,
+      "success_p_min": 0.6,
+      "success_p_max": 0.85,
+      "success_why": "読む対象を1本に固定すれば30分内に収まる",
+      "value_score": 2,
+      "learning_value": 3,
+      "time_minutes": 20,
       "payback_days": 0,
-      "outcome": "Anthropicの法務・規制対応の重点領域に関する分析メモ",
+      "outcome": "一次情報の要点メモが3行残る",
       "category": "research",
       "terminal": false,
-      "impact_min": 0.1,
-      "impact_max": 0.2,
-      "impact_why": "大手規制対応の方向性をいち早く知ることが、個人の隙を突くアプリ設計に繋がるため。",
+      "impact_min": 0.0,
+      "impact_max": 0.02,
+      "impact_why": "意思決定へ使えた時だけ価値になる",
       "evidence_ids": [
-        "2026-12-22-r02"
+        "user-goal",
+        "action-history"
       ],
       "assumptions": [
-        "Greenhouseの求人ページにアクセスし内容を読めること"
+        "読む情報が現在の目標に関係する"
       ],
-      "disconfirm": "求人内容が地域限定の定型業務であり全社戦略と無関係な場合",
-      "continue_if": "規制強化のトレンドが自身の開発領域に直接影響を与える場合",
-      "stop": "情報が抽象的すぎて具体的な先回り予測が立てられない場合"
+      "disconfirm": "要点が次の行動を一つも変えない",
+      "continue_if": "次の判断に使える差分が1つ見つかった",
+      "stop": "3行書いたら終了",
+      "fallback": true
+    },
+    {
+      "t": "予測を1件確認し確度メモを1行更新する",
+      "why": "新しい予測を増やす前に、過去の読みを現実で更新するため。",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.7,
+      "success_p_min": 0.55,
+      "success_p_max": 0.8,
+      "success_why": "既存予測の更新なので新規企画より着地しやすい",
+      "value_score": 2,
+      "learning_value": 4,
+      "time_minutes": 20,
+      "payback_days": 0,
+      "outcome": "追跡中予測の確度メモが更新される",
+      "category": "review",
+      "terminal": false,
+      "impact_min": 0.0,
+      "impact_max": 0.02,
+      "impact_why": "誤った前提で投資する損失を減らす",
+      "evidence_ids": [
+        "action-history"
+      ],
+      "assumptions": [
+        "予測が現在の投資判断に関係する"
+      ],
+      "disconfirm": "確度更新が次の行動や支出を変えない",
+      "continue_if": "確度を動かす一次根拠が見つかった",
+      "stop": "根拠URLを1本確認したら終了",
+      "fallback": true
+    },
+    {
+      "t": "独自ドメイン候補を決め購入画面まで進める",
+      "why": "公開先を固定し、他人へ渡せる形へ近づけるため。",
+      "cost_min": 1000,
+      "cost_max": 4000,
+      "loss_max": 4000,
+      "success_p": 0.65,
+      "success_p_min": 0.45,
+      "success_p_max": 0.75,
+      "success_why": "価格と空きを確認できるが、名前の決定で迷う余地がある",
+      "value_score": 4,
+      "learning_value": 2,
+      "time_minutes": 30,
+      "payback_days": 180,
+      "outcome": "候補ドメインと年間費用が確定する",
+      "category": "buy",
+      "terminal": false,
+      "impact_min": 0.02,
+      "impact_max": 0.08,
+      "impact_why": "公開と共有の摩擦を下げるが、ドメインだけでは成果にならない",
+      "evidence_ids": [
+        "user-goal",
+        "action-history"
+      ],
+      "assumptions": [
+        "90日以内に公開する"
+      ],
+      "disconfirm": "公開日や見せる相手が決まっていない",
+      "continue_if": "公開予定日と最初に見せる相手が決まっている",
+      "stop": "年間4000円を超えたら購入しない",
+      "fallback": true
+    },
+    {
+      "t": "有料AI機能を1か月だけ比較検証する",
+      "why": "無料制約で実装速度を落とさず、支払う価値を測るため。",
+      "cost_min": 3000,
+      "cost_max": 5000,
+      "loss_max": 5000,
+      "success_p": 0.55,
+      "success_p_min": 0.35,
+      "success_p_max": 0.7,
+      "success_why": "短縮効果はあり得るが、成果との相関は未計測",
+      "value_score": 4,
+      "learning_value": 5,
+      "time_minutes": 30,
+      "payback_days": 30,
+      "outcome": "無料版との比較メモが1件残る",
+      "category": "buy",
+      "terminal": false,
+      "impact_min": 0.02,
+      "impact_max": 0.12,
+      "impact_why": "実装速度を上げる可能性はあるが成果増加は未確認",
+      "evidence_ids": [
+        "user-goal",
+        "action-history"
+      ],
+      "assumptions": [
+        "週2回以上使う"
+      ],
+      "disconfirm": "無料版と完成件数が変わらない",
+      "continue_if": "無料版より月2件以上多く成果物が完成する",
+      "stop": "30日で成果物が2件増えなければ解約する",
+      "fallback": true
     }
   ],
-  "kan": "Anthropicは今後14日以内に、公式ニュースルームにおいて日本市場向け商用展開の具体的な提携かローカルデータ処理に関する発表を行うと見る。基準率として主要AI企業が海外拠点向け法務を採用した後に現地展開を発表する確率は70%程度だが、今回は求人の急ぎ具合から12日以内の発表に上方修正する。"
+  "kan": "五分に満たないが、主要プラットフォームが今後14日以内にさらなるTEE強制と非TEEモデルの廃止を相次いでアナウンスする目がある。"
 }
