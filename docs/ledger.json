@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28 10:39",
+  "updated_at": "2026-12-29 12:59",
   "score": {
     "hit": 28,
     "miss": 28,
     "total": 56,
     "rate": 0.5,
-    "pending": 6,
+    "pending": 5,
     "brier": 0.2877797321428572,
     "brier_n": 56,
     "brier_initial": 0.29949285714285717,
@@ -16,7 +16,7 @@
   },
   "next_due": {
     "date": "2027-01-02",
-    "days": 5
+    "days": 4
   },
   "decided": [
     {
@@ -208,20 +208,6 @@
   ],
   "pending": [
     {
-      "id": "2026-11-30-h01",
-      "claim": "xAIは今後14日以内に、公式ニュースルームまたは公式ブログにおいて「X Chat」の一般提供開始やE2EE機能の実装完了を発表しない。",
-      "subject": "xAI",
-      "deadline": "2026-12-14",
-      "confidence": 0.78,
-      "initial_confidence": null,
-      "result": null,
-      "status": "pending",
-      "alert": false,
-      "counter": "イーロン・マスクの強力な主導のもとで外部パートナーや既存コードベースを急遽流用し、想定外のスピードで数日以内にベータ版や機能公開が行われるケース。",
-      "evidence": "判定先であるxAIの公式ブログページを確認できなかったため、発表の有無を判定する情報が不十分です。",
-      "signals": []
-    },
-    {
       "id": "2026-11-29-h01",
       "claim": "X社は今後21日以内に、公式ブログにおいてE2EE暗号化チャンネル機能を備えたX Chatの一般提供（GA）を発表しない。",
       "subject": "X",
@@ -303,11 +289,6 @@
       "subject": "Anthropic",
       "events": [
         {
-          "date": "2026-12-22",
-          "headline": "anthropic Python SDK v2.24.0 リリース",
-          "url": "https://pypi.org/project/anthropic/2.24.0/"
-        },
-        {
           "date": "2026-12-24",
           "headline": "anthropic Python SDK v2.25.0 リリース",
           "url": "https://pypi.org/project/anthropic/2.25.0/"
@@ -321,31 +302,11 @@
           "date": "2026-12-25",
           "headline": "Anthropicがライフサイエンス実験室向けの調達オペレーション担当者を新規募集",
           "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519123008"
-        }
-      ]
-    },
-    {
-      "subject": "xAI",
-      "events": [
-        {
-          "date": "2026-11-25",
-          "headline": "xaiがLead Automation & Controls Engineer, Data Center Facilitiesの求人を公開",
-          "url": "https://job-boards.greenhouse.io/xai/jobs/5308892007"
         },
         {
-          "date": "2026-11-29",
-          "headline": "xAIがエンドツーエンド暗号化コラボレーション基盤X Chatのリードエンジニア採用を開始",
-          "url": "https://job-boards.greenhouse.io/xai/jobs/5308947007"
-        },
-        {
-          "date": "2026-11-30",
-          "headline": "xAIがEMEA/MENAセールス担当エグゼクティブアシスタントの求人を公開",
-          "url": "https://job-boards.greenhouse.io/xai/jobs/5308347007"
-        },
-        {
-          "date": "2026-11-30",
-          "headline": "xAIがX Chat向けプリンシパルソフトウェアエンジニアの求人を公開",
-          "url": "https://job-boards.greenhouse.io/xai/jobs/5308958007"
+          "date": "2026-12-29",
+          "headline": "Anthropicがライフサイエンス実験室向け調達担当者の募集を開始",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5520359008"
         }
       ]
     },
@@ -371,6 +332,31 @@
           "date": "2026-12-25",
           "headline": "OpenAIがクリエイター向け先行アクセス制度Voyagerと3Dアニメーション生成モデルGPT-Adaを発表",
           "url": "https://openai.com/index/animating-worlds"
+        }
+      ]
+    },
+    {
+      "subject": "xAI",
+      "events": [
+        {
+          "date": "2026-11-25",
+          "headline": "xaiがLead Automation & Controls Engineer, Data Center Facilitiesの求人を公開",
+          "url": "https://job-boards.greenhouse.io/xai/jobs/5308892007"
+        },
+        {
+          "date": "2026-11-29",
+          "headline": "xAIがエンドツーエンド暗号化コラボレーション基盤X Chatのリードエンジニア採用を開始",
+          "url": "https://job-boards.greenhouse.io/xai/jobs/5308947007"
+        },
+        {
+          "date": "2026-11-30",
+          "headline": "xAIがEMEA/MENAセールス担当エグゼクティブアシスタントの求人を公開",
+          "url": "https://job-boards.greenhouse.io/xai/jobs/5308347007"
+        },
+        {
+          "date": "2026-11-30",
+          "headline": "xAIがX Chat向けプリンシパルソフトウェアエンジニアの求人を公開",
+          "url": "https://job-boards.greenhouse.io/xai/jobs/5308958007"
         }
       ]
     },
@@ -401,6 +387,20 @@
     }
   ],
   "records": [
+    {
+      "id": "2026-12-29-r02",
+      "date": "2026-12-29",
+      "headline": "戸山大の戸次大樹教授がLLMと形式文法の関係を論じた論文をarXivで公開",
+      "certainty": "confirmed",
+      "url": "https://arxiv.org/abs/2612.42512v1"
+    },
+    {
+      "id": "2026-12-29-r01",
+      "date": "2026-12-29",
+      "headline": "Anthropicがライフサイエンス実験室向け調達担当者の募集を開始",
+      "certainty": "confirmed",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5520359008"
+    },
     {
       "id": "2026-12-26-r03",
       "date": "2026-12-26",
@@ -470,21 +470,7 @@
       "headline": "anthropic Python SDK v2.25.0 リリース",
       "certainty": "confirmed",
       "url": "https://pypi.org/project/anthropic/2.25.0/"
-    },
-    {
-      "id": "2026-12-24-r01",
-      "date": "2026-12-24",
-      "headline": "openai Python SDK v3.76.1 リリース",
-      "certainty": "confirmed",
-      "url": "https://pypi.org/project/openai/3.76.1/"
-    },
-    {
-      "id": "2026-12-22-r02",
-      "date": "2026-12-22",
-      "headline": "Anthropicがシニア・プライバシー・カウンセル（EMEA）の求人を公開",
-      "certainty": "confirmed",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515865008"
     }
   ],
-  "record_count": 467
+  "record_count": 469
 }

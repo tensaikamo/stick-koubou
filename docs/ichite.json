@@ -1,171 +1,162 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "OpenRouterの管理画面で今すぐバッチ処理系モデルへの切り替えを完了させたか？",
-    "値上げモデルを使い続ける自動課金を停止する設定はどこで行うか？",
-    "APIキーのルーティング変更に要する時間は何分か？"
+    "OpenRouterのAPIコスト構造の変化に対して、現在動かしているプロキシの設定を今日どう切り替えるか?",
+    "Anthropicのライフサイエンス向け調達担当者の募集から、個人が狙うべき自動化レイヤーの隙間はどこか?",
+    "価格改定の連鎖が起きる前に、手元のモデル依存度をどう下げるか?"
   ],
   "moves": [
     {
-      "t": "GitHubの改善候補を1件Issueに書く",
-      "why": "iPhoneだけで次の実装内容を固定し、思いつきで終わらせないため。",
+      "t": "OpenRouterの管理画面でコスト上限アラートを設定する",
+      "why": "APIの価格破壊が起きる中、予期せぬ従量課金の暴走を防ぐための必須の初期防衛だからだ",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
       "success_p": 0.8,
       "success_p_min": 0.7,
       "success_p_max": 0.9,
-      "success_why": "作成画面までiPhoneだけで完結し、成果物が明確",
+      "success_why": "ブラウザから数クリックで確実に設定が完了するため",
       "value_score": 3,
       "learning_value": 2,
-      "time_minutes": 15,
+      "time_minutes": 10,
       "payback_days": 0,
-      "outcome": "次に直す内容がIssueとして1件残る",
+      "outcome": "コスト上限アラートの設定完了画面",
       "category": "build",
       "terminal": false,
-      "impact_min": 0.01,
-      "impact_max": 0.04,
-      "impact_why": "次の実装を固定して停滞を減らす",
+      "impact_min": 0.1,
+      "impact_max": 0.2,
+      "impact_why": "基盤の安全確保に直結するから",
       "evidence_ids": [
-        "user-goal",
-        "action-history"
+        "2026-12-25-r03"
       ],
       "assumptions": [
-        "Issueが次の実装に使われる"
+        "OpenRouterのアカウントが既に存在すること"
       ],
-      "disconfirm": "Issueを作っても7日以内に実装へ進まない",
-      "continue_if": "実装対象と完了条件を1文で書けた",
-      "stop": "Issueを1件作成したら終了",
-      "fallback": true
+      "disconfirm": "設定画面が存在しない場合",
+      "continue_if": "正常にアラートが保存された場合",
+      "stop": "サービスにアクセスできない場合"
     },
     {
-      "t": "今日の一次情報を1本選び要点を3行残す",
-      "why": "読むだけで終えず、次の判断に再利用できる材料へ変えるため。",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.75,
-      "success_p_min": 0.6,
-      "success_p_max": 0.85,
-      "success_why": "読む対象を1本に固定すれば30分内に収まる",
-      "value_score": 2,
-      "learning_value": 3,
-      "time_minutes": 20,
-      "payback_days": 0,
-      "outcome": "一次情報の要点メモが3行残る",
-      "category": "research",
-      "terminal": false,
-      "impact_min": 0.0,
-      "impact_max": 0.02,
-      "impact_why": "意思決定へ使えた時だけ価値になる",
-      "evidence_ids": [
-        "user-goal",
-        "action-history"
-      ],
-      "assumptions": [
-        "読む情報が現在の目標に関係する"
-      ],
-      "disconfirm": "要点が次の行動を一つも変えない",
-      "continue_if": "次の判断に使える差分が1つ見つかった",
-      "stop": "3行書いたら終了",
-      "fallback": true
-    },
-    {
-      "t": "予測を1件確認し確度メモを1行更新する",
-      "why": "新しい予測を増やす前に、過去の読みを現実で更新するため。",
+      "t": "OpenAIのPython SDK v3.76.1の更新内容をレビューする",
+      "why": "競合のバージョンアップ速度から次のAPI仕様のトレンドを読むため",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
       "success_p": 0.7,
-      "success_p_min": 0.55,
+      "success_p_min": 0.6,
       "success_p_max": 0.8,
-      "success_why": "既存予測の更新なので新規企画より着地しやすい",
-      "value_score": 2,
+      "success_why": "公式リポジトリのリリースノートが公開されているから",
+      "value_score": 3,
+      "learning_value": 3,
+      "time_minutes": 15,
+      "payback_days": 0,
+      "outcome": "更新要点のまとめテキスト",
+      "category": "review",
+      "terminal": false,
+      "impact_min": 0.1,
+      "impact_max": 0.2,
+      "impact_why": "トレンド把握に直結するから",
+      "evidence_ids": [
+        "2026-12-24-r01"
+      ],
+      "assumptions": [
+        "リリースノートにアクセスできること"
+      ],
+      "disconfirm": "情報が取得できない場合",
+      "continue_if": "具体的な変更差分が見つかった場合",
+      "stop": "リンク切れの場合"
+    },
+    {
+      "t": "Anthropicのライフサイエンス調達担当者募集要項を精読する",
+      "why": "サプライチェーンや調達の自動化において企業が求めている具体的な課題を逆引きするため",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.8,
+      "success_p_min": 0.7,
+      "success_p_max": 0.9,
+      "success_why": "Greenhouseの求人ページに具体的な業務要件が記載されているから",
+      "value_score": 4,
       "learning_value": 4,
       "time_minutes": 20,
       "payback_days": 0,
-      "outcome": "追跡中予測の確度メモが更新される",
-      "category": "review",
+      "outcome": "求人要件から抽出した自動化ニーズのリスト",
+      "category": "research",
       "terminal": false,
-      "impact_min": 0.0,
-      "impact_max": 0.02,
-      "impact_why": "誤った前提で投資する損失を減らす",
+      "impact_min": 0.2,
+      "impact_max": 0.3,
+      "impact_why": "個人が突くべき隙間の仮説を強めるから",
       "evidence_ids": [
-        "action-history"
+        "2026-12-29-r01"
       ],
       "assumptions": [
-        "予測が現在の投資判断に関係する"
+        "求人ページが公開状態であること"
       ],
-      "disconfirm": "確度更新が次の行動や支出を変えない",
-      "continue_if": "確度を動かす一次根拠が見つかった",
-      "stop": "根拠URLを1本確認したら終了",
-      "fallback": true
+      "disconfirm": "ページが削除されている場合",
+      "continue_if": "具体的な業務ツールや連携先が明記されている場合",
+      "stop": "アクセス制限がかかった場合"
     },
     {
-      "t": "独自ドメイン候補を決め購入画面まで進める",
-      "why": "公開先を固定し、他人へ渡せる形へ近づけるため。",
-      "cost_min": 1000,
-      "cost_max": 4000,
-      "loss_max": 4000,
-      "success_p": 0.65,
-      "success_p_min": 0.45,
-      "success_p_max": 0.75,
-      "success_why": "価格と空きを確認できるが、名前の決定で迷う余地がある",
-      "value_score": 4,
-      "learning_value": 2,
-      "time_minutes": 30,
-      "payback_days": 180,
-      "outcome": "候補ドメインと年間費用が確定する",
-      "category": "buy",
-      "terminal": false,
-      "impact_min": 0.02,
-      "impact_max": 0.08,
-      "impact_why": "公開と共有の摩擦を下げるが、ドメインだけでは成果にならない",
-      "evidence_ids": [
-        "user-goal",
-        "action-history"
-      ],
-      "assumptions": [
-        "90日以内に公開する"
-      ],
-      "disconfirm": "公開日や見せる相手が決まっていない",
-      "continue_if": "公開予定日と最初に見せる相手が決まっている",
-      "stop": "年間4000円を超えたら購入しない",
-      "fallback": true
-    },
-    {
-      "t": "有料AI機能を1か月だけ比較検証する",
-      "why": "無料制約で実装速度を落とさず、支払う価値を測るため。",
-      "cost_min": 3000,
-      "cost_max": 5000,
-      "loss_max": 5000,
-      "success_p": 0.55,
-      "success_p_min": 0.35,
+      "t": "有料APIサービスの月額利用枠をテスト的に500円分アップグレードして挙動を測る",
+      "why": "価格変動が激しい時期に優先的なレートリミットを確保し、自動化プロセスの停止を防ぐため",
+      "cost_min": 500,
+      "cost_max": 1000,
+      "loss_max": 1000,
+      "success_p": 0.6,
+      "success_p_min": 0.5,
       "success_p_max": 0.7,
-      "success_why": "短縮効果はあり得るが、成果との相関は未計測",
+      "success_why": "API提供元の標準的なミニマムプランの価格帯に合致しているから",
       "value_score": 4,
-      "learning_value": 5,
-      "time_minutes": 30,
-      "payback_days": 30,
-      "outcome": "無料版との比較メモが1件残る",
+      "learning_value": 3,
+      "time_minutes": 15,
+      "payback_days": 14,
+      "outcome": "上位プランへの移行完了確認とAPI応答速度の計測ログ",
       "category": "buy",
       "terminal": false,
-      "impact_min": 0.02,
-      "impact_max": 0.12,
-      "impact_why": "実装速度を上げる可能性はあるが成果増加は未確認",
+      "impact_min": 0.2,
+      "impact_max": 0.3,
+      "impact_why": "処理の安定性と優先度を担保できるから",
       "evidence_ids": [
-        "user-goal",
-        "action-history"
+        "2026-12-24-r02"
       ],
       "assumptions": [
-        "週2回以上使う"
+        "決済手段がiPhoneのブラウザに登録されていること"
       ],
-      "disconfirm": "無料版と完成件数が変わらない",
-      "continue_if": "無料版より月2件以上多く成果物が完成する",
-      "stop": "30日で成果物が2件増えなければ解約する",
-      "fallback": true
+      "disconfirm": "決済エラーが発生する場合",
+      "continue_if": "APIの応答速度が向上した場合",
+      "stop": "コスト対効果が見合わないと判断した場合"
+    },
+    {
+      "t": "iPhoneからGitHubのWeb画面でテスト用リポジトリのREADMEを更新する",
+      "why": "現在のプロジェクトのルーティング切り替え手順をドキュメント化して形に残すため",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.9,
+      "success_p_min": 0.8,
+      "success_p_max": 0.95,
+      "success_why": "SafariからGitHubの編集画面を直接操作できるから",
+      "value_score": 3,
+      "learning_value": 2,
+      "time_minutes": 10,
+      "payback_days": 0,
+      "outcome": "更新されたREADME.mdファイル",
+      "category": "publish",
+      "terminal": true,
+      "impact_min": 0.2,
+      "impact_max": 0.3,
+      "impact_why": "作業の成果が外部から観測可能な形で保存されるから",
+      "evidence_ids": [
+        "2026-12-24-r01"
+      ],
+      "assumptions": [
+        "GitHubのアカウントにログイン済みであること"
+      ],
+      "disconfirm": "編集権限がない場合",
+      "continue_if": "コミットが成功した場合",
+      "stop": "セッションが切れた場合"
     }
   ],
-  "kan": "五分に満たないが、主要プラットフォームが今後14日以内にさらなるTEE強制と非TEEモデルの廃止を相次いでアナウンスする目がある。"
+  "kan": "今後14日以内に主要なオープンモデルの価格改定に追随する形で、AnthropicやOpenAIのAPI従量課金体系に何らかの突発的な調整が入ると見る。基準率としてプラットフォームの価格改定は数ヶ月に一度の頻度でしか起きないが、今回のDeepSeekの59%値下げという異常なディスカウントが競合を刺激し、短期間での追随を強制するプレッシャーになると見る。"
 }
