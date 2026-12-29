@@ -12444,5 +12444,52 @@
     "body_fetched": true,
     "model": "gemini-3.5-flash-lite",
     "related_ids": []
+  },
+  {
+    "id": "2026-12-29-r01",
+    "created_at": "2026-12-29T12:56:12.278167+09:00",
+    "headline": "Anthropicがライフサイエンス実験室向け調達担当者の募集を開始",
+    "what_happened": "Anthropicはサンフランシスコおよびシアトル勤務の「Strategic Sourcing Business Partner, Life Sciences」の募集を開始した。同ポジションは自社のライフサイエンス実験室で使用する測定機器、実験器具、原材料、外部研究サービスの調達契約と価格交渉を担当する。研究チームが技術仕様を選定し、調達担当者が商取引条件や納期の管理を行う体制を整備する。",
+    "background": "フロンティアAI各社は創薬やバイオテクノロジー領域の研究開発を強化しており、計算機資源だけでなくウェットラボ（実験室）設備への直接投資を拡大させている。",
+    "changed": "Anthropicがライフサイエンス分野の研究において、社外依存だけでなく自社設備や専門調達体制の立ち上げフェーズに入ったことが確認された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5520359008",
+      "title": "[新規求人] anthropic: Strategic Sourcing Business Partner, Life Sciences (San Francisco, CA; Seattle, WA)",
+      "hn_score": 0,
+      "name": "求人:anthropic",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": [
+      "2026-12-25-r03",
+      "2026-12-25-r02",
+      "2026-12-24-r02",
+      "2026-12-22-r02",
+      "2026-12-22-r01",
+      "2026-12-21-r01"
+    ]
+  },
+  {
+    "id": "2026-12-29-r02",
+    "created_at": "2026-12-29T12:56:12.278167+09:00",
+    "headline": "戸山大の戸次大樹教授がLLMと形式文法の関係を論じた論文をarXivで公開",
+    "what_happened": "戸次大樹教授はLLMの言語理解メカニズムを形式文法の観点から分析した論文「LLMs and Formal Grammar」をarXivに投稿した。外部からは有限オートマトンとして振る舞う一方、内部のTransformerアーキテクチャは文脈自由文法（CFG）の有界パーサーを実装していると論じ、計算量理論やRoPE（Rotary Position Embedding）の機構からその証拠を提示している。",
+    "background": "LLMが単なる確率的オウム（Stochastic Parrot）か、真の文法構造を内部表現として獲得しているかについては計算言語学およびメカニスティック解釈可能性の分野で議論が続いている。",
+    "changed": "LLMの能力境界（文脈自由文法から多重文脈自由文法への汎化限界）に関する理論的枠組みが提示された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.42512v1",
+      "title": "LLMs and Formal Grammar",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.8-flash",
+    "related_ids": []
   }
 ]
