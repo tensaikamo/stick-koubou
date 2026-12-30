@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 12:59",
+  "updated_at": "2026-12-30 11:10",
   "score": {
     "hit": 28,
     "miss": 28,
@@ -16,7 +16,7 @@
   },
   "next_due": {
     "date": "2027-01-02",
-    "days": 4
+    "days": 3
   },
   "decided": [
     {
@@ -311,31 +311,6 @@
       ]
     },
     {
-      "subject": "OpenAI",
-      "events": [
-        {
-          "date": "2026-12-17",
-          "headline": "OpenAIが公式Python SDKバージョン3.72.0をPyPIで公開",
-          "url": "https://pypi.org/project/openai/3.72.0/"
-        },
-        {
-          "date": "2026-12-19",
-          "headline": "openai Python SDK v3.74.1 リリース",
-          "url": "https://pypi.org/project/openai/3.74.1/"
-        },
-        {
-          "date": "2026-12-24",
-          "headline": "openai Python SDK v3.76.1 リリース",
-          "url": "https://pypi.org/project/openai/3.76.1/"
-        },
-        {
-          "date": "2026-12-25",
-          "headline": "OpenAIがクリエイター向け先行アクセス制度Voyagerと3Dアニメーション生成モデルGPT-Adaを発表",
-          "url": "https://openai.com/index/animating-worlds"
-        }
-      ]
-    },
-    {
       "subject": "xAI",
       "events": [
         {
@@ -357,6 +332,31 @@
           "date": "2026-11-30",
           "headline": "xAIがX Chat向けプリンシパルソフトウェアエンジニアの求人を公開",
           "url": "https://job-boards.greenhouse.io/xai/jobs/5308958007"
+        }
+      ]
+    },
+    {
+      "subject": "OpenAI",
+      "events": [
+        {
+          "date": "2026-12-17",
+          "headline": "OpenAIが公式Python SDKバージョン3.72.0をPyPIで公開",
+          "url": "https://pypi.org/project/openai/3.72.0/"
+        },
+        {
+          "date": "2026-12-19",
+          "headline": "openai Python SDK v3.74.1 リリース",
+          "url": "https://pypi.org/project/openai/3.74.1/"
+        },
+        {
+          "date": "2026-12-24",
+          "headline": "openai Python SDK v3.76.1 リリース",
+          "url": "https://pypi.org/project/openai/3.76.1/"
+        },
+        {
+          "date": "2026-12-25",
+          "headline": "OpenAIがクリエイター向け先行アクセス制度Voyagerと3Dアニメーション生成モデルGPT-Adaを発表",
+          "url": "https://openai.com/index/animating-worlds"
         }
       ]
     },
