@@ -12491,5 +12491,32 @@
     "body_fetched": true,
     "model": "gemini-3.8-flash",
     "related_ids": []
+  },
+  {
+    "id": "2026-12-31-r01",
+    "created_at": "2026-12-31T10:51:55.012093+09:00",
+    "headline": "openai Python SDK v3.77.0 リリース",
+    "what_happened": "PyPIにおいてopenai Python SDKのバージョン3.77.0が公開された。本文によればOpenAIのREST APIにアクセスするための公式ライブラリであり、Python 3.10以上に対応する。OpenAPI仕様から生成された型定義や同期・非同期クライアントを含んでいる。",
+    "background": "Python環境からOpenAIのAPIを利用するための標準的なラッパーライブラリであり、マイナーバージョンアップにより細かな機能追加や修正が行われる。",
+    "changed": "openai Python SDKのバージョンが3.77.0へ更新された。",
+    "certainty": "confirmed",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://pypi.org/project/openai/3.77.0/",
+      "title": "openai Python SDK v3.77.0 リリース",
+      "hn_score": 0,
+      "name": "PyPI:openai",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": [
+      "2026-12-25-r01",
+      "2026-12-24-r01",
+      "2026-12-19-r07",
+      "2026-12-17-r02",
+      "2026-12-16-r01",
+      "2026-12-12-r02"
+    ]
   }
 ]
