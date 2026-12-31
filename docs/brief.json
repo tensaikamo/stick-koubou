@@ -1,67 +1,56 @@
 {
-  "date": "2026-12-30",
-  "updated_at": "2026-12-30 11:19",
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31 11:06",
   "build_id": "truthful-ui-v1",
-  "omote": "OpenRouter上でDeepSeek V4.1 Flashが1400パーセント、Qwen4 35Bが200パーセント、Tencent Hy4 flashが43パーセント値上げされた。一方でAnthropicのClaude Sonnet 4.5には2027年3月30日の退役予定日が設定され、モデルの寿命枠が明示された。",
-  "ura": "中国系モデルによる格安推論のダンピング期間が終わり、プロバイダ側が即時推論の採算回収へ一斉に舵を切ったと見る。DeepSeekの即時APIが15倍に跳ね上がる一方、<t data-d='リクエストを即座に返さず夜間などにまとめて処理する割安な実行方式'>バッチ処理</t>の値上げが65パーセントに抑えられている事実が示す通り、プラットフォーム側は即時呼び出しを行う小規模個人を締め出し、非同期でサーバー負荷を平準化する大口利用へトラフィックを誘導しているのが実態だ。",
-  "ura_taikou": "中国系クラウド全体のGPU維持コスト高騰によるやむを得ない一斉転嫁という仮説を検討したが、即時推論のみを極端に値上げしてバッチ推論の上昇幅を抑えている歪みと整合しないため退けた。",
-  "dousuru": "今夜30分でiPhoneのSafariからGitHubを開き、自作WebアプリのAPI呼び出し設定を確認しろ。DeepSeekなどの格安即時APIに依存した設計を放置すると原価急騰で破綻するため、即時応答が必要なUI画面と、裏で回す非同期処理を分離するコード修正方針をメモにまとめろ。手元の推論コストを即座に把握できるよう、API呼び出しログにトークン消費単価を記録する項目をGitHubのWeb編集画面から1行追加してコミットを完了させろ。",
-  "kan": "推論プロバイダが特定モデル群に特化した新料金枠を新設する頻度は四半期に1回程度と低いが、今後14日以内にOpenRouterまたは主要推論ルーティング基盤において、大手中国系モデルのバッチ専用API枠が独立した料金体系として新設される目がある。",
-  "kan_konkyo": "推論ルーティング基盤における料金枠新設の基準率は四半期に1回（20〜30%程度）と低いが、DeepSeek V4.1 Flashの通常推論が1400パーセント値上げされたのに対しバッチ版の値上げ幅が65パーセントに抑制された極端な価格差が発生したため上方調整した。",
-  "kan_hantai": "OpenRouter等のプラットフォーム側が個別モデルごとのバッチ枠新設を行わず、既存の共通APIエンドポイントのまま単価改定だけで済ませる運用を維持する確率が高い点。",
-  "kan_conf": 0.15,
-  "ippan": "AIを使った格安サービスや無料ツールが、予告なく値上げされたり急に使えなくなったりする時期に入りました。開発元がサーバー費用を回収するために利用料を一気に10倍以上へ引き上げる動きが始まっています。特定の格安AIだけに依存した作業手順を避け、いつでも公式の有料プランや標準サービスへ切り替えられる準備を整えておくのが安全です。",
+  "omote": "OpenRouter経由のバッチ価格に変動があり、DeepSeek V4.1 Flashが32%の値上げ、Qwen3.8 27BやGoogle Gemma 4が20%以上の値下げを記録した。また、openai Python SDK v3.77.0がリリースされている。",
+  "ura": "Anthropicがライフサイエンス特化型調達を進める中、API提供側はGPUインフラの減価償却の壁に直面し、これまで安売りしていたフラッシュモデルの採算割れを強制的かつ急激に修正し始めている。単なる価格競争の終焉であり、今後は特定の高単価ワークロードへ資本を集中させる構造転換の裏返しと見る。",
+  "ura_taikou": "単なるサーバーの負荷分散や一時的なプロモーション価格の調整に過ぎないという仮説。しかし、値上げ幅が32%と大きすぎるため単なる調整では説明がつかない。",
+  "dousuru": "Python実行環境を伴うOpenAI SDKの最新版への追従指示は、iPhone一台・30分以内という制約に反するため不採用とする。代わりに、iPhoneのSafariからGitHubのWeb画面を開き、自身が運用するWebアプリのAPIルーティング設定において、DeepSeek依存の箇所をQwenやGoogleの低価格モデルへ手動で即座に切り替えるコミットを完了させろ。",
+  "kan": "DeepSeekは今後14日以内に、さらなるバッチ単価の引き上げまたは利用制限の厳格化を公式に実施すると見る。",
+  "kan_konkyo": "DeepSeek V4.1 Flashのバッチ価格が32%という急激な値上げに踏み切った一次データの数値から判断した。",
+  "kan_hantai": "競合するQwenやGoogleが低価格を維持しシェアを奪うため、DeepSeekが価格を据え置かざるを得なくなること。",
+  "kan_conf": 0.28,
+  "ippan": "AIサービスの利用料金が知らぬ間に値上がりしたり仕様が変わったりすることがあるので、普段使っているアプリの月額プランやAPIの従量課金設定に異常がないか今のうちに確認しておきましょう。無料枠や安さだけで乗り換えると、突然の仕様変更で使えなくなるリスクがあります。",
   "votes": [
-    0.18,
-    0.12
+    0.22,
+    0.42,
+    0.28
   ],
   "mijoriku": [
     {
-      "title": "Claude Sonnet 4.5の退役予定日設定",
-      "desc": "OpenRouter上でClaude Sonnet 4.5のサポート終了予定日が2027年3月30日に指定された。",
-      "why": "国内では新モデルの性能比較ばかりが注目されるが、APIの運用サイクルが明示されたことで、長期運用するWebシステムの移行計画を先回りして組めるため。"
+      "title": "DeepSeek V4.1 Flashのバッチ価格改定",
+      "desc": "DeepSeekの特定フラッシュモデルのバッチ料金が32%上昇した変化",
+      "why": "APIコスト構造の転換点であり、日本語圏の個人開発者にはまだほとんど意識されていないため"
     }
   ],
   "diffs": [
-    "[差分] 退役予定日が設定された: Anthropic: Claude Sonnet 4.5 → 2027-03-30",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 値上げ 1400%",
-    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 (batch) 値上げ 65%",
-    "[差分] 価格が動いた: Qwen: Qwen4 35B A3B 値上げ 200%",
-    "[差分] 価格が動いた: Amazon Ergo (batch) 値下げ 7%",
-    "[差分] 価格が動いた: Tencent: Hy4 flash 値上げ 43%"
+    "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 (batch) 値上げ 32%",
+    "[差分] 価格が動いた: Amazon Ergo (batch) 値下げ 2%",
+    "[差分] 価格が動いた: Qwen: Qwen3.8 27B (batch) 値下げ 25%",
+    "[差分] 価格が動いた: DeepSeek: DeepSeek V4 Pro 0423 値上げ 1%",
+    "[差分] 価格が動いた: Google: Gemma 4 26B A4B  値下げ 29%",
+    "[差分] 価格が動いた: Google: Gemma 4 31B 値上げ 5%"
   ],
   "evidence": [
     {
-      "claim": "中国系主要モデルの即時推論価格が一斉に引き上げられ、ダンピングによる普及フェーズが終了した",
-      "confidence": 0.85,
-      "disconfirm": "OpenRouter上の特定ホスティング事業者の短期的な障害回避策であり、数日以内に元の価格帯へ戻る事象",
+      "claim": "DeepSeek V4.1 Flashのバッチ価格が32%値上げされた",
+      "confidence": 0.9,
+      "disconfirm": "OpenRouter上の価格表示が誤記であり元の価格に戻されること",
       "sources": [
         {
-          "title": "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 値上げ 1400%",
-          "url": "https://openrouter.ai/models"
-        },
-        {
-          "title": "[差分] 価格が動いた: Qwen: Qwen4 35B A3B 値上げ 200%",
-          "url": "https://openrouter.ai/models"
-        },
-        {
-          "title": "[差分] 価格が動いた: Tencent: Hy4 flash 値上げ 43%",
+          "title": "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 (batch) 値上げ 32%",
           "url": "https://openrouter.ai/models"
         }
       ]
     },
     {
-      "claim": "即時推論からバッチ処理への誘導が料金設計上で意図的に行われている",
-      "confidence": 0.75,
-      "disconfirm": "DeepSeek公式がバッチ処理機能そのものの提供を打ち切る方針を示すこと",
+      "claim": "openai Python SDK v3.77.0がリリースされた",
+      "confidence": 0.95,
+      "disconfirm": "PyPI上のパッケージが取り下げられること",
       "sources": [
         {
-          "title": "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 値上げ 1400%",
-          "url": "https://openrouter.ai/models"
-        },
-        {
-          "title": "[差分] 価格が動いた: DeepSeek: DeepSeek V4.1 Flash 1214 (batch) 値上げ 65%",
-          "url": "https://openrouter.ai/models"
+          "title": "openai Python SDK v3.77.0 リリース",
+          "url": "https://pypi.org/project/openai/3.77.0/"
         }
       ]
     }
