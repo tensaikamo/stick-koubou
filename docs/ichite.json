@@ -1,162 +1,163 @@
 {
-  "date": "2026-12-29",
+  "date": "2027-01-01",
   "build_id": "truthful-ui-v1",
   "questions": [
-    "OpenRouterのAPIコスト構造の変化に対して、現在動かしているプロキシの設定を今日どう切り替えるか?",
-    "Anthropicのライフサイエンス向け調達担当者の募集から、個人が狙うべき自動化レイヤーの隙間はどこか?",
-    "価格改定の連鎖が起きる前に、手元のモデル依存度をどう下げるか?"
+    "DeepSeek V4.1 Flashの半値化に合わせ、どの既存プロンプトと処理フローを最安モデルへ書き換えるか",
+    "OpenAIのモデル退役スケジュールに直面する中で、手元のAPIルーティングをどう自動切替するか",
+    "Anthropicのインフラ調達加速を睨み、個人でどの軽量APIコスト試算をiPhoneから実行するか"
   ],
   "moves": [
     {
-      "t": "OpenRouterの管理画面でコスト上限アラートを設定する",
-      "why": "APIの価格破壊が起きる中、予期せぬ従量課金の暴走を防ぐための必須の初期防衛だからだ",
+      "t": "iPhoneのSafariからOpenRouterでDeepSeek V4.1 Flashの単価を再確認し、既存APIの呼び出し先を切り替える",
+      "why": "DeepSeekの半値化によるコスト構造の変化を即座に実験スピードへ直結させるため",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
-      "success_p": 0.8,
-      "success_p_min": 0.7,
-      "success_p_max": 0.9,
-      "success_why": "ブラウザから数クリックで確実に設定が完了するため",
-      "value_score": 3,
-      "learning_value": 2,
-      "time_minutes": 10,
+      "success_p": 0.85,
+      "success_p_min": 0.75,
+      "success_p_max": 0.95,
+      "success_why": "Web画面上で単価の書き換えと疎通確認が完結するため",
+      "value_score": 4,
+      "learning_value": 4,
+      "time_minutes": 25,
       "payback_days": 0,
-      "outcome": "コスト上限アラートの設定完了画面",
+      "outcome": "APIルーティングの切替検証結果ログ",
       "category": "build",
       "terminal": false,
       "impact_min": 0.1,
       "impact_max": 0.2,
-      "impact_why": "基盤の安全確保に直結するから",
+      "impact_why": "単価下落の恩恵を初期段階で自前の処理に反映できるため",
       "evidence_ids": [
-        "2026-12-25-r03"
+        "2026-12-31-r01"
       ],
       "assumptions": [
-        "OpenRouterのアカウントが既に存在すること"
+        "OpenRouterの価格改定が即時反映されていること"
       ],
-      "disconfirm": "設定画面が存在しない場合",
-      "continue_if": "正常にアラートが保存された場合",
-      "stop": "サービスにアクセスできない場合"
+      "disconfirm": "APIの挙動やレスポンスにエラーが頻発すること",
+      "continue_if": "エラーなくモデルの切り替えが完了すること",
+      "stop": "API仕様の不一致により処理が停止すること"
     },
     {
-      "t": "OpenAIのPython SDK v3.76.1の更新内容をレビューする",
-      "why": "競合のバージョンアップ速度から次のAPI仕様のトレンドを読むため",
+      "t": "Anthropicの求人動向から読み取れるハードウェア調達の自動化ターゲットをスプレッドシートに記録する",
+      "why": "インフラ囲い込みの動きの裏で、個人が利用できるAPI側の隙を特定するため",
       "cost_min": 0,
       "cost_max": 0,
       "loss_max": 0,
       "success_p": 0.7,
       "success_p_min": 0.6,
       "success_p_max": 0.8,
-      "success_why": "公式リポジトリのリリースノートが公開されているから",
+      "success_why": "公開されている求人要件から調達のボトルネックが逆算できるため",
       "value_score": 3,
       "learning_value": 3,
       "time_minutes": 15,
       "payback_days": 0,
-      "outcome": "更新要点のまとめテキスト",
+      "outcome": "調達ボトルネックの仮説メモ",
+      "category": "research",
+      "terminal": false,
+      "impact_min": 0.1,
+      "impact_max": 0.15,
+      "impact_why": "大手が無視する領域の仮説が立つため",
+      "evidence_ids": [
+        "2026-12-29-r01",
+        "2026-12-25-r03"
+      ],
+      "assumptions": [
+        "求人情報に具体的な業務範囲が記載されていること"
+      ],
+      "disconfirm": "抽象的な記載のみで具体的な調達先が見えないこと",
+      "continue_if": "特定のサプライチェーンの偏りが見つかること",
+      "stop": "単なる一般募集であると判明した場合"
+    },
+    {
+      "t": "有料APIサービスの月額利用枠を再設計し、小額プランでのコスト試算スプレッドシートを作成する",
+      "why": "価格改定ドミノに備え、手元の実験コストを最小化して持続性を高めるため",
+      "cost_min": 1000,
+      "cost_max": 3000,
+      "loss_max": 3000,
+      "success_p": 0.65,
+      "success_p_min": 0.55,
+      "success_p_max": 0.75,
+      "success_why": "実際のAPI単価と想定リクエスト数からシミュレーション可能なため",
+      "value_score": 4,
+      "learning_value": 3,
+      "time_minutes": 30,
+      "payback_days": 30,
+      "outcome": "月額APIコスト試算表",
+      "category": "build",
+      "terminal": false,
+      "impact_min": 0.15,
+      "impact_max": 0.25,
+      "impact_why": "予算オーバーによる実験中断を防げるため",
+      "evidence_ids": [
+        "2026-12-31-r01"
+      ],
+      "assumptions": [
+        "主要プロバイダーの単価が維持または下落すること"
+      ],
+      "disconfirm": "想定外の基本料金や隠れたコストが発生すること",
+      "continue_if": "予算内で月間の実験回数を維持できること",
+      "stop": "コストが予算上限を超える場合"
+    },
+    {
+      "t": "OpenAIのVoyagerなど新規先行アクセス制度の利用規約を確認し、個人適用の可否を判断する",
+      "why": "プラットフォーム側の囲い込み戦略の中で、個人が侵入できる隙間を確認するため",
+      "cost_min": 0,
+      "cost_max": 0,
+      "loss_max": 0,
+      "success_p": 0.75,
+      "success_p_min": 0.65,
+      "success_p_max": 0.85,
+      "success_why": "公開された利用規約と応募要件を直接精査できるため",
+      "value_score": 3,
+      "learning_value": 3,
+      "time_minutes": 15,
+      "payback_days": 0,
+      "outcome": "先行アクセス適用の可否判定メモ",
       "category": "review",
       "terminal": false,
       "impact_min": 0.1,
       "impact_max": 0.2,
-      "impact_why": "トレンド把握に直結するから",
+      "impact_why": "早期の機能検証チャネルを確保できるため",
       "evidence_ids": [
-        "2026-12-24-r01"
+        "2026-12-25-r01"
       ],
       "assumptions": [
-        "リリースノートにアクセスできること"
+        "個人デベロッパーの応募が排除されていないこと"
       ],
-      "disconfirm": "情報が取得できない場合",
-      "continue_if": "具体的な変更差分が見つかった場合",
-      "stop": "リンク切れの場合"
+      "disconfirm": "法人格や大規模実績が必須条件であること",
+      "continue_if": "個人でも申請フォームへアクセスできること",
+      "stop": "申請要件を満たさない場合"
     },
     {
-      "t": "Anthropicのライフサイエンス調達担当者募集要項を精読する",
-      "why": "サプライチェーンや調達の自動化において企業が求めている具体的な課題を逆引きするため",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.8,
-      "success_p_min": 0.7,
-      "success_p_max": 0.9,
-      "success_why": "Greenhouseの求人ページに具体的な業務要件が記載されているから",
-      "value_score": 4,
-      "learning_value": 4,
-      "time_minutes": 20,
-      "payback_days": 0,
-      "outcome": "求人要件から抽出した自動化ニーズのリスト",
-      "category": "research",
-      "terminal": false,
-      "impact_min": 0.2,
-      "impact_max": 0.3,
-      "impact_why": "個人が突くべき隙間の仮説を強めるから",
-      "evidence_ids": [
-        "2026-12-29-r01"
-      ],
-      "assumptions": [
-        "求人ページが公開状態であること"
-      ],
-      "disconfirm": "ページが削除されている場合",
-      "continue_if": "具体的な業務ツールや連携先が明記されている場合",
-      "stop": "アクセス制限がかかった場合"
-    },
-    {
-      "t": "有料APIサービスの月額利用枠をテスト的に500円分アップグレードして挙動を測る",
-      "why": "価格変動が激しい時期に優先的なレートリミットを確保し、自動化プロセスの停止を防ぐため",
-      "cost_min": 500,
-      "cost_max": 1000,
-      "loss_max": 1000,
+      "t": "標準的な有料AIエージェント構築プラットフォームの月額プランに申し込み、検証環境の即時立ち上げを行う",
+      "why": "無料枠の制限を超えた高度な自動化ルートを検証し、処理速度の限界を試すため",
+      "cost_min": 5000,
+      "cost_max": 10000,
+      "loss_max": 10000,
       "success_p": 0.6,
       "success_p_min": 0.5,
       "success_p_max": 0.7,
-      "success_why": "API提供元の標準的なミニマムプランの価格帯に合致しているから",
+      "success_why": "有料プランの即時有効化とブラウザ完結の検証が可能なため",
       "value_score": 4,
-      "learning_value": 3,
-      "time_minutes": 15,
-      "payback_days": 14,
-      "outcome": "上位プランへの移行完了確認とAPI応答速度の計測ログ",
-      "category": "buy",
+      "learning_value": 4,
+      "time_minutes": 30,
+      "payback_days": 60,
+      "outcome": "有料検証環境の構築完了ログ",
+      "category": "build",
       "terminal": false,
       "impact_min": 0.2,
       "impact_max": 0.3,
-      "impact_why": "処理の安定性と優先度を担保できるから",
+      "impact_why": "競合が使えない有料機能に直接アクセスできるため",
       "evidence_ids": [
-        "2026-12-24-r02"
+        "2026-12-31-r01"
       ],
       "assumptions": [
-        "決済手段がiPhoneのブラウザに登録されていること"
+        "iPhoneのブラウザからすべての決済と設定が完了すること"
       ],
-      "disconfirm": "決済エラーが発生する場合",
-      "continue_if": "APIの応答速度が向上した場合",
-      "stop": "コスト対効果が見合わないと判断した場合"
-    },
-    {
-      "t": "iPhoneからGitHubのWeb画面でテスト用リポジトリのREADMEを更新する",
-      "why": "現在のプロジェクトのルーティング切り替え手順をドキュメント化して形に残すため",
-      "cost_min": 0,
-      "cost_max": 0,
-      "loss_max": 0,
-      "success_p": 0.9,
-      "success_p_min": 0.8,
-      "success_p_max": 0.95,
-      "success_why": "SafariからGitHubの編集画面を直接操作できるから",
-      "value_score": 3,
-      "learning_value": 2,
-      "time_minutes": 10,
-      "payback_days": 0,
-      "outcome": "更新されたREADME.mdファイル",
-      "category": "publish",
-      "terminal": true,
-      "impact_min": 0.2,
-      "impact_max": 0.3,
-      "impact_why": "作業の成果が外部から観測可能な形で保存されるから",
-      "evidence_ids": [
-        "2026-12-24-r01"
-      ],
-      "assumptions": [
-        "GitHubのアカウントにログイン済みであること"
-      ],
-      "disconfirm": "編集権限がない場合",
-      "continue_if": "コミットが成功した場合",
-      "stop": "セッションが切れた場合"
+      "disconfirm": "モバイルブラウザでは管理画面のレイアウトが崩れて操作できないこと",
+      "continue_if": "設定完了後30分以内に最初の自動化タスクが稼働すること",
+      "stop": "決済エラーまたは動作不良が解決しない場合"
     }
   ],
-  "kan": "今後14日以内に主要なオープンモデルの価格改定に追随する形で、AnthropicやOpenAIのAPI従量課金体系に何らかの突発的な調整が入ると見る。基準率としてプラットフォームの価格改定は数ヶ月に一度の頻度でしか起きないが、今回のDeepSeekの59%値下げという異常なディスカウントが競合を刺激し、短期間での追随を強制するプレッシャーになると見る。"
+  "kan": "DeepSeekの半値化とOpenAIのモデル退役スケジュール前倒しは、今後30日以内に主要APIプロバイダー間での無慈悲な価格改定ドミノを引き起こすと見る。"
 }
