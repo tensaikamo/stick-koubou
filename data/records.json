@@ -12558,5 +12558,25 @@
     "body_fetched": true,
     "model": "gemini-3.8-flash",
     "related_ids": []
+  },
+  {
+    "id": "2027-01-02-r01",
+    "created_at": "2027-01-02T11:09:04.025095+09:00",
+    "headline": "arXiv論文: Silent Influence: How Minimal Inter-Agent ContextShapes LLM Behavior",
+    "what_happened": "LLMエージェント同士の相互作用におけるコンテキストの影響を調査した論文がarXivに投稿された。7Bパラメータのモデルの応答に対し、過去の評価における高低のフィードバックをわずか1文で与えるだけで、評価側の振る舞いに大きなシフトが生じることを実証している。body_fetched=trueに基づく。",
+    "background": "マルチエージェント環境下におけるLLMの挙動やバイアス、相互影響についての研究が活発化している。",
+    "changed": "エージェント間の最小限のコンテキストがLLMの振る舞いに与える影響に関する研究成果が公開された。",
+    "certainty": "reported",
+    "source_tier": "primary",
+    "source": {
+      "url": "https://arxiv.org/abs/2612.51184v1",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "hn_score": 0,
+      "name": "arXiv",
+      "tier": 1
+    },
+    "body_fetched": true,
+    "model": "gemini-3.5-flash-lite",
+    "related_ids": []
   }
 ]

@@ -3708,15 +3708,19 @@
         "conf_after": 0.947
       }
     ],
-    "status": "pending",
-    "resolved_at": null,
-    "result": null,
-    "evidence": null,
+    "status": "resolved",
+    "resolved_at": "2027-01-02T11:12:39.278301+09:00",
+    "result": "hit",
+    "evidence": {
+      "summary": "期間内の公式ニュースルームにおいて、医療やヘルスケアに特化したセーフガード指針・ポリシーに関する独立した発表記事は確認されなかった。",
+      "url": "https://www.anthropic.com/news"
+    },
     "rejected": [],
     "model": "gemini-3.8-flash",
     "schema_version": "1",
     "generator_ver": "v1",
-    "initial_confidence": 0.92
+    "initial_confidence": 0.92,
+    "needs_review": false
   },
   {
     "id": "2026-12-18-h01",
@@ -3793,14 +3797,18 @@
       }
     ],
     "signals": [],
-    "status": "pending",
-    "resolved_at": null,
-    "result": null,
-    "evidence": null,
+    "status": "resolved",
+    "resolved_at": "2027-01-02T11:12:39.278301+09:00",
+    "result": "miss",
+    "evidence": {
+      "summary": "2026年12月19日から2027年1月2日までのAnthropic公式ニュースルームを確認したところ、SOX法対応や財務ガバナンス等に関する発表は掲載されていないため。",
+      "url": "https://www.anthropic.com/news"
+    },
     "rejected": [],
     "model": "gemini-3.5-flash-lite",
     "schema_version": "1",
-    "generator_ver": "v1"
+    "generator_ver": "v1",
+    "needs_review": false
   },
   {
     "id": "2026-12-22-h01",
