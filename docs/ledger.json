@@ -1,24 +1,58 @@
 {
-  "updated_at": "2027-01-01 11:04",
+  "updated_at": "2027-01-02 11:20",
   "score": {
-    "hit": 28,
-    "miss": 28,
-    "total": 56,
+    "hit": 29,
+    "miss": 29,
+    "total": 58,
     "rate": 0.5,
-    "pending": 5,
-    "brier": 0.2877797321428572,
-    "brier_n": 56,
-    "brier_initial": 0.29949285714285717,
+    "pending": 3,
+    "brier": 0.286353,
+    "brier_n": 58,
+    "brier_initial": 0.29772413793103447,
     "baseline": {
       "always50": 0.25,
       "always50_note": "常に50%と答えた場合の値。問題セットに依らず一定なので直接比較できる"
     }
   },
   "next_due": {
-    "date": "2027-01-02",
-    "days": 1
+    "date": "2027-01-05",
+    "days": 3
   },
   "decided": [
+    {
+      "id": "2026-12-19-h01",
+      "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいてSOX法対応や財務ガバナンスに関する新しい公式発表を行わない",
+      "subject": "Anthropic",
+      "deadline": "2027-01-02",
+      "confidence": 0.7,
+      "initial_confidence": null,
+      "result": "miss",
+      "status": "resolved",
+      "alert": false,
+      "counter": "採用の進捗が対外的なPRやセキュリティ・信頼性アピールの一環として前倒しでプレスリリースされる可能性",
+      "evidence": "2026年12月19日から2027年1月2日までのAnthropic公式ニュースルームを確認したところ、SOX法対応や財務ガバナンス等に関する発表は掲載されていないため。",
+      "signals": []
+    },
+    {
+      "id": "2026-12-12-h01",
+      "claim": "Anthropicは今後21日以内に、公式ニュースルームにおいて医療またはヘルスケア分野に特化した新しいセーフガード指針やポリシーを単独発表しない。",
+      "subject": "Anthropic",
+      "deadline": "2027-01-02",
+      "confidence": 0.947,
+      "initial_confidence": 0.92,
+      "result": "hit",
+      "status": "resolved",
+      "alert": false,
+      "counter": "すでに外部アドバイザーや既存セーフガードチームによって医療ガイドラインのドラフトが完成しており、リード採用とほぼ同時にポリシー発表を先行させる場合。",
+      "evidence": "期間内の公式ニュースルームにおいて、医療やヘルスケアに特化したセーフガード指針・ポリシーに関する独立した発表記事は確認されなかった。",
+      "signals": [
+        {
+          "date": "2026-12-12",
+          "dir": "confirm",
+          "why": "Anthropicの求人情報においてPolicy Design Lead, Healthの募集が確認されたため。"
+        }
+      ]
+    },
     {
       "id": "2026-12-07-h01",
       "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいてClaude Appsに関する新たな外部連携パートナープログラムのローンチを発表しない。",
@@ -170,40 +204,6 @@
       "counter": "マーケティングリードの採用が始まったばかりであり、実際の外部向け発表は数週間から数ヶ月先になる。",
       "evidence": "期限である2026年11月17日時点でAnthropicの公式ニュースルームを確認したところ、Claude Frontier Academyに関する発表記事は掲載されていなかった。",
       "signals": []
-    },
-    {
-      "id": "2026-10-30-h01",
-      "claim": "Anthropicは今後21日以内に、公式ニュースルームにおいて、生命科学（Life Sciences）または抗体・創薬研究に関する公式アナウンスを行わない",
-      "subject": "Anthropic",
-      "deadline": "2026-11-20",
-      "confidence": 0.884,
-      "initial_confidence": 0.83,
-      "result": "hit",
-      "status": "resolved",
-      "alert": false,
-      "counter": "研究者採用を有利に進めるための採用ブランディング目的で、成果公表前に『生命科学研究チームの発足』そのものを告知する記事を公開した場合は外れる。",
-      "evidence": "判定日（2026年11月20日）時点でAnthropic公式ニュースルームの記事一覧において、『Life Sciences』または『Antibody』を含む記事は公開されていないことが確認されたため。",
-      "signals": [
-        {
-          "date": "2026-10-30",
-          "dir": "confirm",
-          "why": "Anthropicにおいて生命科学分野の研究員求人（Research Scientist, Life Sciences）が新たに掲載されたため。"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-25-h01",
-      "claim": "Anthropicは今後21日以内に、公式ニュースルームにおいてタイトルまたは本文に台湾（Taiwan）を主題とする記事を公開しない。",
-      "subject": "Anthropic",
-      "deadline": "2026-11-15",
-      "confidence": 0.89,
-      "initial_confidence": null,
-      "result": "hit",
-      "status": "resolved",
-      "alert": false,
-      "counter": "TSMC等の主要半導体企業との戦略的提携がすでに内定しており、営業求人の公開と連動して近日中に公式パートナーシップ発表が行われる可能性",
-      "evidence": "2026年10月25日以降にAnthropic公式ニュースルームに公開された記事の一覧および要約内に「Taiwan」を含む記事は確認されず、的中条件を満たした。",
-      "signals": []
     }
   ],
   "pending": [
@@ -219,40 +219,6 @@
       "alert": false,
       "counter": "求人は運用拡大のための追加採用に過ぎず、主要機能の開発は既に水面下で完了しており、突発的に新機能ローンチが発表される展開。",
       "evidence": "対象となる公式ブログのページを確認できなかったため、該当記事が公開されたか否かを判定できない。",
-      "signals": []
-    },
-    {
-      "id": "2026-12-12-h01",
-      "claim": "Anthropicは今後21日以内に、公式ニュースルームにおいて医療またはヘルスケア分野に特化した新しいセーフガード指針やポリシーを単独発表しない。",
-      "subject": "Anthropic",
-      "deadline": "2027-01-02",
-      "confidence": 0.947,
-      "initial_confidence": 0.92,
-      "result": null,
-      "status": "pending",
-      "alert": false,
-      "counter": "すでに外部アドバイザーや既存セーフガードチームによって医療ガイドラインのドラフトが完成しており、リード採用とほぼ同時にポリシー発表を先行させる場合。",
-      "evidence": "",
-      "signals": [
-        {
-          "date": "2026-12-12",
-          "dir": "confirm",
-          "why": "Anthropicの求人情報においてPolicy Design Lead, Healthの募集が確認されたため。"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-h01",
-      "claim": "Anthropicは今後14日以内に、公式ニュースルームにおいてSOX法対応や財務ガバナンスに関する新しい公式発表を行わない",
-      "subject": "Anthropic",
-      "deadline": "2027-01-02",
-      "confidence": 0.7,
-      "initial_confidence": null,
-      "result": null,
-      "status": "pending",
-      "alert": false,
-      "counter": "採用の進捗が対外的なPRやセキュリティ・信頼性アピールの一環として前倒しでプレスリリースされる可能性",
-      "evidence": "",
       "signals": []
     },
     {
@@ -388,6 +354,13 @@
   ],
   "records": [
     {
+      "id": "2027-01-02-r01",
+      "date": "2027-01-02",
+      "headline": "arXiv論文: Silent Influence: How Minimal Inter-Agent ContextShapes LLM Behavior",
+      "certainty": "reported",
+      "url": "https://arxiv.org/abs/2612.51184v1"
+    },
+    {
       "id": "2027-01-01-r02",
       "date": "2027-01-01",
       "headline": "プロトタイプ近傍を用いた言語モデルの知識編集手法が発表",
@@ -463,14 +436,7 @@
       "headline": "OpenAIがクリエイター向け先行アクセス制度Voyagerと3Dアニメーション生成モデルGPT-Adaを発表",
       "certainty": "confirmed",
       "url": "https://openai.com/index/animating-worlds"
-    },
-    {
-      "id": "2026-12-24-r05",
-      "date": "2026-12-24",
-      "headline": "Is Holm Correction the New 'Delve'? Tracing AI Influence on Research Design in ICLR Submissions",
-      "certainty": "confirmed",
-      "url": "https://arxiv.org/abs/2612.37726v1"
     }
   ],
-  "record_count": 472
+  "record_count": 473
 }
